@@ -1,0 +1,761 @@
+# Vista photo credits
+
+Every photo is CC0 or public domain, checked against its Wikimedia Commons licence metadata.
+Photos are cropped to a square, resized and slightly darkened.
+
+## Lakes (lakes)
+
+- lakes/000.jpg: [Crater Lake National Park, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park,_United_States_(Unsplash).jpg) by Amy Hanley a_hanley, CC0
+- lakes/001.jpg: [Icy shores of Lake Michigan.jpg](https://commons.wikimedia.org/wiki/File:Icy_shores_of_Lake_Michigan.jpg) by NOAA Photo Library, Public domain
+- lakes/002.jpg: [Clouds mirrored in a mountain lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Clouds_mirrored_in_a_mountain_lake_(Unsplash).jpg) by Ales Krivec aleskrivec, CC0
+- lakes/003.jpg: [Mountains reflected in a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_reflected_in_a_lake_(Unsplash).jpg) by Sergei Akulich sakulich, CC0
+- lakes/004.jpg: [Clear lake in the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Clear_lake_in_the_mountains_(Unsplash).jpg) by Tony Reid togna_bologna, CC0
+- lakes/005.jpg: [Snowy mountains, Heather Lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountains,_Heather_Lake_(Unsplash).jpg) by Austin Smart austinsmart, CC0
+- lakes/006.jpg: [Half-frozen mountain lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Half-frozen_mountain_lake_(Unsplash).jpg) by Erik Ringsmuth erikringsmuth, CC0
+- lakes/007.jpg: [Mountains by lake Tovel (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_by_lake_Tovel_(Unsplash).jpg) by Pietro De Grandi peter_mc_greats, CC0
+- lakes/008.jpg: [Mountains reflect in lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_reflect_in_lake_(Unsplash).jpg) by Pierre Bouillot pbouillot, CC0
+- lakes/009.jpg: [Sunrise at Peyto Lake, Alberta (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrise_at_Peyto_Lake,_Alberta_(Unsplash).jpg) by adrian aows, CC0
+- lakes/010.jpg: [Lake Reflections (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_Reflections_(Unsplash).jpg) by Igor Ovsyannykov igorovsyannykov, CC0
+- lakes/011.jpg: [Reflection 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Reflection_1_(Unsplash).jpg) by Brigitta Schneiter brisch27, CC0
+- lakes/012.jpg: [Scunthorpe Lake reflections (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Scunthorpe_Lake_reflections_(Unsplash).jpg) by Adam Birkett abrkett, CC0
+- lakes/013.jpg: [Stars in a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_in_a_lake_(Unsplash).jpg) by Wil Stewart wilstewart3, CC0
+- lakes/014.jpg: [Scunthorpe Lake reflections (Unsplash 5jWsC7xrD-Q).jpg](https://commons.wikimedia.org/wiki/File:Scunthorpe_Lake_reflections_(Unsplash_5jWsC7xrD-Q).jpg) by Adam Birkett abrkett, CC0
+- lakes/015.jpg: [Chicago shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Chicago_shore_(Unsplash).jpg) by Mason Hopfensperger masonscoth, CC0
+- lakes/016.jpg: [Ripples on a mountain lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ripples_on_a_mountain_lake_(Unsplash).jpg) by Braxton Stuntz braxton, CC0
+- lakes/017.jpg: [Opening in the Spring (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Opening_in_the_Spring_(Unsplash).jpg) by Daniel Chen d_che, CC0
+- lakes/018.jpg: [Mountains by a large lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_by_a_large_lake_(Unsplash).jpg) by Peter Winckler pitoutch, CC0
+- lakes/019.jpg: [Tower viewer on a mountain lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Tower_viewer_on_a_mountain_lake_(Unsplash).jpg) by Dustin Groh dustingroh, CC0
+- lakes/020.jpg: [Red sand shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Red_sand_shore_(Unsplash).jpg) by Evan Kirby evankirby2, CC0
+- lakes/021.jpg: [Sunrise over rocky lake shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrise_over_rocky_lake_shore_(Unsplash).jpg) by Jesse Gardner plasticmind, CC0
+- lakes/022.jpg: [Lake Louise (Unsplash FJQAjFZwz0w).jpg](https://commons.wikimedia.org/wiki/File:Lake_Louise_(Unsplash_FJQAjFZwz0w).jpg) by Andreea Chidu achidu, CC0
+- lakes/023.jpg: [Snowy mountain lake shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountain_lake_shore_(Unsplash).jpg) by Josh Reeder-Esparza joshre, CC0
+- lakes/024.jpg: [Clear lake in snowy mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Clear_lake_in_snowy_mountains_(Unsplash).jpg) by Chris Leipelt cleipelt, CC0
+- lakes/025.jpg: [Mountains and Lake in Bariloche (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_and_Lake_in_Bariloche_(Unsplash).jpg) by Roger Burkhard roger_burkhard, CC0
+- lakes/026.jpg: [Mountain reflection in a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_reflection_in_a_lake_(Unsplash).jpg) by Gabriel Santiago gabrielssantiago, CC0
+- lakes/027.jpg: [Mist over the lake shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mist_over_the_lake_shore_(Unsplash).jpg) by John Salzarulo johnsalzarulo, CC0
+- lakes/028.jpg: [Lake near the mountains in Carezza (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_near_the_mountains_in_Carezza_(Unsplash).jpg) by Cem Sagisman cems77, CC0
+- lakes/029.jpg: [Mossy trees near Lake Alpine (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mossy_trees_near_Lake_Alpine_(Unsplash).jpg) by Jacob Copus cacobjopus, CC0
+- lakes/030.jpg: [Austrian mountains over a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Austrian_mountains_over_a_lake_(Unsplash).jpg) by Michael Fruehmann magrolino, CC0
+- lakes/031.jpg: [Lake Tahoe (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_Tahoe_(Unsplash).jpg) by Nick Herasimenka nickharper, CC0
+- lakes/032.jpg: [Downtown Mordor (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Downtown_Mordor_(Unsplash).jpg) by Daniel Chen d_che, CC0
+- lakes/033.jpg: [Azure lake in the tall mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Azure_lake_in_the_tall_mountains_(Unsplash).jpg) by Sergei Akulich sakulich, CC0
+- lakes/034.jpg: [Sylvan Lake, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sylvan_Lake,_United_States_(Unsplash).jpg) by Caleb Minear calebminear, CC0
+- lakes/035.jpg: [Colorful lake shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Colorful_lake_shore_(Unsplash).jpg) by Davide Cantelli cant89, CC0
+- lakes/036.jpg: [Cheat Lake in the winter (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cheat_Lake_in_the_winter_(Unsplash).jpg) by dan carlson dan_carl5on, CC0
+- lakes/037.jpg: [Calm waters between mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Calm_waters_between_mountains_(Unsplash).jpg) by Ezra Jeffrey emcomeau, CC0
+- lakes/038.jpg: [Snow covered mountain peaks in Moraine Lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_covered_mountain_peaks_in_Moraine_Lake_(Unsplash).jpg) by Ezra Jeffrey emcomeau, CC0
+- lakes/039.jpg: [Snow covered mountains at Crater Lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_covered_mountains_at_Crater_Lake_(Unsplash).jpg) by Nitish Meena nitishm, CC0
+- lakes/040.jpg: [Reflections on Lake McDonald (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Reflections_on_Lake_McDonald_(Unsplash).jpg) by Josiah Gardner josiahgardner, CC0
+- lakes/041.jpg: [Paxson Lake reflection (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Paxson_Lake_reflection_(Unsplash).jpg) by Nitish Meena nitishm, CC0
+- lakes/042.jpg: [Seton Lake, Canada (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Seton_Lake,_Canada_(Unsplash).jpg) by Robert Katzki ro_ka, CC0
+- lakes/043.jpg: [Rocky lake shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_lake_shore_(Unsplash).jpg) by Chris Montgomery cwmonty, CC0
+- lakes/044.jpg: [Misty mountains along the lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_mountains_along_the_lake_(Unsplash).jpg) by s w wengenroad, CC0
+- lakes/045.jpg: [Peaceful mountain lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Peaceful_mountain_lake_(Unsplash).jpg) by Héctor J. Rivas hjrc33, CC0
+- lakes/046.jpg: [Mountains seen from Garibaldi Lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_seen_from_Garibaldi_Lake_(Unsplash).jpg) by Bryce Evans artofbryce, CC0
+- lakes/047.jpg: [Lake By The Mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_By_The_Mountains_(Unsplash).jpg) by Daniel von Aarburg cellcore, CC0
+- lakes/048.jpg: [Green lake unsplash.jpg](https://commons.wikimedia.org/wiki/File:Green_lake_unsplash.jpg) by Ales Krivec, CC0
+- lakes/049.jpg: [Idyllic Icelandic lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Idyllic_Icelandic_lake_(Unsplash).jpg) by Garrett Sears garrettsears, CC0
+- lakes/050.jpg: [Shore line of a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shore_line_of_a_lake_(Unsplash).jpg) by Darrell Cassell tampadarrell, CC0
+- lakes/051.jpg: [On the lake's rocky shore (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:On_the_lake%27s_rocky_shore_(Unsplash).jpg) by Redd Angelo reddangelo16, CC0
+- lakes/052.jpg: [Wasserauen, Schweiz (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wasserauen,_Schweiz_(Unsplash).jpg) by fynn lehnert mefynn, CC0
+- lakes/053.jpg: [Mountains by the lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_by_the_lake_(Unsplash).jpg) by Georgia Dixon georgiadixon, CC0
+- lakes/054.jpg: [Lake Oeschinen (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_Oeschinen_(Unsplash).jpg) by Kimon Maritz kimonmaritz, CC0
+- lakes/055.jpg: [Snowy mountains at dusk (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountains_at_dusk_(Unsplash).jpg) by Nitish Meena nitishm, CC0
+- lakes/056.jpg: [Orange clouds over mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Orange_clouds_over_mountains_(Unsplash).jpg) by Nitish Meena nitishm, CC0
+- lakes/057.jpg: [Fall reflections at Trout Lake (29851763837).jpg](https://commons.wikimedia.org/wiki/File:Fall_reflections_at_Trout_Lake_(29851763837).jpg) by Yellowstone National Park, Public domain
+- lakes/058.jpg: [Driftwood along the shore of Shoshone Lake (43786522861).jpg](https://commons.wikimedia.org/wiki/File:Driftwood_along_the_shore_of_Shoshone_Lake_(43786522861).jpg) by Yellowstone National Park, Public domain
+- lakes/059.jpg: [Mirror Lake and the Beartooth Mountains (48290713076).jpg](https://commons.wikimedia.org/wiki/File:Mirror_Lake_and_the_Beartooth_Mountains_(48290713076).jpg) by Yellowstone National Park, Public domain
+
+## Mountains (mountains)
+
+- mountains/000.jpg: [Death Valley (Unsplash Damq94mi5uk).jpg](https://commons.wikimedia.org/wiki/File:Death_Valley_(Unsplash_Damq94mi5uk).jpg) by adrian aows, CC0
+- mountains/001.jpg: [Cataloochee Valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cataloochee_Valley_(Unsplash).jpg) by Jordan Whitt jwwhitt, CC0
+- mountains/002.jpg: [Kanchenjunga South Peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Kanchenjunga_South_Peak_(Unsplash).jpg) by Mukesh Jain hocus_phocus, CC0
+- mountains/003.jpg: [Picturesque mountain valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Picturesque_mountain_valley_(Unsplash).jpg) by Gabriel Garcia Marengo gabrielgm, CC0
+- mountains/004.jpg: [Lush Mountain Landscape (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lush_Mountain_Landscape_(Unsplash).jpg) by Fineas Anton fineas_anton, CC0
+- mountains/005.jpg: [Sandstone peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandstone_peak_(Unsplash).jpg) by Fineas Anton fineas_anton, CC0
+- mountains/006.jpg: [Scaling a mountain peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Scaling_a_mountain_peak_(Unsplash).jpg) by Kalen Emsley kalenemsley, CC0
+- mountains/007.jpg: [Mountains in the Valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_in_the_Valley_(Unsplash).jpg) by Jayson McNasher jasonmcnasher, CC0
+- mountains/008.jpg: [Sunset with mountain landscape. (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_with_mountain_landscape._(Unsplash).jpg) by Adriel Kloppenburg adriel, CC0
+- mountains/009.jpg: [Snowy mountains over a valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountains_over_a_valley_(Unsplash).jpg) by Milada Vigerova mili_vigerova, CC0
+- mountains/010.jpg: [Mountain valley in Canazei (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_valley_in_Canazei_(Unsplash).jpg) by Benjamin Voros vorosbenisop, CC0
+- mountains/011.jpg: [Clouds over a mountain valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Clouds_over_a_mountain_valley_(Unsplash).jpg) by Nick Phillips nickthebird, CC0
+- mountains/012.jpg: [Valley of Fire (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Valley_of_Fire_(Unsplash).jpg) by Jay Dantinne jayd, CC0
+- mountains/013.jpg: [Sunrise at Roy's Peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrise_at_Roy%27s_Peak_(Unsplash).jpg) by Jingwei Ke lenscapism, CC0
+- mountains/014.jpg: [Twin Peaks (San Francisco, California) - Drive Around The Mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Twin_Peaks_(San_Francisco,_California)_-_Drive_Around_The_Mountain_(Unsplash).jpg) by pine watt pinewatt, CC0
+- mountains/015.jpg: [Alps, Italy (Unsplash r8 NwEHs7uA).jpg](https://commons.wikimedia.org/wiki/File:Alps,_Italy_(Unsplash_r8_NwEHs7uA).jpg) by Radek Vebr radekvebr, CC0
+- mountains/016.jpg: [Mountain Landscape (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_Landscape_(Unsplash).jpg) by Mike Dewey zermato, CC0
+- mountains/017.jpg: [Toubkal mountain peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Toubkal_mountain_peak_(Unsplash).jpg) by Dan Gold danielcgold, CC0
+- mountains/018.jpg: [Cloudy mountain valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cloudy_mountain_valley_(Unsplash).jpg) by Matheus Bandoch mbandoch, CC0
+- mountains/019.jpg: [Serene green mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Serene_green_mountains_(Unsplash).jpg) by Ales Krivec aleskrivec, CC0
+- mountains/020.jpg: [Fog-shrouded mountain peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fog-shrouded_mountain_peak_(Unsplash).jpg) by Slawek K s1awek, CC0
+- mountains/021.jpg: [Green Mountain Landscape (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Green_Mountain_Landscape_(Unsplash).jpg) by Jasper Boer jasperboer, CC0
+- mountains/022.jpg: [View from a resort in the Alps (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:View_from_a_resort_in_the_Alps_(Unsplash).jpg) by Milada Vigerova mili_vigerova, CC0
+- mountains/023.jpg: [Mountain valley in the autumn (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_valley_in_the_autumn_(Unsplash).jpg) by Paul Gilmore paulgilmore_, CC0
+- mountains/024.jpg: [Snow dusted mountain range (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_dusted_mountain_range_(Unsplash).jpg) by Max Lawton maxwelllawton, CC0
+- mountains/025.jpg: [Mountain peak under clouds (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_peak_under_clouds_(Unsplash).jpg) by Simon Caspersen nomisnu7, CC0
+- mountains/026.jpg: [Sharp mountain peak near Auron resort (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sharp_mountain_peak_near_Auron_resort_(Unsplash).jpg) by Tom Coomer tomcoomer, CC0
+- mountains/027.jpg: [Mountain Valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_Valley_(Unsplash).jpg) by Jasper Boer jasperboer, CC0
+- mountains/028.jpg: [Coastal green mountains valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Coastal_green_mountains_valley_(Unsplash).jpg) by Sarah Humer sarahhumer, CC0
+- mountains/029.jpg: [Forest valley in the snowy mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_valley_in_the_snowy_mountains_(Unsplash).jpg) by Jonathan Bean jonathanbean, CC0
+- mountains/030.jpg: [Hiking up Castle Peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_up_Castle_Peak_(Unsplash).jpg) by Chester Ho chesterho, CC0
+- mountains/031.jpg: [Alps, Italy (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Alps,_Italy_(Unsplash).jpg) by Radek Vebr radekvebr, CC0
+- mountains/032.jpg: [Mountains and valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_and_valley_(Unsplash).jpg) by Andras Toth tothur, CC0
+- mountains/033.jpg: [Shallow mountain valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shallow_mountain_valley_(Unsplash).jpg) by Torsten Muller neptunian, CC0
+- mountains/034.jpg: [Wintry mountain landscape (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wintry_mountain_landscape_(Unsplash).jpg) by Wilfried Santer wsanter, CC0
+- mountains/035.jpg: [Silhouette mountain range and yellow sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Silhouette_mountain_range_and_yellow_sky_(Unsplash).jpg) by Pacific Austin _pacifist, CC0
+- mountains/036.jpg: [Electric Peak from Bunsen Peak summit (35632126421).jpg](https://commons.wikimedia.org/wiki/File:Electric_Peak_from_Bunsen_Peak_summit_(35632126421).jpg) by Yellowstone National Park, Public domain
+- mountains/037.jpg: [Sephulcher Mountain and Electric Peak from Moutn Everts (27440004867).jpg](https://commons.wikimedia.org/wiki/File:Sephulcher_Mountain_and_Electric_Peak_from_Moutn_Everts_(27440004867).jpg) by Yellowstone National Park, Public domain
+- mountains/038.jpg: [Views of Electric Peak along the Sepulcher Mountain Trail (48080338097).jpg](https://commons.wikimedia.org/wiki/File:Views_of_Electric_Peak_along_the_Sepulcher_Mountain_Trail_(48080338097).jpg) by Yellowstone National Park, Public domain
+- mountains/039.jpg: [Hoodoo Peak framed by features in Hoodoo Basin.jpg](https://commons.wikimedia.org/wiki/File:Hoodoo_Peak_framed_by_features_in_Hoodoo_Basin.jpg) by Yellowstone National Park, Public domain
+- mountains/040.jpg: [Lamar Valley alpenglow (39092202075).jpg](https://commons.wikimedia.org/wiki/File:Lamar_Valley_alpenglow_(39092202075).jpg) by Yellowstone National Park, Public domain
+- mountains/041.jpg: [Lamar Valley from Specimen Ridge (36396405503).jpg](https://commons.wikimedia.org/wiki/File:Lamar_Valley_from_Specimen_Ridge_(36396405503).jpg) by Yellowstone National Park, Public domain
+- mountains/042.jpg: [Sepulcher Mountain summit views of Electric Peak (48080242136).jpg](https://commons.wikimedia.org/wiki/File:Sepulcher_Mountain_summit_views_of_Electric_Peak_(48080242136).jpg) by Yellowstone National Park, Public domain
+- mountains/043.jpg: [Sunset behind Electric Peak from Bunsen Peak (48120847428).jpg](https://commons.wikimedia.org/wiki/File:Sunset_behind_Electric_Peak_from_Bunsen_Peak_(48120847428).jpg) by Yellowstone National Park, Public domain
+- mountains/044.jpg: [Mountain valley in the spring (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_valley_in_the_spring_(Unsplash).jpg) by Greg Rakozy grakozy, CC0
+- mountains/045.jpg: [Peak 11497 in Wyoming.jpg](https://commons.wikimedia.org/wiki/File:Peak_11497_in_Wyoming.jpg) by Yellowstone National Park, Public domain
+- mountains/046.jpg: [Queen Valley overlooking Ryan Mountain at sunset (50065968961).jpg](https://commons.wikimedia.org/wiki/File:Queen_Valley_overlooking_Ryan_Mountain_at_sunset_(50065968961).jpg) by Joshua Tree National Park, Public domain
+- mountains/047.jpg: [Views of the Washburn Range from Mt. Everts (48234146931).jpg](https://commons.wikimedia.org/wiki/File:Views_of_the_Washburn_Range_from_Mt._Everts_(48234146931).jpg) by Yellowstone National Park, Public domain
+- mountains/048.jpg: [Views of Hoyt Peak and the Absaroka Range from Avalanche Peak (48602477286).jpg](https://commons.wikimedia.org/wiki/File:Views_of_Hoyt_Peak_and_the_Absaroka_Range_from_Avalanche_Peak_(48602477286).jpg) by Yellowstone National Park, Public domain
+- mountains/049.jpg: [Swiss Alps, Switzerland (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Swiss_Alps,_Switzerland_(Unsplash).jpg) by René Reichelt kaarl, CC0
+- mountains/050.jpg: [Bunsen Peak sunset (48120856598).jpg](https://commons.wikimedia.org/wiki/File:Bunsen_Peak_sunset_(48120856598).jpg) by Yellowstone National Park, Public domain
+- mountains/051.jpg: [Views of the Gallatin Range from the Sepulcher Mountain Trail (48080273413).jpg](https://commons.wikimedia.org/wiki/File:Views_of_the_Gallatin_Range_from_the_Sepulcher_Mountain_Trail_(48080273413).jpg) by Yellowstone National Park, Public domain
+- mountains/052.jpg: [Bunsen Peak summit views (34922714804).jpg](https://commons.wikimedia.org/wiki/File:Bunsen_Peak_summit_views_(34922714804).jpg) by Yellowstone National Park, Public domain
+- mountains/053.jpg: [Mountain peak in a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_peak_in_a_lake_(Unsplash).jpg) by Orlova Maria orlovamaria, CC0
+- mountains/054.jpg: [Teton Mountain Range visible near West Thumb (32977909544).jpg](https://commons.wikimedia.org/wiki/File:Teton_Mountain_Range_visible_near_West_Thumb_(32977909544).jpg) by Yellowstone National Park, Public domain
+- mountains/055.jpg: [View of Electric Peak from Sepulcher Mountain (37064287061).jpg](https://commons.wikimedia.org/wiki/File:View_of_Electric_Peak_from_Sepulcher_Mountain_(37064287061).jpg) by Yellowstone National Park, Public domain
+- mountains/056.jpg: [Teton Range and Yellowstone Lake from Avalanche Peak (48602549882).jpg](https://commons.wikimedia.org/wiki/File:Teton_Range_and_Yellowstone_Lake_from_Avalanche_Peak_(48602549882).jpg) by Yellowstone National Park, Public domain
+- mountains/057.jpg: [Rocky Mountain Peaks (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_Mountain_Peaks_(Unsplash).jpg) by Erik Ringsmuth erikringsmuth, CC0
+- mountains/058.jpg: [Mountain valley seen through a rock gap (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_valley_seen_through_a_rock_gap_(Unsplash).jpg) by Torbjorn Sandbakk torbjs, CC0
+- mountains/059.jpg: [The Teton Range from Bunsen Peak summit (34922727734).jpg](https://commons.wikimedia.org/wiki/File:The_Teton_Range_from_Bunsen_Peak_summit_(34922727734).jpg) by Yellowstone National Park, Public domain
+
+## Sea & coast (sea)
+
+- sea/000.jpg: [Rocky coast tidepools (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_coast_tidepools_(Unsplash).jpg) by juan manuel mendez juanma, CC0
+- sea/001.jpg: [Beautiful cliff around beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Beautiful_cliff_around_beach_(Unsplash).jpg) by Joseph Barrientos jbcreate_, CC0
+- sea/002.jpg: [Christoffer Engström 2017 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Christoffer_Engstr%C3%B6m_2017_(Unsplash).jpg) by Christoffer Engström christoffere, CC0
+- sea/003.jpg: [Ocean and waves (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_and_waves_(Unsplash).jpg) by Esther Cuan esthercuan, CC0
+- sea/004.jpg: [Rocky coast 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_coast_1_(Unsplash).jpg) by Phil Evans perthhealthcoach, CC0
+- sea/005.jpg: [Big ocean wave splash (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Big_ocean_wave_splash_(Unsplash).jpg) by Riaan Myburgh movemeriaan, CC0
+- sea/006.jpg: [Kite and exciting beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Kite_and_exciting_beach_(Unsplash).jpg) by Denin Williams deninwilliams, CC0
+- sea/007.jpg: [Ana Gabriel 2015-02-24 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ana_Gabriel_2015-02-24_(Unsplash).jpg) by Ana Gabriel agabriel, CC0
+- sea/008.jpg: [Sea Cliff Bridge, Clifton, Australia (Unsplash c5okldhIlQU).jpg](https://commons.wikimedia.org/wiki/File:Sea_Cliff_Bridge,_Clifton,_Australia_(Unsplash_c5okldhIlQU).jpg) by Blake Lisk blakeliskphoto, CC0
+- sea/009.jpg: [Napali Coast (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Napali_Coast_(Unsplash).jpg) by Jakob Owens jakobowens1, CC0
+- sea/010.jpg: [Wavy ocean at beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wavy_ocean_at_beach_(Unsplash).jpg) by Sebastien Gabriel sgabriel, CC0
+- sea/011.jpg: [Bodega Bay ocean (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Bodega_Bay_ocean_(Unsplash).jpg) by Ryan Moreno ryanmoreno, CC0
+- sea/012.jpg: [Rocky beach 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_beach_1_(Unsplash).jpg) by Kate Geraets kategeraets, CC0
+- sea/013.jpg: [Pacifica, United States (Unsplash dVmmlHPtEoE).jpg](https://commons.wikimedia.org/wiki/File:Pacifica,_United_States_(Unsplash_dVmmlHPtEoE).jpg) by Nadine Shaabana nadineshaabana, CC0
+- sea/014.jpg: [Ocean Foam (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_Foam_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
+- sea/015.jpg: [Ocean waves on overcast day (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_waves_on_overcast_day_(Unsplash).jpg) by Aleks Dahlberg aleksdahlberg, CC0
+- sea/016.jpg: [Ocean waves rippling (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_waves_rippling_(Unsplash).jpg) by Tim Marshall timmarshall, CC0
+- sea/017.jpg: [Ocean rocky coast (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_rocky_coast_(Unsplash).jpg) by Dominik Lange the_real_napster, CC0
+- sea/018.jpg: [HMB (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:HMB_(Unsplash).jpg) by Josh Austin joshaustin, CC0
+- sea/019.jpg: [Waves on a rocky coast (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Waves_on_a_rocky_coast_(Unsplash).jpg) by Jakub Gorajek cinegeek, CC0
+- sea/020.jpg: [Rough ocean crashing on beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rough_ocean_crashing_on_beach_(Unsplash).jpg) by Blair Fraser mrblairfraser, CC0
+- sea/021.jpg: [Cliffs by the ocean bay (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cliffs_by_the_ocean_bay_(Unsplash).jpg) by Emilce Giardino yeuxbleupale, CC0
+- sea/022.jpg: [Ocean waves at Karwia beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_waves_at_Karwia_beach_(Unsplash).jpg) by Kamil Manka kamman, CC0
+- sea/023.jpg: [Island of Hawai'i, United States (Unsplash nIA5GpqvYdM).jpg](https://commons.wikimedia.org/wiki/File:Island_of_Hawai%27i,_United_States_(Unsplash_nIA5GpqvYdM).jpg) by Sarah Humer sarahhumer, CC0
+- sea/024.jpg: [Ocean Spray (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_Spray_(Unsplash).jpg) by Levi Morsy levim, CC0
+- sea/025.jpg: [Ocean wave on beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_wave_on_beach_(Unsplash).jpg) by Israel Sundseth kappuru, CC0
+- sea/026.jpg: [Seaside Cliffs (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Seaside_Cliffs_(Unsplash).jpg) by Josh Aarons mrjoshuahh, CC0
+- sea/027.jpg: [White cliffs (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_cliffs_(Unsplash).jpg) by Stanley Dai tiggerstan, CC0
+- sea/028.jpg: [Sandy rock beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandy_rock_beach_(Unsplash).jpg) by Colton Brown intrepid, CC0
+- sea/029.jpg: [Sightseeing On The Beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sightseeing_On_The_Beach_(Unsplash).jpg) by Masha Danilova mashaissomasha, CC0
+- sea/030.jpg: [Vermont ocean wave (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Vermont_ocean_wave_(Unsplash).jpg) by Daniel Rose daniel_rose, CC0
+- sea/031.jpg: [Green Cliff Calm Sea (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Green_Cliff_Calm_Sea_(Unsplash).jpg) by Blair Fraser mrblairfraser, CC0
+- sea/032.jpg: [Rocky coast (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rocky_coast_(Unsplash).jpg) by Sergei Akulich sakulich, CC0
+- sea/033.jpg: [Paradise (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Paradise_(Unsplash).jpg) by Matty Adame omgitsmattyvee, CC0
+- sea/034.jpg: [Cliffs (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cliffs_(Unsplash).jpg) by Matt Howard thematthoward, CC0
+- sea/035.jpg: [Ocean waves drone view (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ocean_waves_drone_view_(Unsplash).jpg) by Matthew Kane matthewkane, CC0
+- sea/036.jpg: [Big ocean surf wave (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Big_ocean_surf_wave_(Unsplash).jpg) by Austin Schmid schmidy, CC0
+- sea/037.jpg: [Green hills along the coast (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Green_hills_along_the_coast_(Unsplash).jpg) by Sebastien Gabriel sgabriel, CC0
+- sea/038.jpg: [Rough ocean crashing on rocks (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rough_ocean_crashing_on_rocks_(Unsplash).jpg) by George Hiles hilesy, CC0
+- sea/039.jpg: [Cape Peninsula - CapePeninsula4306.jpg](https://commons.wikimedia.org/wiki/File:Cape_Peninsula_-_CapePeninsula4306.jpg) by lumoplank, CC0
+- sea/040.jpg: [Rialto beach ocean seastacks waves cbubar 2015 (22478978913).jpg](https://commons.wikimedia.org/wiki/File:Rialto_beach_ocean_seastacks_waves_cbubar_2015_(22478978913).jpg) by Olympic National Park, Public domain
+- sea/041.jpg: [Sea cliffs (33565283981).jpg](https://commons.wikimedia.org/wiki/File:Sea_cliffs_(33565283981).jpg) by Katmai National Park and Preserve, Public domain
+- sea/042.jpg: [Fog and sea cliffs (33695858635).jpg](https://commons.wikimedia.org/wiki/File:Fog_and_sea_cliffs_(33695858635).jpg) by Katmai National Park and Preserve, Public domain
+- sea/043.jpg: [Sea cliffs and waterfall2 (33694955695).jpg](https://commons.wikimedia.org/wiki/File:Sea_cliffs_and_waterfall2_(33694955695).jpg) by Katmai National Park and Preserve, Public domain
+- sea/044.jpg: [Sea cliffs and waterfall3 (33565470231).jpg](https://commons.wikimedia.org/wiki/File:Sea_cliffs_and_waterfall3_(33565470231).jpg) by Katmai National Park and Preserve, Public domain
+- sea/045.jpg: [Sea cliffs and waterfall (32881779893).jpg](https://commons.wikimedia.org/wiki/File:Sea_cliffs_and_waterfall_(32881779893).jpg) by Katmai National Park and Preserve, Public domain
+- sea/046.jpg: [Des roches taillées par les flots des eaux au buffle noir au parc national de la bénoué au Cameroun 3.jpg](https://commons.wikimedia.org/wiki/File:Des_roches_taill%C3%A9es_par_les_flots_des_eaux_au_buffle_noir_au_parc_national_de_la_b%C3%A9nou%C3%A9_au_Cameroun_3.jpg) by OUMAROU OB, CC0
+- sea/047.jpg: [Waves kalaloch south beach campground coast tides spring d archuleta march 2015 (17125637818).jpg](https://commons.wikimedia.org/wiki/File:Waves_kalaloch_south_beach_campground_coast_tides_spring_d_archuleta_march_2015_(17125637818).jpg) by Olympic National Park, Public domain
+- sea/048.jpg: [Granite boulders and sea cliffs along Ocean Path, Acadia National Park, Maine.jpg](https://commons.wikimedia.org/wiki/File:Granite_boulders_and_sea_cliffs_along_Ocean_Path,_Acadia_National_Park,_Maine.jpg) by Z3lvs, CC0
+- sea/049.jpg: [Granite sea cliffs and surf along Ocean Path, Acadia National Park, Maine.jpg](https://commons.wikimedia.org/wiki/File:Granite_sea_cliffs_and_surf_along_Ocean_Path,_Acadia_National_Park,_Maine.jpg) by Z3lvs, CC0
+- sea/050.jpg: [Third beach rock spray ocean wave NPS Photo (17126204230).jpg](https://commons.wikimedia.org/wiki/File:Third_beach_rock_spray_ocean_wave_NPS_Photo_(17126204230).jpg) by Olympic National Park, Public domain
+- sea/051.jpg: [Corcovado National Park, Costa RIca 02.jpg](https://commons.wikimedia.org/wiki/File:Corcovado_National_Park,_Costa_RIca_02.jpg) by Bernard Gagnon, CC0
+- sea/052.jpg: [Waves breaking tides sea stack ocean rialto beach d archuleta march 06 2015 (17287769136).jpg](https://commons.wikimedia.org/wiki/File:Waves_breaking_tides_sea_stack_ocean_rialto_beach_d_archuleta_march_06_2015_(17287769136).jpg) by Olympic National Park, Public domain
+- sea/053.jpg: [Waves breaking tideas rialto beach c bubar march 06-2015 (17311890722).jpg](https://commons.wikimedia.org/wiki/File:Waves_breaking_tideas_rialto_beach_c_bubar_march_06-2015_(17311890722).jpg) by Olympic National Park, Public domain
+- sea/054.jpg: [Visitor running waves rialto beach tides safety surf coast c bubar march 06 2015 (17371641281).jpg](https://commons.wikimedia.org/wiki/File:Visitor_running_waves_rialto_beach_tides_safety_surf_coast_c_bubar_march_06_2015_(17371641281).jpg) by Olympic National Park, Public domain
+- sea/055.jpg: [Ocean swell from a winter storm far to the north thunders ashore as hazardous surf (con0004172745).jpg](https://commons.wikimedia.org/wiki/File:Ocean_swell_from_a_winter_storm_far_to_the_north_thunders_ashore_as_hazardous_surf_(con0004172745).jpg) by Frank Wells / NOAA Weather in Focus Photo Contest 2015, Public domain
+- sea/056.jpg: [Spring - Sand Beach.jpg](https://commons.wikimedia.org/wiki/File:Spring_-_Sand_Beach.jpg) by NPS, Public domain
+- sea/057.jpg: [Saginaw Bay shoreline muck. Bay City Park (4076018562).jpg](https://commons.wikimedia.org/wiki/File:Saginaw_Bay_shoreline_muck._Bay_City_Park_(4076018562).jpg) by NOAA Great Lakes Environmental Research Laboratory, Public domain
+- sea/058.jpg: [Colorful dories line the beach at Crashboat, Puerto Rico.jpg](https://commons.wikimedia.org/wiki/File:Colorful_dories_line_the_beach_at_Crashboat,_Puerto_Rico.jpg) by Photographer: William B. Folsom Affiliation: NOAA NMFS, Public domain
+- sea/059.jpg: [North Solana Beach, Looking South.jpg](https://commons.wikimedia.org/wiki/File:North_Solana_Beach,_Looking_South.jpg) by Z3lvs, CC0
+
+## Forests (forests)
+
+- forests/000.jpg: [Unique Trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Unique_Trees_(Unsplash).jpg) by Elliott Engelmann elliottengelmann, CC0
+- forests/001.jpg: [Ancient Bristlecone Pine Forest, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ancient_Bristlecone_Pine_Forest,_United_States_(Unsplash).jpg) by JOHN TOWNER heytowner, CC0
+- forests/002.jpg: [Lush green pine forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lush_green_pine_forest_(Unsplash).jpg) by Andrew Coelho andrewcoelho, CC0
+- forests/003.jpg: [Trees on the hilltop (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Trees_on_the_hilltop_(Unsplash).jpg) by Federico Bottos landscapeplaces, CC0
+- forests/004.jpg: [Thick pine forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Thick_pine_forest_(Unsplash).jpg) by Jude Dias judedias, CC0
+- forests/005.jpg: [Mixed coniferous forest under a pale sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mixed_coniferous_forest_under_a_pale_sky_(Unsplash).jpg) by Ian Keefe iankeefe, CC0
+- forests/006.jpg: [When trees fall. (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:When_trees_fall._(Unsplash).jpg) by Simon Matzinger 8moments, CC0
+- forests/007.jpg: [Road between dense trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Road_between_dense_trees_(Unsplash).jpg) by Jordan McQueen jordanfmcqueen, CC0
+- forests/008.jpg: [Bicycle in Vietnam forest trail (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Bicycle_in_Vietnam_forest_trail_(Unsplash).jpg) by Alphacolor 13 duck58cth, CC0
+- forests/009.jpg: [Ali Inay 2014-10-28 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Ali_Inay_2014-10-28_(Unsplash).jpg) by Ali Inay inayali, CC0
+- forests/010.jpg: [Misty coniferous forest on a slope (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_coniferous_forest_on_a_slope_(Unsplash).jpg) by Jon Flobrant jonflobrant, CC0
+- forests/011.jpg: [Foggy pine (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Foggy_pine_(Unsplash).jpg) by Vadim Sherbakov madebyvadim, CC0
+- forests/012.jpg: [Fractals (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fractals_(Unsplash).jpg) by Adam Torres aatorres, CC0
+- forests/013.jpg: [Warburton, Australia (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Warburton,_Australia_(Unsplash).jpg) by Arnaud Mesureur tbzr, CC0
+- forests/014.jpg: [A black forest walk (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_black_forest_walk_(Unsplash).jpg) by Nicolas Picard artnok, CC0
+- forests/015.jpg: [Autumn trail (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_trail_(Unsplash).jpg) by Taylor Swayze taylorgswayze, CC0
+- forests/016.jpg: [Road in a pine forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Road_in_a_pine_forest_(Unsplash).jpg) by Jake Melara jakemelara, CC0
+- forests/017.jpg: [Pine tree in forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Pine_tree_in_forest_(Unsplash).jpg) by Andrew Spencer andrew_spencer, CC0
+- forests/018.jpg: [Redwoods, Rotorua, New Zealand (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Redwoods,_Rotorua,_New_Zealand_(Unsplash).jpg) by Aaron Birch aaronbirch, CC0
+- forests/019.jpg: [Forest fence (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_fence_(Unsplash).jpg) by Sandis Helvigs sandishelvigs, CC0
+- forests/020.jpg: [Yellow sky over dark trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Yellow_sky_over_dark_trees_(Unsplash).jpg) by Gianne De Jesus gianne, CC0
+- forests/021.jpg: [Forest path at sunset (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_path_at_sunset_(Unsplash).jpg) by Sergei Akulich sakulich, CC0
+- forests/022.jpg: [Above the frozen forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Above_the_frozen_forest_(Unsplash).jpg) by adrian aows, CC0
+- forests/023.jpg: [Fog descending on a pine forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fog_descending_on_a_pine_forest_(Unsplash).jpg) by Pacific Austin _pacifist, CC0
+- forests/024.jpg: [Beata Ratuszniak 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Beata_Ratuszniak_2015_(Unsplash).jpg) by Beata Ratuszniak beataratuszniak, CC0
+- forests/025.jpg: [Forest clearing from above 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_clearing_from_above_1_(Unsplash).jpg) by Anton Gudkov apgudkov, CC0
+- forests/026.jpg: [Forest snow in sun (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_snow_in_sun_(Unsplash).jpg) by Jaxon Stevens lemonainc, CC0
+- forests/027.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 15.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_15.jpg) by Region 5 Photography, Public domain
+- forests/028.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 13.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_13.jpg) by Region 5 Photography, Public domain
+- forests/029.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 14.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_14.jpg) by Region 5 Photography, Public domain
+- forests/030.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 16.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_16.jpg) by Region 5 Photography, Public domain
+- forests/031.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 17.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_17.jpg) by Region 5 Photography, Public domain
+- forests/032.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 18.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_18.jpg) by Region 5 Photography, Public domain
+- forests/033.jpg: [Sawtooth Trail, Umpqua National Forest (25009866857).jpg](https://commons.wikimedia.org/wiki/File:Sawtooth_Trail,_Umpqua_National_Forest_(25009866857).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/034.jpg: [Tubal Cain Trail June 2017, Olympic National Forest by Michael Becker. (35311237360).jpg](https://commons.wikimedia.org/wiki/File:Tubal_Cain_Trail_June_2017,_Olympic_National_Forest_by_Michael_Becker._(35311237360).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/035.jpg: [Tubal Cain Trail June 2017, Olympic National Forest by Michael Becker 2 (34888965563).jpg](https://commons.wikimedia.org/wiki/File:Tubal_Cain_Trail_June_2017,_Olympic_National_Forest_by_Michael_Becker_2_(34888965563).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/036.jpg: [Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 19.jpg](https://commons.wikimedia.org/wiki/File:Hughes_Fire_burning_on_22_January_2025_and_firefighters_with_United_States_Forest_Service_(USFS)_-_19.jpg) by Region 5 Photography, Public domain
+- forests/037.jpg: [2016's Pioneer Fire, in the Boise National Forest (29431349738).jpg](https://commons.wikimedia.org/wiki/File:2016%27s_Pioneer_Fire,_in_the_Boise_National_Forest_(29431349738).jpg) by Forest Service, USDA, Public domain
+- forests/038.jpg: [Hiking Timberline trail, Mt Hood National Forest (36169867492).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Timberline_trail,_Mt_Hood_National_Forest_(36169867492).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/039.jpg: [Gifford Pinchot National Forest, Mt St Helens NVM, Coldwater Ridge and Toutle River (36361246123).jpg](https://commons.wikimedia.org/wiki/File:Gifford_Pinchot_National_Forest,_Mt_St_Helens_NVM,_Coldwater_Ridge_and_Toutle_River_(36361246123).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/040.jpg: [Hiking old growth forest trail, Gifford Pinchot National Forest (36361241453).jpg](https://commons.wikimedia.org/wiki/File:Hiking_old_growth_forest_trail,_Gifford_Pinchot_National_Forest_(36361241453).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/041.jpg: [Mt Hood from Timberline Trail, Mt Hood National Forest (37193483025).jpg](https://commons.wikimedia.org/wiki/File:Mt_Hood_from_Timberline_Trail,_Mt_Hood_National_Forest_(37193483025).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/042.jpg: [232 Trail work Skyline trail Rock Crusher, Mt Hood Nat'l Forest 1968 (36042442682).jpg](https://commons.wikimedia.org/wiki/File:232_Trail_work_Skyline_trail_Rock_Crusher,_Mt_Hood_Nat%27l_Forest_1968_(36042442682).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/043.jpg: [Lodgepole Pine Stand, Rogue River-Siskiyou National Forest (37110547885).jpg](https://commons.wikimedia.org/wiki/File:Lodgepole_Pine_Stand,_Rogue_River-Siskiyou_National_Forest_(37110547885).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/044.jpg: [PINE FOREST BY UKIAH OREGON-UMATILLA (25115896459).jpg](https://commons.wikimedia.org/wiki/File:PINE_FOREST_BY_UKIAH_OREGON-UMATILLA_(25115896459).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/045.jpg: [Hiking Timberline Trail, Pacific Crest Trail, Mt Hood National Forest (36169868832).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Timberline_Trail,_Pacific_Crest_Trail,_Mt_Hood_National_Forest_(36169868832).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/046.jpg: [Hiking Ladd Canyon Timberline Trail, Mt Hood National Forest (35941817820).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Ladd_Canyon_Timberline_Trail,_Mt_Hood_National_Forest_(35941817820).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/047.jpg: [Fremont Winema National Forest, thinned ponderosa pine stand (36168566232).jpg](https://commons.wikimedia.org/wiki/File:Fremont_Winema_National_Forest,_thinned_ponderosa_pine_stand_(36168566232).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/048.jpg: [Fremont Winema National Forest, thinned ponderosa pine stand (36168574322).jpg](https://commons.wikimedia.org/wiki/File:Fremont_Winema_National_Forest,_thinned_ponderosa_pine_stand_(36168574322).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/049.jpg: [Ochoco National Forest, thinned ponderosa pine stand (36547740666).jpg](https://commons.wikimedia.org/wiki/File:Ochoco_National_Forest,_thinned_ponderosa_pine_stand_(36547740666).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/050.jpg: [2016. Jeff Mai (left) and Mark Zweifler, both with the Forest Health Technology Enterprise Team, discussing Digital Mobile Scetchmapping System (DMSM) challenges. Western states fly-in. Sand Point, Idaho. (36524638446).jpg](https://commons.wikimedia.org/wiki/File:2016._Jeff_Mai_(left)_and_Mark_Zweifler,_both_with_the_Forest_Health_Technology_Enterprise_Team,_discussing_Digital_Mobile_Scetchmapping_System_(DMSM)_challenges._Western_states_fly-in._Sand_Point,_Idaho._(36524638446).jpg) by R6, State &amp; Private Forestry, Forest Health Protection, Public domain
+- forests/051.jpg: [Cliffside Trail to Mt Baker, Mt Baker Snoqualmie National Forest (32107877305).jpg](https://commons.wikimedia.org/wiki/File:Cliffside_Trail_to_Mt_Baker,_Mt_Baker_Snoqualmie_National_Forest_(32107877305).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/052.jpg: [Start of Divide Trail leading to Kelly Butte Lookout, Mt Baker Snoqualmie National Forest (31301544973).jpg](https://commons.wikimedia.org/wiki/File:Start_of_Divide_Trail_leading_to_Kelly_Butte_Lookout,_Mt_Baker_Snoqualmie_National_Forest_(31301544973).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/053.jpg: [Volunteer Clean Up Group on Trail, Mt Baker Snoqualmie National Forest (31989526581).jpg](https://commons.wikimedia.org/wiki/File:Volunteer_Clean_Up_Group_on_Trail,_Mt_Baker_Snoqualmie_National_Forest_(31989526581).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/054.jpg: [Further along the Divide Trail heading to Kelly Butte Lookout, Mt Baker Snoqualmie National Forest (31736470010).jpg](https://commons.wikimedia.org/wiki/File:Further_along_the_Divide_Trail_heading_to_Kelly_Butte_Lookout,_Mt_Baker_Snoqualmie_National_Forest_(31736470010).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/055.jpg: [20190923-MountHood-CMR-0761a (48871189723).jpg](https://commons.wikimedia.org/wiki/File:20190923-MountHood-CMR-0761a_(48871189723).jpg) by Forest Service, USDA, Public domain
+- forests/056.jpg: [Tunnel Creek Trail, Olympic National Forest (22969320773).jpg](https://commons.wikimedia.org/wiki/File:Tunnel_Creek_Trail,_Olympic_National_Forest_(22969320773).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/057.jpg: [Pine Forest Grove at Joseph Canyon, Wallowa Whitman National Forest (25105124686).jpg](https://commons.wikimedia.org/wiki/File:Pine_Forest_Grove_at_Joseph_Canyon,_Wallowa_Whitman_National_Forest_(25105124686).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- forests/058.jpg: [Fallen Tree in Santa Fe National Forest, New Mexico.jpg](https://commons.wikimedia.org/wiki/File:Fallen_Tree_in_Santa_Fe_National_Forest,_New_Mexico.jpg) by Winter.lbbh, CC0
+- forests/059.jpg: [Mt. Baker-Snoqualmie National Forest GAOA Fire and Ice Trail Heather Meadows-8 (54265730515).jpg](https://commons.wikimedia.org/wiki/File:Mt._Baker-Snoqualmie_National_Forest_GAOA_Fire_and_Ice_Trail_Heather_Meadows-8_(54265730515).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+
+## Waterfalls (waterfalls)
+
+- waterfalls/000.jpg: [Green cascade in Bridal Veil Falls (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Green_cascade_in_Bridal_Veil_Falls_(Unsplash).jpg) by Tim Mossholder timmossholder, CC0
+- waterfalls/001.jpg: [Waterfall on a green cliff (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Waterfall_on_a_green_cliff_(Unsplash).jpg) by veeterzy veeterzy, CC0
+- waterfalls/002.jpg: [Blue stream with a waterfall (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Blue_stream_with_a_waterfall_(Unsplash).jpg) by Steve Bittinger sbittinger, CC0
+- waterfalls/003.jpg: [Blair Fraser 2015-06-08 (Unsplash t81G1Kd9u8E).jpg](https://commons.wikimedia.org/wiki/File:Blair_Fraser_2015-06-08_(Unsplash_t81G1Kd9u8E).jpg) by Blair Fraser mrblairfraser, CC0
+- waterfalls/004.jpg: [Tyson Dudley 2016-10-23 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Tyson_Dudley_2016-10-23_(Unsplash).jpg) by Tyson Dudley ty_dudley, CC0
+- waterfalls/005.jpg: [Caleb Ralston 2015-06-11 (Unsplash 6xHuEXwKEII).jpg](https://commons.wikimedia.org/wiki/File:Caleb_Ralston_2015-06-11_(Unsplash_6xHuEXwKEII).jpg) by Caleb Ralston calebralston, CC0
+- waterfalls/006.jpg: [Peaceful waterfall (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Peaceful_waterfall_(Unsplash).jpg) by Jeffrey Workman jeffreyp, CC0
+- waterfalls/007.jpg: [Mossy rock mountain and waterfall (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mossy_rock_mountain_and_waterfall_(Unsplash).jpg) by Jacek Smoter jack070, CC0
+- waterfalls/008.jpg: [Gibbon Falls along the river (53118538824).jpg](https://commons.wikimedia.org/wiki/File:Gibbon_Falls_along_the_river_(53118538824).jpg) by Yellowstone National Park, Public domain
+- waterfalls/009.jpg: [Lewis Falls and River (48637716766).jpg](https://commons.wikimedia.org/wiki/File:Lewis_Falls_and_River_(48637716766).jpg) by Yellowstone National Park, Public domain
+- waterfalls/010.jpg: [Osprey Falls and Gardner River (42525362594).jpg](https://commons.wikimedia.org/wiki/File:Osprey_Falls_and_Gardner_River_(42525362594).jpg) by Yellowstone National Park, Public domain
+- waterfalls/011.jpg: [Saint Mary Falls.jpg](https://commons.wikimedia.org/wiki/File:Saint_Mary_Falls.jpg) by GlacierNPS, Public domain
+- waterfalls/012.jpg: [Brooks Falls (33931378340).jpg](https://commons.wikimedia.org/wiki/File:Brooks_Falls_(33931378340).jpg) by Katmai National Park and Preserve, Public domain
+- waterfalls/013.jpg: [Colorado River, Grand Canyon, below Lava Falls which is seen in the middle distance Arizona n d (16750485688).jpg](https://commons.wikimedia.org/wiki/File:Colorado_River,_Grand_Canyon,_below_Lava_Falls_which_is_seen_in_the_middle_distance_Arizona_n_d_(16750485688).jpg) by U.S. Geological Survey, Public domain
+- waterfalls/014.jpg: [Monument Falls, GNP.jpg](https://commons.wikimedia.org/wiki/File:Monument_Falls,_GNP.jpg) by GlacierNPS, Public domain
+- waterfalls/015.jpg: [Monument Falls aerial.jpg](https://commons.wikimedia.org/wiki/File:Monument_Falls_aerial.jpg) by GlacierNPS, Public domain
+- waterfalls/016.jpg: [Murchison falls National Park.2.jpg](https://commons.wikimedia.org/wiki/File:Murchison_falls_National_Park.2.jpg) by Ssemmanda will, CC0
+- waterfalls/017.jpg: [Double rainbow at the Lower Falls of the Yellowstone River (14995661458).jpg](https://commons.wikimedia.org/wiki/File:Double_rainbow_at_the_Lower_Falls_of_the_Yellowstone_River_(14995661458).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- waterfalls/018.jpg: [Upper Falls as seen from Upper Falls Viewpoint (20700905334).jpg](https://commons.wikimedia.org/wiki/File:Upper_Falls_as_seen_from_Upper_Falls_Viewpoint_(20700905334).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- waterfalls/019.jpg: [Lower Falls of the Yellowstone River (25770029703).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River_(25770029703).jpg) by Yellowstone National Park, Public domain
+- waterfalls/020.jpg: [View of river at brink of the Upper Falls of the Yellowstone (39895911221).jpg](https://commons.wikimedia.org/wiki/File:View_of_river_at_brink_of_the_Upper_Falls_of_the_Yellowstone_(39895911221).jpg) by Yellowstone National Park, Public domain
+- waterfalls/021.jpg: [Upper Lewis River Falls, Gifford Pinchot National Forest (36777829900).jpg](https://commons.wikimedia.org/wiki/File:Upper_Lewis_River_Falls,_Gifford_Pinchot_National_Forest_(36777829900).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- waterfalls/022.jpg: [Columbia River Gorge NSA, Multnomah Falls, winter.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_NSA,_Multnomah_Falls,_winter.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/023.jpg: [Lower Shepperds Dell Falls, Columbia River Gorge National Scenic Area.jpg](https://commons.wikimedia.org/wiki/File:Lower_Shepperds_Dell_Falls,_Columbia_River_Gorge_National_Scenic_Area.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/024.jpg: [Multnomah Falls and Mist, Columbia River Gorge National Scenic Area - 19.jpg](https://commons.wikimedia.org/wiki/File:Multnomah_Falls_and_Mist,_Columbia_River_Gorge_National_Scenic_Area_-_19.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/025.jpg: [Wahclella Falls and Boulders, Columbia River Gorge National Scenic Area - 14.jpg](https://commons.wikimedia.org/wiki/File:Wahclella_Falls_and_Boulders,_Columbia_River_Gorge_National_Scenic_Area_-_14.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/026.jpg: [Columbia River Gorge National Scenic Area Rainbow at Multnomah Falls - 5.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area_Rainbow_at_Multnomah_Falls_-_5.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/027.jpg: [Brink of the Lower Falls of the Yellowstone River (15191851655).jpg](https://commons.wikimedia.org/wiki/File:Brink_of_the_Lower_Falls_of_the_Yellowstone_River_(15191851655).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- waterfalls/028.jpg: [Lower Falls of the Yellowstone River (25235086357).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River_(25235086357).jpg) by Yellowstone National Park, Public domain
+- waterfalls/029.jpg: [Munra Falls on the Wahclella Falls Trail- Columbia River Gorge.jpg](https://commons.wikimedia.org/wiki/File:Munra_Falls_on_the_Wahclella_Falls_Trail-_Columbia_River_Gorge.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/030.jpg: [Wahclella Falls Trail- Columbia River Gorge.jpg](https://commons.wikimedia.org/wiki/File:Wahclella_Falls_Trail-_Columbia_River_Gorge.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/031.jpg: [Rainine Falls Trail on the Rogue River (34836029322).jpg](https://commons.wikimedia.org/wiki/File:Rainine_Falls_Trail_on_the_Rogue_River_(34836029322).jpg) by Bureau of Land Management Oregon and Washington from Portland, America, Public domain
+- waterfalls/032.jpg: [Lower Falls of the Yellowstone River (28883663663).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River_(28883663663).jpg) by Yellowstone National Park, Public domain
+- waterfalls/033.jpg: [Rose River Falls (9600043690).jpg](https://commons.wikimedia.org/wiki/File:Rose_River_Falls_(9600043690).jpg) by Shenandoah National Park from Virginia, Public domain
+- waterfalls/034.jpg: [Waterfall, Billy Barquedier National Park, Belize 02.jpg](https://commons.wikimedia.org/wiki/File:Waterfall,_Billy_Barquedier_National_Park,_Belize_02.jpg) by Belizod, CC0
+- waterfalls/035.jpg: [Waterfalls in Olympic National Park.jpg](https://commons.wikimedia.org/wiki/File:Waterfalls_in_Olympic_National_Park.jpg) by PixiePossum, CC0
+- waterfalls/036.jpg: [Yellowstone National Park - HCP - October 27, 2022 - 131 - Mystic Falls Trail.jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_HCP_-_October_27,_2022_-_131_-_Mystic_Falls_Trail.jpg) by Vulturesong, CC0
+- waterfalls/037.jpg: [Yellowstone National Park - HCP - October 27, 2022 - 133 - Mystic Falls Trail.jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_-_HCP_-_October_27,_2022_-_133_-_Mystic_Falls_Trail.jpg) by Vulturesong, CC0
+- waterfalls/038.jpg: [Cascade Creek flowing past boulders and conifers, Cascade Canyon, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Cascade_Creek_flowing_past_boulders_and_conifers,_Cascade_Canyon,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/039.jpg: [Cascade Creek in Cascade Canyon, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Cascade_Creek_in_Cascade_Canyon,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/040.jpg: [Conifers and a rock overhang beside Cascade Creek, Cascade Canyon, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Conifers_and_a_rock_overhang_beside_Cascade_Creek,_Cascade_Canyon,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/041.jpg: [Boulders beside Cascade Creek below a Teton peak, Cascade Canyon, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Boulders_beside_Cascade_Creek_below_a_Teton_peak,_Cascade_Canyon,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/042.jpg: [Cascade Creek winding through a meadow below Teton peaks, Cascade Canyon, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Cascade_Creek_winding_through_a_meadow_below_Teton_peaks,_Cascade_Canyon,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/043.jpg: [Cascade Canyon Trail through conifers, Grand Teton National Park.jpg](https://commons.wikimedia.org/wiki/File:Cascade_Canyon_Trail_through_conifers,_Grand_Teton_National_Park.jpg) by Z3lvs, CC0
+- waterfalls/044.jpg: [Lower Falls of the Yellowstone River (29425702121).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River_(29425702121).jpg) by Yellowstone National Park, Public domain
+- waterfalls/045.jpg: [Upper Falls of the Yellowstone River (29397319952).jpg](https://commons.wikimedia.org/wiki/File:Upper_Falls_of_the_Yellowstone_River_(29397319952).jpg) by Yellowstone National Park, Public domain
+- waterfalls/046.jpg: [Columbia River Gorge NSA- Multnomah Falls Lodge - 3.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_NSA-_Multnomah_Falls_Lodge_-_3.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/047.jpg: [Columbia River Gorge NSA- Multnomah Falls Lodge - 4.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_NSA-_Multnomah_Falls_Lodge_-_4.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/048.jpg: [Columbia River Gorge NSA- Multnomah Falls Lodge - 7.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_NSA-_Multnomah_Falls_Lodge_-_7.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/049.jpg: [Columbia River Gorge National Scenic Area Multnomah Falls - 7.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area_Multnomah_Falls_-_7.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/050.jpg: [Columbia River Gorge National Scenic Area, Multnomah Falls Lodge - 8.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area,_Multnomah_Falls_Lodge_-_8.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/051.jpg: [Columbia River Gorge National Scenic Area Multnomah Falls - 5.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area_Multnomah_Falls_-_5.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/052.jpg: [Lower Falls of the Yellowstone River, Yellowstone National Park, Wyoming (13966642971).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River,_Yellowstone_National_Park,_Wyoming_(13966642971).jpg) by U.S. Geological Survey from Reston, VA, USA, Public domain
+- waterfalls/053.jpg: [Fall Creek Falls along the South Fork of the Snake River (23633567580).jpg](https://commons.wikimedia.org/wiki/File:Fall_Creek_Falls_along_the_South_Fork_of_the_Snake_River_(23633567580).jpg) by BLMIdaho, Public domain
+- waterfalls/054.jpg: [Butte Creek Falls, Cascade Mountains (14000294637).jpg](https://commons.wikimedia.org/wiki/File:Butte_Creek_Falls,_Cascade_Mountains_(14000294637).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- waterfalls/055.jpg: [Columbia River Gorge National Scenic Area Latourell Falls - 2.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area_Latourell_Falls_-_2.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/056.jpg: [Columbia River Gorge National Scenic Area Latourell Falls - 3.jpg](https://commons.wikimedia.org/wiki/File:Columbia_River_Gorge_National_Scenic_Area_Latourell_Falls_-_3.jpg) by Forest Service Pacific Northwest Region, Public domain
+- waterfalls/057.jpg: [Steelhead Falls on the Deschutes River (15176836240).jpg](https://commons.wikimedia.org/wiki/File:Steelhead_Falls_on_the_Deschutes_River_(15176836240).jpg) by Lisa Clark; Bureau of Land Management Oregon and Washington, Public domain
+- waterfalls/058.jpg: [Lower Falls of the Yellowstone River (5b0863ba-1dd8-b71b-0bd0-e5a276600176).jpg](https://commons.wikimedia.org/wiki/File:Lower_Falls_of_the_Yellowstone_River_(5b0863ba-1dd8-b71b-0bd0-e5a276600176).jpg) by NPS/Jim Peaco, Public domain
+- waterfalls/059.jpg: [Upper Falls of the Yellowstone River from across the canyon. (5b641699-1dd8-b71b-0bdf-bb2c6292321a).jpg](https://commons.wikimedia.org/wiki/File:Upper_Falls_of_the_Yellowstone_River_from_across_the_canyon._(5b641699-1dd8-b71b-0bdf-bb2c6292321a).jpg) by Neal Herbert, Public domain
+
+## Snow (snow)
+
+- snow/000.jpg: [Snowy mountains in Yellowstone (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountains_in_Yellowstone_(Unsplash).jpg) by Trevor Wilson clevertrevor, CC0
+- snow/001.jpg: [Icy Mountains (Unsplash k7XWLQN-f9g).jpg](https://commons.wikimedia.org/wiki/File:Icy_Mountains_(Unsplash_k7XWLQN-f9g).jpg) by Roman Pohorecki romanp, CC0
+- snow/002.jpg: [Snowy mountain in Nelson Lakes National Park (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountain_in_Nelson_Lakes_National_Park_(Unsplash).jpg) by Alex Siale alexsialecreative, CC0
+- snow/003.jpg: [Yosemite National Park trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_trees_(Unsplash).jpg) by Stanley Dai tiggerstan, CC0
+- snow/004.jpg: [Hiking on a snowy mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_on_a_snowy_mountain_(Unsplash).jpg) by Ezra Jeffrey emcomeau, CC0
+- snow/005.jpg: [Gray SUV mountains banff (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Gray_SUV_mountains_banff_(Unsplash).jpg) by Ezra Jeffrey emcomeau, CC0
+- snow/006.jpg: [Bryce Canyon After Snow (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Bryce_Canyon_After_Snow_(Unsplash).jpg) by Emanuel Hahn hahnbo, CC0
+- snow/007.jpg: [Shallow stream in the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shallow_stream_in_the_mountains_(Unsplash).jpg) by Sergei Akulich sakulich, CC0
+- snow/008.jpg: [Storm hike (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Storm_hike_(Unsplash).jpg) by Brent Olson helixgames, CC0
+- snow/009.jpg: [Sunrise Bettmerhorn snowy mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrise_Bettmerhorn_snowy_mountains_(Unsplash).jpg) by Sam Ferrara samferrara, CC0
+- snow/010.jpg: [Pyramids of Chile (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Pyramids_of_Chile_(Unsplash).jpg) by Ciprian Morar ciprianmorar, CC0
+- snow/011.jpg: [Tall snowy peak in the sun (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Tall_snowy_peak_in_the_sun_(Unsplash).jpg) by Les Anderson lesanderson, CC0
+- snow/012.jpg: [Snowy, rocky mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy,_rocky_mountain_(Unsplash).jpg) by Stas Kulesh kulesh, CC0
+- snow/013.jpg: [Skiing between the snow-topped trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Skiing_between_the_snow-topped_trees_(Unsplash).jpg) by Les Anderson lesanderson, CC0
+- snow/014.jpg: [White mountains near evergreen woods (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_mountains_near_evergreen_woods_(Unsplash).jpg) by Sam Ferrara samferrara, CC0
+- snow/015.jpg: [Grassy snowy mountains, Geiranger (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Grassy_snowy_mountains,_Geiranger_(Unsplash).jpg) by Cosmic Timetraveler atw, CC0
+- snow/016.jpg: [Sun-kissed skies, river and snowy mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sun-kissed_skies,_river_and_snowy_mountains_(Unsplash).jpg) by Blake Richard Verdoorn blakeverdoorn, CC0
+- snow/017.jpg: [Forest and snowy mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Forest_and_snowy_mountain_(Unsplash).jpg) by Bolun Yan bolun, CC0
+- snow/018.jpg: [Lake along jagged mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lake_along_jagged_mountains_(Unsplash).jpg) by Cam Adams camadams, CC0
+- snow/019.jpg: [Orange sky over the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Orange_sky_over_the_mountains_(Unsplash).jpg) by Pietro De Grandi peter_mc_greats, CC0
+- snow/020.jpg: [Stream near a white mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stream_near_a_white_mountain_(Unsplash).jpg) by adrian aows, CC0
+- snow/021.jpg: [Walking winter mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Walking_winter_mountains_(Unsplash).jpg) by rui LI lirui, CC0
+- snow/022.jpg: [Fog over the Snow Topped pines (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fog_over_the_Snow_Topped_pines_(Unsplash).jpg) by Samuel Pagel spagel5, CC0
+- snow/023.jpg: [Robin on pine tree and snow (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Robin_on_pine_tree_and_snow_(Unsplash).jpg) by Biel Morro bielmb, CC0
+- snow/024.jpg: [Snow covered road (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_covered_road_(Unsplash).jpg) by Todd Torabi torabi77, CC0
+- snow/025.jpg: [Athabasca Glacier (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Athabasca_Glacier_(Unsplash).jpg) by adrian aows, CC0
+- snow/026.jpg: [Mountaineers on a snowy peak (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountaineers_on_a_snowy_peak_(Unsplash).jpg) by Erik Ringsmuth erikringsmuth, CC0
+- snow/027.jpg: [Winter in the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Winter_in_the_mountains_(Unsplash).jpg) by Les Anderson lesanderson, CC0
+- snow/028.jpg: [A blue sky above white snow (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_blue_sky_above_white_snow_(Unsplash).jpg) by Drew Hays drew_hays, CC0
+- snow/029.jpg: [Snowy Mountains Highway, Bemboka, Australia (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Mountains_Highway,_Bemboka,_Australia_(Unsplash).jpg) by James whoshotthephotographer, CC0
+- snow/030.jpg: [Snowy Mountain In Front Of Blue Sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Mountain_In_Front_Of_Blue_Sky_(Unsplash).jpg) by Evan Kirby evankirby2, CC0
+- snow/031.jpg: [A snowy mountain in the desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_snowy_mountain_in_the_desert_(Unsplash).jpg) by Pablo Garcia Saldaña garciasaldana_, CC0
+- snow/032.jpg: [Snowy mountain massif in Telluride (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountain_massif_in_Telluride_(Unsplash).jpg) by Thomas Kelley thkelley, CC0
+- snow/033.jpg: [Shelter in the snow at Niederbauen-Chulm (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shelter_in_the_snow_at_Niederbauen-Chulm_(Unsplash).jpg) by Dino Reichmuth dinoreichmuth, CC0
+- snow/034.jpg: [Old bridge in the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Old_bridge_in_the_mountains_(Unsplash).jpg) by Federico Beccari federize, CC0
+- snow/035.jpg: [A snowy road to the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_snowy_road_to_the_mountains_(Unsplash).jpg) by Quin Stevenson qstevenson, CC0
+- snow/036.jpg: [Charming mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Charming_mountains_(Unsplash).jpg) by Vlad Deep vladdeep, CC0
+- snow/037.jpg: [Cloudy mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cloudy_mountains_(Unsplash).jpg) by Colin Maynard invent, CC0
+- snow/038.jpg: [Mountain Sunset (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountain_Sunset_(Unsplash).jpg) by Andy Matthews acmatthews, CC0
+- snow/039.jpg: [Mountains under violet sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_under_violet_sky_(Unsplash).jpg) by Idan Arad idanarad, CC0
+- snow/040.jpg: [Snow Covered Trees of Utah (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_Covered_Trees_of_Utah_(Unsplash).jpg) by Nils Rasmusson nilsynils, CC0
+- snow/041.jpg: [Golden field and white mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Golden_field_and_white_mountains_(Unsplash).jpg) by Colin Maynard invent, CC0
+- snow/042.jpg: [Mountains in the cloud (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mountains_in_the_cloud_(Unsplash).jpg) by Mickael Tournier mickaeltournier, CC0
+- snow/043.jpg: [Snowy mountain peaks touch the sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountain_peaks_touch_the_sky_(Unsplash).jpg) by Thomas Röggla troeggla, CC0
+- snow/044.jpg: [Snow covered tree landscape (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snow_covered_tree_landscape_(Unsplash).jpg) by Ryan Pohanic elevatedtv, CC0
+- snow/045.jpg: [Snowy Mountains France (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Mountains_France_(Unsplash).jpg) by Xavi Garcia thexav, CC0
+- snow/046.jpg: [Snowy mountains and cloudy skies (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountains_and_cloudy_skies_(Unsplash).jpg) by Jonny Cass jonnycass, CC0
+- snow/047.jpg: [Snowy Mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Mountain_(Unsplash).jpg) by Alexandre Godreau alexandre_godreau, CC0
+- snow/048.jpg: [Snowy village and mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_village_and_mountains_(Unsplash).jpg) by Toa Heftiba heftiba, CC0
+- snow/049.jpg: [A rainbow going over a snowy mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_rainbow_going_over_a_snowy_mountain_(Unsplash).jpg) by Simon Schmitt helloschmitt, CC0
+- snow/050.jpg: [Snowy mountain top with trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_mountain_top_with_trees_(Unsplash).jpg) by Jonny Cass jonnycass, CC0
+- snow/051.jpg: [Misty Mountains 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_Mountains_1_(Unsplash).jpg) by Elijah Hiett elijahdhiett, CC0
+- snow/052.jpg: [Snowy desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_desert_(Unsplash).jpg) by Luuc Verburgh luuc, CC0
+- snow/053.jpg: [Strynefjellet's snowy cabins (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Strynefjellet%27s_snowy_cabins_(Unsplash).jpg) by Steinar Engeland steinart, CC0
+- snow/054.jpg: [Looking off into the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Looking_off_into_the_mountains_(Unsplash).jpg) by Joseph Young duffuff, CC0
+- snow/055.jpg: [Fir trees in the cold snow (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fir_trees_in_the_cold_snow_(Unsplash).jpg) by Dan Paul idantero, CC0
+- snow/056.jpg: [Road Through The Snow (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Road_Through_The_Snow_(Unsplash).jpg) by Diego Vicente diegovicente, CC0
+- snow/057.jpg: [PNW or B U S T (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:PNW_or_B_U_S_T_(Unsplash).jpg) by James Bloedel j_bloedel, CC0
+- snow/058.jpg: [The road near mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:The_road_near_mountains_(Unsplash).jpg) by Blair Fraser mrblairfraser, CC0
+- snow/059.jpg: [Snowy Summit in Fog (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Summit_in_Fog_(Unsplash).jpg) by adore chang adorechang, CC0
+
+## Desert (desert)
+
+- desert/000.jpg: [Badlands National Park, United States (Unsplash JtfyFoJDh-U).jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park,_United_States_(Unsplash_JtfyFoJDh-U).jpg) by Jordan Whitt jwwhitt, CC0
+- desert/001.jpg: [Sunset in Death Valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_in_Death_Valley_(Unsplash).jpg) by Denys Nevozhai dnevozhai, CC0
+- desert/002.jpg: [Desert Skies (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Skies_(Unsplash).jpg) by Jared Evans chromogenic, CC0
+- desert/003.jpg: [Giovanni Bellini - Saint Francis in the Desert - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg) by Giovanni Bellini, Public domain
+- desert/004.jpg: [Contrasting Landscapes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Contrasting_Landscapes_(Unsplash).jpg) by Benny Jackson themightymerlin, CC0
+- desert/005.jpg: [Standing on top of a sand dune (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Standing_on_top_of_a_sand_dune_(Unsplash).jpg) by Jonatan Pie r3dmax, CC0
+- desert/006.jpg: [Desert Sunrise (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Sunrise_(Unsplash).jpg) by Red Morley Hewitt redvers, CC0
+- desert/007.jpg: [Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_(Unsplash).jpg) by Piotr Chrobot chrumo, CC0
+- desert/008.jpg: [Desert Mountain Ridge (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Mountain_Ridge_(Unsplash).jpg) by Lauren Kay lakael, CC0
+- desert/009.jpg: [White sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_sand_dunes_(Unsplash).jpg) by Victor Beckmann victorbeckmann, CC0
+- desert/010.jpg: [Sand Dunes Trail, Salida, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dunes_Trail,_Salida,_United_States_(Unsplash).jpg) by Jared Evans chromogenic, CC0
+- desert/011.jpg: [Sand Dune Expedition (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dune_Expedition_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
+- desert/012.jpg: [Unsplash expedition Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Unsplash_expedition_Sand_Dunes_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
+- desert/013.jpg: [Desert Stargazing (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Stargazing_(Unsplash).jpg) by Jamison McAndie jamomca, CC0
+- desert/014.jpg: [Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Formations_(Unsplash).jpg) by Kyle Cesmat kylecesmat, CC0
+- desert/015.jpg: [Rippled sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rippled_sand_dunes_(Unsplash).jpg) by milosz ebert milosz, CC0
+- desert/016.jpg: [Sandy Desert Mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandy_Desert_Mountains_(Unsplash).jpg) by Hailey Kean keaneyefoto, CC0
+- desert/017.jpg: [Shahdad desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shahdad_desert_(Unsplash).jpg) by POOYAN ESHTIAGHI pyeshtiaghi, CC0
+- desert/018.jpg: [Antelope canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Antelope_canyon_(Unsplash).jpg) by Martina Misar-Tummeltshammer tiniiiii, CC0
+- desert/019.jpg: [Wildlife in the Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wildlife_in_the_Desert_(Unsplash).jpg) by Andy Brunner andy_brunner, CC0
+- desert/020.jpg: [Exploring From Above (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Exploring_From_Above_(Unsplash).jpg) by Sebastien Gabriel sgabriel, CC0
+- desert/021.jpg: [Cloudy sunset over the sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cloudy_sunset_over_the_sand_dunes_(Unsplash).jpg) by Petr Vyšohlíd pvysohlid, CC0
+- desert/022.jpg: [Exploring Desert Caves (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Exploring_Desert_Caves_(Unsplash).jpg) by Joshua Sortino sortino, CC0
+- desert/023.jpg: [Namib Desert, Namibia (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Namib_Desert,_Namibia_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
+- desert/024.jpg: [Hiking Through Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Through_Sand_Dunes_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
+- desert/025.jpg: [Misty Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_Desert_Formations_(Unsplash).jpg) by Jeremy Gallman jeremyfilm, CC0
+- desert/026.jpg: [Sunset Over The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_Over_The_Desert_(Unsplash).jpg) by Arto Marttinen wandervisions, CC0
+- desert/027.jpg: [Hiking in the Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_in_the_Canyon_(Unsplash).jpg) by Dyaa Eldin Moustafa dyaa, CC0
+- desert/028.jpg: [Hot Air Balloon Ride (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Ride_(Unsplash).jpg) by ellehem ellehem, CC0
+- desert/029.jpg: [Grand Canyon Desert View Watchtower Ceiling 0240.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_Desert_View_Watchtower_Ceiling_0240.jpg) by Grand Canyon NPS, Public domain
+- desert/030.jpg: [Silhouettes on a sand dune (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Silhouettes_on_a_sand_dune_(Unsplash).jpg) by Jeremy Cai j, CC0
+- desert/031.jpg: [Cactus Plants In The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cactus_Plants_In_The_Desert_(Unsplash).jpg) by Ashim D’Silva randomlies, CC0
+- desert/032.jpg: [Black jeep Nevada desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Black_jeep_Nevada_desert_(Unsplash).jpg) by Nicolas Cool shotz, CC0
+- desert/033.jpg: [Dunes at sunset along the southern edge of the dune field in Great Sand Dunes National Park. NPS-Debra Miller (18659276586).jpg](https://commons.wikimedia.org/wiki/File:Dunes_at_sunset_along_the_southern_edge_of_the_dune_field_in_Great_Sand_Dunes_National_Park._NPS-Debra_Miller_(18659276586).jpg) by NPS Natural Resources, Public domain
+- desert/034.jpg: [Night sky over desert landscape (49623765522).jpg](https://commons.wikimedia.org/wiki/File:Night_sky_over_desert_landscape_(49623765522).jpg) by Joshua Tree National Park, Public domain
+- desert/035.jpg: [Foggy Grand Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Foggy_Grand_Canyon_(Unsplash).jpg) by Caleb Jones gcalebjones, CC0
+- desert/036.jpg: [Artsy Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Artsy_Sand_Dunes_(Unsplash).jpg) by Lee Miller _lostadventurer, CC0
+- desert/037.jpg: [Stockton Sand Dunes, Salt Ash, Australia (Unsplash Hyp37Eif3II).jpg](https://commons.wikimedia.org/wiki/File:Stockton_Sand_Dunes,_Salt_Ash,_Australia_(Unsplash_Hyp37Eif3II).jpg) by Cherry Laithang laicho, CC0
+- desert/038.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740433891).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740433891).jpg) by Joshua Tree National Park, Public domain
+- desert/039.jpg: [Dried grass and vegetation can carry wildfire quickly through the desert landscape (34730335052).jpg](https://commons.wikimedia.org/wiki/File:Dried_grass_and_vegetation_can_carry_wildfire_quickly_through_the_desert_landscape_(34730335052).jpg) by Joshua Tree National Park, Public domain
+- desert/040.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740323071).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740323071).jpg) by Joshua Tree National Park, Public domain
+- desert/041.jpg: [Dune footprints at Great Sand Dunes National Park.jpg](https://commons.wikimedia.org/wiki/File:Dune_footprints_at_Great_Sand_Dunes_National_Park.jpg) by Raechel Romero [1], CC0
+- desert/042.jpg: [Grand Canyon National Park, Desert View Watchtower 0165 - Flickr - Grand Canyon NPS.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Desert_View_Watchtower_0165_-_Flickr_-_Grand_Canyon_NPS.jpg) by Grand Canyon National Park, Public domain
+- desert/043.jpg: [Evening Light on Dunes, Early Summer (52135598349).jpg](https://commons.wikimedia.org/wiki/File:Evening_Light_on_Dunes,_Early_Summer_(52135598349).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/044.jpg: [Gold Cottonwoods Below Dunes (52479384412).jpg](https://commons.wikimedia.org/wiki/File:Gold_Cottonwoods_Below_Dunes_(52479384412).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/045.jpg: [Clearing Storm, Star Dune and Crestone Peaks (47682303581).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm,_Star_Dune_and_Crestone_Peaks_(47682303581).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/046.jpg: [Clearing Storm over Dunes (52390197290).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm_over_Dunes_(52390197290).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/047.jpg: [Curving Dune above Gold Cottonwoods (51582247207).jpg](https://commons.wikimedia.org/wiki/File:Curving_Dune_above_Gold_Cottonwoods_(51582247207).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/048.jpg: [Morning Light on Dunes (50365974052).jpg](https://commons.wikimedia.org/wiki/File:Morning_Light_on_Dunes_(50365974052).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/049.jpg: [Dune Ridges over Medano Creek (52258673487).jpg](https://commons.wikimedia.org/wiki/File:Dune_Ridges_over_Medano_Creek_(52258673487).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/050.jpg: [Star Dune and Crestone Peaks in Black and White (51940692315).jpg](https://commons.wikimedia.org/wiki/File:Star_Dune_and_Crestone_Peaks_in_Black_and_White_(51940692315).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/051.jpg: [Grand Canyon Desert View Watchtower Ceiling 0082.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_Desert_View_Watchtower_Ceiling_0082.jpg) by Grand Canyon NPS, Public domain
+- desert/052.jpg: [Oregon Badlands Wilderness (27629738854).jpg](https://commons.wikimedia.org/wiki/File:Oregon_Badlands_Wilderness_(27629738854).jpg) by Bureau of Land Management Oregon and Washington from Portland, America, Public domain
+- desert/053.jpg: [Grasslands, Star Dune, and Crestone Peaks (50994036138).jpg](https://commons.wikimedia.org/wiki/File:Grasslands,_Star_Dune,_and_Crestone_Peaks_(50994036138).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/054.jpg: [Imperial Sand Dunes Recreation Area - 28482147862.jpg](https://commons.wikimedia.org/wiki/File:Imperial_Sand_Dunes_Recreation_Area_-_28482147862.jpg) by Bureau of Land Management California, Public domain
+- desert/055.jpg: [Sonoran Desert National Monument (26094043304).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094043304).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/056.jpg: [Sonoran Desert National Monument (26094048774).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094048774).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/057.jpg: [Sonoran Desert National Monument (26095759323).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26095759323).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/058.jpg: [Sonoran Desert National Monument (26606896862).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26606896862).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/059.jpg: [Sonoran Desert National Monument (26673156416).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26673156416).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+
+## Night sky (night)
+
+- night/000.jpg: [Milky Way Rocky Mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Rocky_Mountain_(Unsplash).jpg) by Jeremy Thomas jeremythomasphoto, CC0
+- night/001.jpg: [Zion National Park, United States (Unsplash R2HlismuruI).jpg](https://commons.wikimedia.org/wiki/File:Zion_National_Park,_United_States_(Unsplash_R2HlismuruI).jpg) by Anubhav Saxena anubhav, CC0
+- night/002.jpg: [Zion National Park, United States (Unsplash dkI7PqrNpUA).jpg](https://commons.wikimedia.org/wiki/File:Zion_National_Park,_United_States_(Unsplash_dkI7PqrNpUA).jpg) by Darryl kindofsortofcreative, CC0
+- night/003.jpg: [Yosemite cliff under stars (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Yosemite_cliff_under_stars_(Unsplash).jpg) by Jordan McQueen jordanfmcqueen, CC0
+- night/004.jpg: [Desert Sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Sky_(Unsplash).jpg) by Tyson Dudley ty_dudley, CC0
+- night/005.jpg: [Milky Way at Masinagudi (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_at_Masinagudi_(Unsplash).jpg) by Shashank Acharya sheshenk, CC0
+- night/006.jpg: [Aoraki-Mount Cook National Park, New Zealand (Unsplash 8 QSSXe3Mk).jpg](https://commons.wikimedia.org/wiki/File:Aoraki-Mount_Cook_National_Park,_New_Zealand_(Unsplash_8_QSSXe3Mk).jpg) by Aleks Dahlberg aleksdahlberg, CC0
+- night/007.jpg: [Arches National Park, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Arches_National_Park,_United_States_(Unsplash).jpg) by thomas shellberg tshellberg, CC0
+- night/008.jpg: [Aurora australis dancing over an LED illuminated igloo.jpg](https://commons.wikimedia.org/wiki/File:Aurora_australis_dancing_over_an_LED_illuminated_igloo.jpg) by Ross Burgener, Public domain
+- night/009.jpg: [Nelson, New Zealand (Unsplash KGDiNZg3Kxo).jpg](https://commons.wikimedia.org/wiki/File:Nelson,_New_Zealand_(Unsplash_KGDiNZg3Kxo).jpg) by Dean Hayton deanhayton, CC0
+- night/010.jpg: [Starry sky over the Tatras (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Starry_sky_over_the_Tatras_(Unsplash).jpg) by Štefan Štefančík cikstefan, CC0
+- night/011.jpg: [Polar lights over dark trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Polar_lights_over_dark_trees_(Unsplash).jpg) by Vincent Guth vingtcent, CC0
+- night/012.jpg: [FORREST CAVALE 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:FORREST_CAVALE_2015_(Unsplash).jpg) by FORREST CAVALE forrestcavale, CC0
+- night/013.jpg: [Jonathan Bean 2016-10-20 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Jonathan_Bean_2016-10-20_(Unsplash).jpg) by Jonathan Bean jonathanbean, CC0
+- night/014.jpg: [Milky Way Forest Allenwinden (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Forest_Allenwinden_(Unsplash).jpg) by Dino Reichmuth dinoreichmuth, CC0
+- night/015.jpg: [Observing space (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Observing_space_(Unsplash).jpg) by Jonatan Pie r3dmax, CC0
+- night/016.jpg: [Hehuanshan, Taiwan (Unsplash aIiEOoEA5ps).jpg](https://commons.wikimedia.org/wiki/File:Hehuanshan,_Taiwan_(Unsplash_aIiEOoEA5ps).jpg) by Han-Hsing Tu icefish, CC0
+- night/017.jpg: [Soccer goal construction with night sky clouds (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Soccer_goal_construction_with_night_sky_clouds_(Unsplash).jpg) by Mitchell Lawler dalawler, CC0
+- night/018.jpg: [Iceland lake Northern Lights (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Iceland_lake_Northern_Lights_(Unsplash).jpg) by Vincent Guth vingtcent, CC0
+- night/019.jpg: [Northern Lights above Iceland (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Northern_Lights_above_Iceland_(Unsplash).jpg) by Vincent Guth vingtcent, CC0
+- night/020.jpg: [Stars (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_(Unsplash).jpg) by Alan Chen chzenan, CC0
+- night/021.jpg: [Blake Richard Verdoorn 2015-07-15 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Blake_Richard_Verdoorn_2015-07-15_(Unsplash).jpg) by Blake Richard Verdoorn blakeverdoorn, CC0
+- night/022.jpg: [Over a lake on a starry night (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Over_a_lake_on_a_starry_night_(Unsplash).jpg) by Tyson Dudley ty_dudley, CC0
+- night/023.jpg: [Moonlight at Haleakala Summit (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Moonlight_at_Haleakala_Summit_(Unsplash).jpg) by Farid Askerov whereisfarid, CC0
+- night/024.jpg: [Colorful aurora borealis (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Colorful_aurora_borealis_(Unsplash).jpg) by Alan Labisch labisch, CC0
+- night/025.jpg: [Milky Way Arc over Yosemite (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Arc_over_Yosemite_(Unsplash).jpg) by Rodrigo Soares rodi01, CC0
+- night/026.jpg: [Milky Way above trees 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_above_trees_1_(Unsplash).jpg) by Andy Schneider andyschneider, CC0
+- night/027.jpg: [Stars Great Smoky Mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_Great_Smoky_Mountains_(Unsplash).jpg) by JD Mason jmason, CC0
+- night/028.jpg: [Starry night (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Starry_night_(Unsplash).jpg) by Amanda Mocci amandamocci, CC0
+- night/029.jpg: [Night sky (Unsplash Y1JfOKLlYJw).jpg](https://commons.wikimedia.org/wiki/File:Night_sky_(Unsplash_Y1JfOKLlYJw).jpg) by Christopher Burns christopher__burns, CC0
+- night/030.jpg: [Observatory sky and stars (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Observatory_sky_and_stars_(Unsplash).jpg) by Alex Franzelin af, CC0
+- night/031.jpg: [The skirt of goddness (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:The_skirt_of_goddness_(Unsplash).jpg) by Tommy Tang ttoommy, CC0
+- night/032.jpg: [Drone lights on Stockton beach. (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Drone_lights_on_Stockton_beach._(Unsplash).jpg) by David McGowan davidjamesmcgowan, CC0
+- night/033.jpg: [Milky Way Glacier Point (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Glacier_Point_(Unsplash).jpg) by Jakub Gorajek cinegeek, CC0
+- night/034.jpg: [Adrian Pelletier 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Adrian_Pelletier_2015_(Unsplash).jpg) by Adrian Pelletier adrianpelletier, CC0
+- night/035.jpg: [Stars Dark Blue Night (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_Dark_Blue_Night_(Unsplash).jpg) by Paul Volkmer laup, CC0
+- night/036.jpg: [Stars in the sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_in_the_sky_(Unsplash).jpg) by Kyle Gregory Devaras kyledevaras, CC0
+- night/037.jpg: [Shooting Star Rye (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shooting_Star_Rye_(Unsplash).jpg) by Kristopher Roller krisroller, CC0
+- night/038.jpg: [Milky Way above trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_above_trees_(Unsplash).jpg) by Adam Mescher lintroller, CC0
+- night/039.jpg: [Green and red polar lights (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Green_and_red_polar_lights_(Unsplash).jpg) by Nelly Volkovich nelly, CC0
+- night/040.jpg: [Starry sky transition at Nipton (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Starry_sky_transition_at_Nipton_(Unsplash).jpg) by Ryan Hafey ryanhafey, CC0
+- night/041.jpg: [Northern lights over a lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Northern_lights_over_a_lake_(Unsplash).jpg) by I'm Priscilla artographybyp, CC0
+- night/042.jpg: [Black and orange night sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Black_and_orange_night_sky_(Unsplash).jpg) by Dimitris Adalialis solen, CC0
+- night/043.jpg: [Stars Hills Las Vegas (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_Hills_Las_Vegas_(Unsplash).jpg) by Luke Pamer luke_pamer, CC0
+- night/044.jpg: [Stars Sky Banff (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_Sky_Banff_(Unsplash).jpg) by Samson Duborg-Rankin samsonyyc, CC0
+- night/045.jpg: [Stars Flashlight Cajon Pass (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
+- night/046.jpg: [Mats-Peter Forss 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mats-Peter_Forss_2015_(Unsplash).jpg) by Mats-Peter Forss wornoutmedia, CC0
+- night/047.jpg: [Constellations over an RV (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Constellations_over_an_RV_(Unsplash).jpg) by Alain Wong alainwong, CC0
+- night/048.jpg: [Wooded hill under stars (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wooded_hill_under_stars_(Unsplash).jpg) by Lucian Moldovan lucianmldvn, CC0
+- night/049.jpg: [Back to Summer 2016 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Back_to_Summer_2016_(Unsplash).jpg) by Jason Blackeye jeisblack, CC0
+- night/050.jpg: [Sublime purple night sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sublime_purple_night_sky_(Unsplash).jpg) by Vincentiu Solomon vincentiu, CC0
+- night/051.jpg: [Golden Night Milky Way (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Golden_Night_Milky_Way_(Unsplash).jpg) by Aperture Vintage aperturevintage, CC0
+- night/052.jpg: [Milky Way Night Sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Night_Sky_(Unsplash).jpg) by Guillaume guillaume, CC0
+- night/053.jpg: [Kôprovský štít milky way (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:K%C3%B4provsk%C3%BD_%C5%A1t%C3%ADt_milky_way_(Unsplash).jpg) by Štefan Štefančík cikstefan, CC0
+- night/054.jpg: [Milky Way 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_1_(Unsplash).jpg) by Tim Foster timberfoster, CC0
+- night/055.jpg: [Stars over the trees (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_over_the_trees_(Unsplash).jpg) by Aperture Vintage aperturevintage, CC0
+- night/056.jpg: [Stars over the mountain (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stars_over_the_mountain_(Unsplash).jpg) by Aperture Vintage aperturevintage, CC0
+- night/057.jpg: [Park City night sky (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Park_City_night_sky_(Unsplash).jpg) by Jeff Golenski jeffgolenski, CC0
+- night/058.jpg: [Peak Roof Sardagna Night (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Peak_Roof_Sardagna_Night_(Unsplash).jpg) by Gabriele Motter nihilist, CC0
+- night/059.jpg: [Milky Way Streaky Bay (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_Streaky_Bay_(Unsplash).jpg) by Thom Schneider thomschneider, CC0
+
+## Greek islands (greece)
+
+- greece/000.jpg: [Porto Vromi, Zakynthos - Viktor Jakovlev 2015-09-30 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Porto_Vromi,_Zakynthos_-_Viktor_Jakovlev_2015-09-30_(Unsplash).jpg) by Viktor Jakovlev apviktor, CC0
+- greece/001.jpg: [Beach at the end of a day (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Beach_at_the_end_of_a_day_(Unsplash).jpg) by Angelo Pantazis angepant06, CC0
+- greece/002.jpg: [Shipwreck Beach, Greece (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_Beach,_Greece_(Unsplash).jpg) by Lloyd Dirks lloydaleveque, CC0
+- greece/003.jpg: [Mykonos Windmill (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Mykonos_Windmill_(Unsplash).jpg) by Jason Blackeye jeisblack, CC0
+- greece/004.jpg: [Mykonos, Greece (Unsplash d7WeZZkh7C0).jpg](https://commons.wikimedia.org/wiki/File:Mykonos,_Greece_(Unsplash_d7WeZZkh7C0).jpg) by Jason Blackeye jeisblack, CC0
+- greece/005.jpg: [Santorini, Greece (Unsplash w04Uo0y8UyI).jpg](https://commons.wikimedia.org/wiki/File:Santorini,_Greece_(Unsplash_w04Uo0y8UyI).jpg) by Aidan Meyer aidanjjmeyer, CC0
+- greece/006.jpg: [Anthony DELANOIX 2015-05-03 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Anthony_DELANOIX_2015-05-03_(Unsplash).jpg) by Anthony DELANOIX anthonydelanoix, CC0
+- greece/007.jpg: [Lefkada beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lefkada_beach_(Unsplash).jpg) by Zoran Zonde Stojanovski zonde, CC0
+- greece/008.jpg: [Naxos, Greece (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Naxos,_Greece_(Unsplash).jpg) by Romanos Senikidis romilus, CC0
+- greece/009.jpg: [Winter storm at Bryce Canyon.jpg](https://commons.wikimedia.org/wiki/File:Winter_storm_at_Bryce_Canyon.jpg) by U.S. National Park Service, Public domain
+- greece/010.jpg: [Coastal sunrise at Navagio (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Coastal_sunrise_at_Navagio_(Unsplash).jpg) by David Burner redburner, CC0
+- greece/011.jpg: [Cliff island in Crete (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cliff_island_in_Crete_(Unsplash).jpg) by Dawid Zawiła davealmine, CC0
+- greece/012.jpg: [Watching the Patras sunset (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Watching_the_Patras_sunset_(Unsplash).jpg) by Jason Blackeye jeisblack, CC0
+- greece/013.jpg: [Hills near a beach (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hills_near_a_beach_(Unsplash).jpg) by Annie Spratt anniespratt, CC0
+- greece/014.jpg: [Sarah Eskandarpour 2014 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sarah_Eskandarpour_2014_(Unsplash).jpg) by Sarah Eskandarpour eskands, CC0
+- greece/015.jpg: [Lithurgus tibialis, M, Side, Greece, Aegean Islands, Lesvos, Moria 2015-03-06-12.21.48 ZS PMax (16838889276).jpg](https://commons.wikimedia.org/wiki/File:Lithurgus_tibialis,_M,_Side,_Greece,_Aegean_Islands,_Lesvos,_Moria_2015-03-06-12.21.48_ZS_PMax_(16838889276).jpg) by USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA taken by Sara Guerrieri, Public domain
+- greece/016.jpg: [Greece Chiliadou Euboea boat.jpg](https://commons.wikimedia.org/wiki/File:Greece_Chiliadou_Euboea_boat.jpg) by Jebulon, CC0
+- greece/017.jpg: [Landscape of Arches National Park.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_Arches_National_Park.jpg) by Julianibarra, CC0
+- greece/018.jpg: [Kolumbo crater NOAA.jpg](https://commons.wikimedia.org/wiki/File:Kolumbo_crater_NOAA.jpg) by NOAA graphics, Public domain
+- greece/019.jpg: [Megachile montenegrensis, M, Side, Greece, Aegean Islands, Lesvos, Mytilene 2015-02-12-14.37.26 ZS PMax (17070419409) (2).jpg](https://commons.wikimedia.org/wiki/File:Megachile_montenegrensis,_M,_Side,_Greece,_Aegean_Islands,_Lesvos,_Mytilene_2015-02-12-14.37.26_ZS_PMax_(17070419409)_(2).jpg) by USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA, Public domain
+- greece/020.jpg: [Greece Ktiponissi Dirfys.jpg](https://commons.wikimedia.org/wiki/File:Greece_Ktiponissi_Dirfys.jpg) by Jebulon, CC0
+- greece/021.jpg: [Alpine-panorama-247335.jpg](https://commons.wikimedia.org/wiki/File:Alpine-panorama-247335.jpg) by erge, CC0
+- greece/022.jpg: [Shah Tahmasp I (1514-1576) in a landscape (painted circa 1575).jpg](https://commons.wikimedia.org/wiki/File:Shah_Tahmasp_I_(1514-1576)_in_a_landscape_(painted_circa_1575).jpg) by Artist circa 1575, Public domain
+- greece/023.jpg: [Cviček - Gospodična Trdinov vrh - Dolenjska.jpg](https://commons.wikimedia.org/wiki/File:Cvi%C4%8Dek_-_Gospodi%C4%8Dna_Trdinov_vrh_-_Dolenjska.jpg) by ModriDirkac, CC0
+- greece/024.jpg: [Rhodes Cabin Great Basin NV NPS.jpg](https://commons.wikimedia.org/wiki/File:Rhodes_Cabin_Great_Basin_NV_NPS.jpg) by National Park Service, Public domain
+- greece/025.jpg: [François Boucher - Landscape near Beauvais.jpg](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Boucher_-_Landscape_near_Beauvais.jpg) by François Boucher, Public domain
+- greece/026.jpg: [Rhodes memorial – Panorama (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Rhodes_memorial_%E2%80%93_Panorama_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
+- greece/027.jpg: [Ariadne auf Naxos - btv1b100752278 (04 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(04_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/028.jpg: [Ariadne auf Naxos - btv1b100752278 (03 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(03_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/029.jpg: [Ariadne auf Naxos - btv1b100752278 (02 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(02_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/030.jpg: [Landscape of patagonia.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_patagonia.jpg) by Wolf Schram, CC0
+- greece/031.jpg: [Ariadne auf Naxos - btv1b100752278 (16 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(16_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/032.jpg: [Ariadne auf Naxos - btv1b100752278 (23 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(23_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/033.jpg: [Ariadne auf Naxos - btv1b100752278 (24 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(24_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/034.jpg: [Ariadne auf Naxos - btv1b100752278 (27 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(27_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/035.jpg: [Ariadne auf Naxos - btv1b100752278 (31 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(31_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/036.jpg: [Ariadne auf Naxos - btv1b100752278 (38 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(38_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/037.jpg: [Ariadne auf Naxos - btv1b100752278 (42 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(42_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/038.jpg: [Ariadne auf Naxos - btv1b100752278 (48 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(48_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/039.jpg: [Ariadne auf Naxos - btv1b100752278 (52 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(52_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/040.jpg: [Ariadne auf Naxos - btv1b100752278 (61 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(61_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/041.jpg: [Ariadne auf Naxos - btv1b100752278 (63 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(63_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/042.jpg: [Ariadne auf Naxos - btv1b100752278 (64 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(64_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/043.jpg: [Ariadne auf Naxos - btv1b100752278 (69 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(69_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/044.jpg: [Ariadne auf Naxos - btv1b100752278 (70 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(70_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/045.jpg: [Ariadne auf Naxos - btv1b100752278 (72 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(72_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/046.jpg: [Ariadne auf Naxos - btv1b100752278 (05 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(05_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/047.jpg: [Ariadne auf Naxos - btv1b100752278 (06 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(06_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/048.jpg: [Ariadne auf Naxos - btv1b100752278 (07 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(07_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/049.jpg: [Ariadne auf Naxos - btv1b100752278 (08 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(08_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/050.jpg: [Ariadne auf Naxos - btv1b100752278 (09 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(09_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/051.jpg: [Ariadne auf Naxos - btv1b100752278 (10 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(10_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/052.jpg: [Ariadne auf Naxos - btv1b100752278 (11 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(11_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/053.jpg: [Ariadne auf Naxos - btv1b100752278 (12 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(12_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/054.jpg: [Ariadne auf Naxos - btv1b100752278 (14 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(14_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/055.jpg: [Ariadne auf Naxos - btv1b100752278 (17 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(17_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/056.jpg: [Ariadne auf Naxos - btv1b100752278 (18 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(18_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/057.jpg: [Ariadne auf Naxos - btv1b100752278 (19 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(19_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/058.jpg: [Ariadne auf Naxos - btv1b100752278 (20 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(20_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+- greece/059.jpg: [Ariadne auf Naxos - btv1b100752278 (21 of 76).jpg](https://commons.wikimedia.org/wiki/File:Ariadne_auf_Naxos_-_btv1b100752278_(21_of_76).jpg) by Benda, Georg (1722-1795). Compositeur, Public domain
+
+## Autumn (autumn)
+
+- autumn/000.jpg: [Sunrays in an autumn forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrays_in_an_autumn_forest_(Unsplash).jpg) by Ricardo Gomez Angel ripato, CC0
+- autumn/001.jpg: [Autumn woods across the lake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_woods_across_the_lake_(Unsplash).jpg) by Sam Ferrara samferrara, CC0
+- autumn/002.jpg: [At the edge of a conifer forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:At_the_edge_of_a_conifer_forest_(Unsplash).jpg) by Ales Krivec aleskrivec, CC0
+- autumn/003.jpg: [Autumn forest canopy (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_canopy_(Unsplash).jpg) by Andrew Preble apreble, CC0
+- autumn/004.jpg: [Autumn in a misty forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_in_a_misty_forest_(Unsplash).jpg) by Alessio Lin lin_alessio, CC0
+- autumn/005.jpg: [Autumn orchard (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_orchard_(Unsplash).jpg) by Lukas Budimaier lukasbudimaier, CC0
+- autumn/006.jpg: [On a fallen tree in the autumn (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:On_a_fallen_tree_in_the_autumn_(Unsplash).jpg) by Andrew Neel andrewtneel, CC0
+- autumn/007.jpg: [Early morning in autumn forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Early_morning_in_autumn_forest_(Unsplash).jpg) by Artem Sapegin sapegin, CC0
+- autumn/008.jpg: [Fall foliage wreath on door (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fall_foliage_wreath_on_door_(Unsplash).jpg) by Jez Timms jeztimms, CC0
+- autumn/009.jpg: [Autumn forest floor (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_floor_(Unsplash).jpg) by Sérgio Rola sergio_rola, CC0
+- autumn/010.jpg: [Autumn leaf blanket (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_leaf_blanket_(Unsplash).jpg) by vision webagency vision, CC0
+- autumn/011.jpg: [Countryside in early autumn (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Countryside_in_early_autumn_(Unsplash).jpg) by Jake Gard jakke, CC0
+- autumn/012.jpg: [Fall Foliage (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fall_Foliage_(Unsplash).jpg) by Hanan Hashi hananh, CC0
+- autumn/013.jpg: [Beautiful autumn forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Beautiful_autumn_forest_(Unsplash).jpg) by Layne Lawson laynelawson, CC0
+- autumn/014.jpg: [Autumn forest on a slope (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_on_a_slope_(Unsplash).jpg) by Anthony Gotter anthonygotter, CC0
+- autumn/015.jpg: [Wooded hill in autumn (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Wooded_hill_in_autumn_(Unsplash).jpg) by Alisa Anton alisaanton, CC0
+- autumn/016.jpg: [Fall Foliage 1 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fall_Foliage_1_(Unsplash).jpg) by Ruud Sneekes rudrikus, CC0
+- autumn/017.jpg: [Twisting path in an autumn forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Twisting_path_in_an_autumn_forest_(Unsplash).jpg) by Josephine Wentholt josephinewentholt, CC0
+- autumn/018.jpg: [Gilled mushroom on an autumn morning (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Gilled_mushroom_on_an_autumn_morning_(Unsplash).jpg) by Roberto Arias rariasg, CC0
+- autumn/019.jpg: [Autumn orchard path (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_orchard_path_(Unsplash).jpg) by Lukas H lukashaeffele, CC0
+- autumn/020.jpg: [Autumn carpathians (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_carpathians_(Unsplash).jpg) by Alexey Okhrimenko alexeyok, CC0
+- autumn/021.jpg: [Liberty Cap after the first snow of the fall season (48943710152).jpg](https://commons.wikimedia.org/wiki/File:Liberty_Cap_after_the_first_snow_of_the_fall_season_(48943710152).jpg) by Yellowstone National Park, Public domain
+- autumn/022.jpg: [Osprey Falls during the fall season (49205016747).jpg](https://commons.wikimedia.org/wiki/File:Osprey_Falls_during_the_fall_season_(49205016747).jpg) by Yellowstone National Park, Public domain
+- autumn/023.jpg: [Osprey Falls during the fall season (2) (49205014942).jpg](https://commons.wikimedia.org/wiki/File:Osprey_Falls_during_the_fall_season_(2)_(49205014942).jpg) by Yellowstone National Park, Public domain
+- autumn/024.jpg: [2016 Fall Color- Week of 10-17 - 10-21 (30386403361).jpg](https://commons.wikimedia.org/wiki/File:2016_Fall_Color-_Week_of_10-17_-_10-21_(30386403361).jpg) by Shenandoah National Park from Virginia, Public domain
+- autumn/025.jpg: [Autumn Foliage (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Autumn_Foliage_(Unsplash).jpg) by Alma Black almab, CC0
+- autumn/026.jpg: [Autumn Light (22383727666).jpg](https://commons.wikimedia.org/wiki/File:Autumn_Light_(22383727666).jpg) by Shenandoah National Park from Virginia, Public domain
+- autumn/027.jpg: [Magic forest autumn leaves Olympic NP.jpg](https://commons.wikimedia.org/wiki/File:Magic_forest_autumn_leaves_Olympic_NP.jpg) by PixiePossum, CC0
+- autumn/028.jpg: [Vine Maple in Autumn, Willamette National Forest (34727458762).jpg](https://commons.wikimedia.org/wiki/File:Vine_Maple_in_Autumn,_Willamette_National_Forest_(34727458762).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- autumn/029.jpg: [Hoh pond reflection fall foliage NPS Photo (22983767311).jpg](https://commons.wikimedia.org/wiki/File:Hoh_pond_reflection_fall_foliage_NPS_Photo_(22983767311).jpg) by Olympic National Park, Public domain
+- autumn/030.jpg: [Snowy Autumn Lake, Wallowa-Whitman National Forest (26776502356).jpg](https://commons.wikimedia.org/wiki/File:Snowy_Autumn_Lake,_Wallowa-Whitman_National_Forest_(26776502356).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- autumn/031.jpg: [Autumn (6377666269).jpg](https://commons.wikimedia.org/wiki/File:Autumn_(6377666269).jpg) by Zion National Park, Public domain
+- autumn/032.jpg: [Fall rainforest moss foliage forest BBaccus NPS photo (23060485072).jpg](https://commons.wikimedia.org/wiki/File:Fall_rainforest_moss_foliage_forest_BBaccus_NPS_photo_(23060485072).jpg) by Olympic National Park, Public domain
+- autumn/033.jpg: [Autumn Leaves in Stream, Olympic National Forest (23500351666).jpg](https://commons.wikimedia.org/wiki/File:Autumn_Leaves_in_Stream,_Olympic_National_Forest_(23500351666).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- autumn/034.jpg: [Jesen Borik Banja Luka.jpg](https://commons.wikimedia.org/wiki/File:Jesen_Borik_Banja_Luka.jpg) by ArhistefoBL, CC0
+- autumn/035.jpg: [Jesen uz staze na Starcevici Banja Luka.jpg](https://commons.wikimedia.org/wiki/File:Jesen_uz_staze_na_Starcevici_Banja_Luka.jpg) by ArhistefoBL, CC0
+- autumn/036.jpg: [Fallen wood on a hardwood forest floor under green canopy, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/037.jpg: [Mixed hardwood forest with fallen branches in early fall, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Mixed_hardwood_forest_with_fallen_branches_in_early_fall,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/038.jpg: [Open deciduous forest with a fallen log, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Open_deciduous_forest_with_a_fallen_log,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/039.jpg: [Footpath through a grassy meadow toward the forest edge, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Footpath_through_a_grassy_meadow_toward_the_forest_edge,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/040.jpg: [Hardwood forest with fallen logs and green seedlings, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Hardwood_forest_with_fallen_logs_and_green_seedlings,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/041.jpg: [Tan grassland opening ringed by forest in early fall, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Tan_grassland_opening_ringed_by_forest_in_early_fall,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/042.jpg: [Fallen log on the autumn forest floor, Bourg-Royal, Quebec City.jpg](https://commons.wikimedia.org/wiki/File:Fallen_log_on_the_autumn_forest_floor,_Bourg-Royal,_Quebec_City.jpg) by Wilfredor, CC0
+- autumn/043.jpg: [Fall colors at Arlington National Cemetery, Arlington, Virginia on October 27, 2025 - 53.jpg](https://commons.wikimedia.org/wiki/File:Fall_colors_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_October_27,_2025_-_53.jpg) by Arlington National Cemetery, Public domain
+- autumn/044.jpg: ["Autumn" by Marouerite Zorach.jpg](https://commons.wikimedia.org/wiki/File:%22Autumn%22_by_Marouerite_Zorach.jpg) by National Archives, Public domain
+- autumn/045.jpg: [Champ sur l'île d'Orléans.jpg](https://commons.wikimedia.org/wiki/File:Champ_sur_l%27%C3%AEle_d%27Orl%C3%A9ans.jpg) by Wilfredor, CC0
+- autumn/046.jpg: [Appartements Le St-Laurent, Quebec City (in autumn 04).jpg](https://commons.wikimedia.org/wiki/File:Appartements_Le_St-Laurent,_Quebec_City_(in_autumn_04).jpg) by Wilfredor, CC0
+- autumn/047.jpg: [Tsover Lake in Autumn.jpg](https://commons.wikimedia.org/wiki/File:Tsover_Lake_in_Autumn.jpg) by Sona Saribekian, CC0
+- autumn/048.jpg: [River Flowing Through Autumn Landscape.jpg](https://commons.wikimedia.org/wiki/File:River_Flowing_Through_Autumn_Landscape.jpg) by Bejov590, CC0
+- autumn/049.jpg: [Autumn (23984706378).jpg](https://commons.wikimedia.org/wiki/File:Autumn_(23984706378).jpg) by Patrik Andersson from Uppsala, Sweden, Public domain
+- autumn/050.jpg: [Autumn Landscape with Rustic Red Barn.jpg](https://commons.wikimedia.org/wiki/File:Autumn_Landscape_with_Rustic_Red_Barn.jpg) by Fedem81, CC0
+- autumn/051.jpg: [Paysage automne IMG 7774.jpg](https://commons.wikimedia.org/wiki/File:Paysage_automne_IMG_7774.jpg) by Noémiezl, CC0
+- autumn/052.jpg: [Forest floor with small mushrooms and a fallen orange maple leaf, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Forest_floor_with_small_mushrooms_and_a_fallen_orange_maple_leaf,_Potawatomi_State_Park,_Wisconsin.jpg) by Z3lvs, CC0
+- autumn/053.jpg: [Autumn crossing – Panorama (Greg Zaal via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Autumn_crossing_%E2%80%93_Panorama_(Greg_Zaal_via_Poly_Haven).jpg) by Greg Zaal, CC0
+- autumn/054.jpg: [Autumn forest 01 – Panorama (Andreas Mischok via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_01_%E2%80%93_Panorama_(Andreas_Mischok_via_Poly_Haven).jpg) by Andreas Mischok, CC0
+- autumn/055.jpg: [Autumn forest 02 – Panorama (Andreas Mischok via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_02_%E2%80%93_Panorama_(Andreas_Mischok_via_Poly_Haven).jpg) by Andreas Mischok, CC0
+- autumn/056.jpg: [Autumn forest 03 – Panorama (Andreas Mischok via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_03_%E2%80%93_Panorama_(Andreas_Mischok_via_Poly_Haven).jpg) by Andreas Mischok, CC0
+- autumn/057.jpg: [Autumn forest 04 - Panorama (Alexander Scholten via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Autumn_forest_04_-_Panorama_(Alexander_Scholten_via_Poly_Haven).jpg) by Alexander Scholten (https://polyhaven.com/all?a=Alexander%20Scholten / https://web.archive.org/web/20230716155015/https:, CC0
+- autumn/058.jpg: [Dark autumn forest - Panorama (Dimitrios Savva and Greg Zaal via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Dark_autumn_forest_-_Panorama_(Dimitrios_Savva_and_Greg_Zaal_via_Poly_Haven).jpg) by Dimitrios Savva (Photography), https://polyhaven.com/all?a=Dimitrios%20Savva, https://web.archive.org/web/20230623201912, CC0
+- autumn/059.jpg: [Muddy autumn forest - Panorama (Andreas Mischok via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Muddy_autumn_forest_-_Panorama_(Andreas_Mischok_via_Poly_Haven).jpg) by Andreas Mischok (https://polyhaven.com/all?a=Andreas%20Mischok / https://web.archive.org/web/20230911202739/https://poly, CC0
+
+## Rivers (rivers)
+
+- rivers/000.jpg: [Stream in a green thicket (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Stream_in_a_green_thicket_(Unsplash).jpg) by Joshua Newton joshuanewton, CC0
+- rivers/001.jpg: [Misty forest creek (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_forest_creek_(Unsplash).jpg) by Alex Iby ibydesigns, CC0
+- rivers/002.jpg: [Goblin Valley State Park, Green River, United States (Unsplash BKutsRHLLg).jpg](https://commons.wikimedia.org/wiki/File:Goblin_Valley_State_Park,_Green_River,_United_States_(Unsplash_BKutsRHLLg).jpg) by Greg Rakozy grakozy, CC0
+- rivers/003.jpg: [Goblin Valley State Park, Green River, United States (Unsplash P7w9VrUo9vU).jpg](https://commons.wikimedia.org/wiki/File:Goblin_Valley_State_Park,_Green_River,_United_States_(Unsplash_P7w9VrUo9vU).jpg) by Greg Rakozy grakozy, CC0
+- rivers/004.jpg: [Goblin Valley Road, Green River, United States (Unsplash Rr2yGOzR5t8).jpg](https://commons.wikimedia.org/wiki/File:Goblin_Valley_Road,_Green_River,_United_States_(Unsplash_Rr2yGOzR5t8).jpg) by Greg Rakozy grakozy, CC0
+- rivers/005.jpg: [Sunlit stream at the edge of a forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunlit_stream_at_the_edge_of_a_forest_(Unsplash).jpg) by Phil Houston phouston582, CC0
+- rivers/006.jpg: [Sluggish stream in the forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sluggish_stream_in_the_forest_(Unsplash).jpg) by Micah. H micah_hallahan, CC0
+- rivers/007.jpg: [Yellowstone flood event 2022 swollen Lamar River and Lamar Valley (2) (52166220318).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_flood_event_2022_swollen_Lamar_River_and_Lamar_Valley_(2)_(52166220318).jpg) by Yellowstone National Park, Public domain
+- rivers/008.jpg: [Yellowstone flood event 2022 swollen Lamar River and Lamar Valley (52165190332).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_flood_event_2022_swollen_Lamar_River_and_Lamar_Valley_(52165190332).jpg) by Yellowstone National Park, Public domain
+- rivers/009.jpg: [Yellowstone flood event 2022 Swollen Lamar River and Lamar Valley (52166237466).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_flood_event_2022_Swollen_Lamar_River_and_Lamar_Valley_(52166237466).jpg) by Yellowstone National Park, Public domain
+- rivers/010.jpg: [Yellowstone flood event 2022 Swollen Lamar River and Lamar Valley (2) (52166473049).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_flood_event_2022_Swollen_Lamar_River_and_Lamar_Valley_(2)_(52166473049).jpg) by Yellowstone National Park, Public domain
+- rivers/011.jpg: [Yellowstone flood event 2022 Swollen Lamar River and Lamar Valley (3) (52166238093).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_flood_event_2022_Swollen_Lamar_River_and_Lamar_Valley_(3)_(52166238093).jpg) by Yellowstone National Park, Public domain
+- rivers/012.jpg: [Medano Creek Surge Flow.jpg](https://commons.wikimedia.org/wiki/File:Medano_Creek_Surge_Flow.jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- rivers/013.jpg: [Stream (20800469263).jpg](https://commons.wikimedia.org/wiki/File:Stream_(20800469263).jpg) by Intermountain Forest Service, USDA Region 4 Photography, Public domain
+- rivers/014.jpg: [Morning fog in the Yellowstone River Valley (14563692904).jpg](https://commons.wikimedia.org/wiki/File:Morning_fog_in_the_Yellowstone_River_Valley_(14563692904).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- rivers/015.jpg: [Stream meanders, Root Glacier (40029445301).jpg](https://commons.wikimedia.org/wiki/File:Stream_meanders,_Root_Glacier_(40029445301).jpg) by National Park Service, Alaska Region, Public domain
+- rivers/016.jpg: [Apple blossoms, Hood River Valley (37003557736).jpg](https://commons.wikimedia.org/wiki/File:Apple_blossoms,_Hood_River_Valley_(37003557736).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- rivers/017.jpg: [Down Stream (11406931563).jpg](https://commons.wikimedia.org/wiki/File:Down_Stream_(11406931563).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- rivers/018.jpg: [Up Stream (11406955133).jpg](https://commons.wikimedia.org/wiki/File:Up_Stream_(11406955133).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- rivers/019.jpg: [Yellowstone River in Hayden Valley (26177436469).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_River_in_Hayden_Valley_(26177436469).jpg) by Yellowstone National Park, Public domain
+- rivers/020.jpg: [Episode 12 Taking the Pulse of a Wild River (32600099262).jpg](https://commons.wikimedia.org/wiki/File:Episode_12_Taking_the_Pulse_of_a_Wild_River_(32600099262).jpg) by NPS Natural Resources, Public domain
+- rivers/021.jpg: [Howse River.jpg](https://commons.wikimedia.org/wiki/File:Howse_River.jpg) by Benfwilliamson, CC0
+- rivers/022.jpg: [A steam near Pong Phra Bat Waterfall.jpg](https://commons.wikimedia.org/wiki/File:A_steam_near_Pong_Phra_Bat_Waterfall.jpg) by Tree Lightbulb, CC0
+- rivers/023.jpg: [Headwater stream (11932446175).jpg](https://commons.wikimedia.org/wiki/File:Headwater_stream_(11932446175).jpg) by Intermountain Forest Service, USDA Region 4 Photography, Public domain
+- rivers/024.jpg: [USGS Stream Gauge.jpg](https://commons.wikimedia.org/wiki/File:USGS_Stream_Gauge.jpg) by Greenville, NC, Public domain
+- rivers/025.jpg: [Rapti River Sunset Light.jpg](https://commons.wikimedia.org/wiki/File:Rapti_River_Sunset_Light.jpg) by Chillionaire rohit, CC0
+- rivers/026.jpg: [Lost Creek Fire 04.jpg](https://commons.wikimedia.org/wiki/File:Lost_Creek_Fire_04.jpg) by Sage Decker, Bureau of Land Management, Public domain
+- rivers/027.jpg: [Lost Creek Fire 05.jpg](https://commons.wikimedia.org/wiki/File:Lost_Creek_Fire_05.jpg) by Sage Decker, Bureau of Land Management, Public domain
+- rivers/028.jpg: [Lost Creek Fire 06.jpg](https://commons.wikimedia.org/wiki/File:Lost_Creek_Fire_06.jpg) by Sage Decker, Bureau of Land Management, Public domain
+- rivers/029.jpg: [Stream in motion (11955243864).jpg](https://commons.wikimedia.org/wiki/File:Stream_in_motion_(11955243864).jpg) by Intermountain Forest Service, USDA Region 4 Photography, Public domain
+- rivers/030.jpg: [R40 Siletz River Valley Fram (22105648204).jpg](https://commons.wikimedia.org/wiki/File:R40_Siletz_River_Valley_Fram_(22105648204).jpg) by U.S. Forest Service- Pacific Northwest Region, Public domain
+- rivers/031.jpg: [20250892326 GOES18-ABI-CONUS-13-2500x1500.jpg](https://commons.wikimedia.org/wiki/File:20250892326_GOES18-ABI-CONUS-13-2500x1500.jpg) by NOAA / NESDIS Center for Satellite Applications and Research, Public domain
+- rivers/032.jpg: [Yellowstone River running through Hayden Valley (8579047090).jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_River_running_through_Hayden_Valley_(8579047090).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- rivers/033.jpg: [Coal Creek Dredge.jpg](https://commons.wikimedia.org/wiki/File:Coal_Creek_Dredge.jpg) by National Park Service inventory, Public domain
+- rivers/034.jpg: [Usfws-river-otters-peeking-over-water.jpg](https://commons.wikimedia.org/wiki/File:Usfws-river-otters-peeking-over-water.jpg) by Ted Narveson, U.S. Fish and Wildlife Service., Public domain
+- rivers/035.jpg: [Himalayan stream flowing in Great Himalayan National park India.jpg](https://commons.wikimedia.org/wiki/File:Himalayan_stream_flowing_in_Great_Himalayan_National_park_India.jpg) by Photos Worldwide, CC0
+- rivers/036.jpg: [Rockaway Creek (New Jersey).jpg](https://commons.wikimedia.org/wiki/File:Rockaway_Creek_(New_Jersey).jpg) by Oleg Yunakov, CC0
+- rivers/037.jpg: [Tugboat Shadwell of St. Louis on Gasconade River - DPLA - 3e69a5215f0bb80737a19ba6e62ffa08.jpg](https://commons.wikimedia.org/wiki/File:Tugboat_Shadwell_of_St._Louis_on_Gasconade_River_-_DPLA_-_3e69a5215f0bb80737a19ba6e62ffa08.jpg) by unknown, Public domain
+- rivers/038.jpg: [River drifters - DPLA - 0e565c37425c5f92a6a7d75b8eca2208.jpg](https://commons.wikimedia.org/wiki/File:River_drifters_-_DPLA_-_0e565c37425c5f92a6a7d75b8eca2208.jpg) by Benson, Frank Weston, 1862-1951, Public domain
+- rivers/039.jpg: [Ice circles on the Doncaster River, Quebec.jpg](https://commons.wikimedia.org/wiki/File:Ice_circles_on_the_Doncaster_River,_Quebec.jpg) by Nicolas Perrault II, CC0
+- rivers/040.jpg: [Bulow Creek State Park.jpg](https://commons.wikimedia.org/wiki/File:Bulow_Creek_State_Park.jpg) by Neenawalls, CC0
+- rivers/041.jpg: [Kickapoo Creek in McLean County.jpg](https://commons.wikimedia.org/wiki/File:Kickapoo_Creek_in_McLean_County.jpg) by Bdmathias, CC0
+- rivers/042.jpg: [Alpine Creek at Heritage Grove.jpg](https://commons.wikimedia.org/wiki/File:Alpine_Creek_at_Heritage_Grove.jpg) by Inklein, CC0
+- rivers/043.jpg: [Red River Valley and Western Train near Davenport, North Dakota.jpg](https://commons.wikimedia.org/wiki/File:Red_River_Valley_and_Western_Train_near_Davenport,_North_Dakota.jpg) by Zlew42, CC0
+- rivers/044.jpg: [Creek at Rocky Fork.jpg](https://commons.wikimedia.org/wiki/File:Creek_at_Rocky_Fork.jpg) by Tfbybyhf, CC0
+- rivers/045.jpg: [Boston & Charles River from Cambridge - DPLA - 0cf40f271394a96c31e4eae423edebb5.jpg](https://commons.wikimedia.org/wiki/File:Boston_%26_Charles_River_from_Cambridge_-_DPLA_-_0cf40f271394a96c31e4eae423edebb5.jpg) by unknown, Public domain
+- rivers/046.jpg: [Creek at Lynn Canyon.jpg](https://commons.wikimedia.org/wiki/File:Creek_at_Lynn_Canyon.jpg) by PheobeLongneck, CC0
+- rivers/047.jpg: [Shangtang River, Suzhou, Jiangsu province, China.jpg](https://commons.wikimedia.org/wiki/File:Shangtang_River,_Suzhou,_Jiangsu_province,_China.jpg) by Wikiwakhan, CC0
+- rivers/048.jpg: [Kickapoo River photos-3.jpg](https://commons.wikimedia.org/wiki/File:Kickapoo_River_photos-3.jpg) by Wikideas1, CC0
+- rivers/049.jpg: [Jizew valley river and bridge.jpg](https://commons.wikimedia.org/wiki/File:Jizew_valley_river_and_bridge.jpg) by Vicartb, CC0
+- rivers/050.jpg: [Panj river landscape.jpg](https://commons.wikimedia.org/wiki/File:Panj_river_landscape.jpg) by Benoît Vicart, CC0
+- rivers/051.jpg: [Valley-Ogunquit - DPLA - 08b772570cee5f9203d90b17fd4619b7.jpg](https://commons.wikimedia.org/wiki/File:Valley-Ogunquit_-_DPLA_-_08b772570cee5f9203d90b17fd4619b7.jpg) by Woodbury, Charles H. (Charles Herbert), 1864-1940, Public domain
+- rivers/052.jpg: [River landscape at the Reinacher Heide.jpg](https://commons.wikimedia.org/wiki/File:River_landscape_at_the_Reinacher_Heide.jpg) by Keimzelle, CC0
+- rivers/053.jpg: [Minnesota River Valley in Bloomington Township - DPLA - 1c7196830134dec942dd7832ddcd03b6.jpg](https://commons.wikimedia.org/wiki/File:Minnesota_River_Valley_in_Bloomington_Township_-_DPLA_-_1c7196830134dec942dd7832ddcd03b6.jpg) by Bromley, Edward A, Public domain
+- rivers/054.jpg: [Minnesota River Valley in Bloomington Township - DPLA - fdef502f520a995959ae3c2aa5350403.jpg](https://commons.wikimedia.org/wiki/File:Minnesota_River_Valley_in_Bloomington_Township_-_DPLA_-_fdef502f520a995959ae3c2aa5350403.jpg) by Bromley, Edward A, Public domain
+- rivers/055.jpg: [Mt Rainier & Foss Waterway Tacoma.jpg](https://commons.wikimedia.org/wiki/File:Mt_Rainier_%26_Foss_Waterway_Tacoma.jpg) by Jonconant, CC0
+- rivers/056.jpg: [Spa Creek, Annapolis, 2000-04 - Argus A.jpg](https://commons.wikimedia.org/wiki/File:Spa_Creek,_Annapolis,_2000-04_-_Argus_A.jpg) by Cbaile19, CC0
+- rivers/057.jpg: [Scene on the LeSueur River, Mankato, Minnesota - DPLA - fe2992e38e9742cca4d95b0410a0ea62.jpg](https://commons.wikimedia.org/wiki/File:Scene_on_the_LeSueur_River,_Mankato,_Minnesota_-_DPLA_-_fe2992e38e9742cca4d95b0410a0ea62.jpg) by unknown, Public domain
+- rivers/058.jpg: [Frenchman River Eastend.jpg](https://commons.wikimedia.org/wiki/File:Frenchman_River_Eastend.jpg) by Masterhatch, CC0
+- rivers/059.jpg: [Mariri River 01.jpg](https://commons.wikimedia.org/wiki/File:Mariri_River_01.jpg) by Holiness Istifanus, CC0
+
+## Volcanoes & rocks (volcanoes)
+
+- volcanoes/000.jpg: [Sandstone rock formation at dusk (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandstone_rock_formation_at_dusk_(Unsplash).jpg) by Ana Filipa Neves afilipa, CC0
+- volcanoes/001.jpg: [Red rock formation (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Red_rock_formation_(Unsplash).jpg) by Emily Campbell elou, CC0
+- volcanoes/002.jpg: [Desert Rock Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Rock_Formations_(Unsplash).jpg) by Mitch Nielsen mitchnielsen, CC0
+- volcanoes/003.jpg: [Beach rock formation (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Beach_rock_formation_(Unsplash).jpg) by Levi Bare levibare1, CC0
+- volcanoes/004.jpg: [Rock formation above the ocean (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rock_formation_above_the_ocean_(Unsplash).jpg) by Pierre Bouillot pbouillot, CC0
+- volcanoes/005.jpg: [Lavarock 3 (Unsplash PW5647hAsJc).jpg](https://commons.wikimedia.org/wiki/File:Lavarock_3_(Unsplash_PW5647hAsJc).jpg) by Jordan Bauer jordanbauer, CC0
+- volcanoes/006.jpg: [Natural rock arch in the sea (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Natural_rock_arch_in_the_sea_(Unsplash).jpg) by Jeff Hopper jeffhopper, CC0
+- volcanoes/007.jpg: [Lonely Beach Walk (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lonely_Beach_Walk_(Unsplash).jpg) by Blair Fraser mrblairfraser, CC0
+- volcanoes/008.jpg: [Round rock formation (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Round_rock_formation_(Unsplash).jpg) by Alexandre Perotto perotto, CC0
+- volcanoes/009.jpg: [Great red rock formation at dusk (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Great_red_rock_formation_at_dusk_(Unsplash).jpg) by Hogarth de la Plante hogarthd, CC0
+- volcanoes/010.jpg: [Sunrise hike El Hoyo Volcano (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunrise_hike_El_Hoyo_Volcano_(Unsplash).jpg) by Tim Foster timberfoster, CC0
+- volcanoes/011.jpg: [Rock arch over a pond (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rock_arch_over_a_pond_(Unsplash).jpg) by Todd Torabi torabi77, CC0
+- volcanoes/012.jpg: [Big Island Lava (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Big_Island_Lava_(Unsplash).jpg) by Buzz Andersen ldandersen, CC0
+- volcanoes/013.jpg: [Psyché ranimée par le baiser de l'Amour, Louvre.jpg](https://commons.wikimedia.org/wiki/File:Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour,_Louvre.jpg) by Antonio Canova, CC0
+- volcanoes/014.jpg: [Collapsed lava tube (37070961355).jpg](https://commons.wikimedia.org/wiki/File:Collapsed_lava_tube_(37070961355).jpg) by Craters of the Moon National Monument &amp; Preserve, Public domain
+- volcanoes/015.jpg: [Shipwreck rock formation at sunset (50308656718).jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_rock_formation_at_sunset_(50308656718).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/016.jpg: [Shipwreck rock formation at sunset (50331103577).jpg](https://commons.wikimedia.org/wiki/File:Shipwreck_rock_formation_at_sunset_(50331103577).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/017.jpg: [Rock formation at Echo T (49411685741).jpg](https://commons.wikimedia.org/wiki/File:Rock_formation_at_Echo_T_(49411685741).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/018.jpg: [Rock formations along Willow Hole trail (49794320853).jpg](https://commons.wikimedia.org/wiki/File:Rock_formations_along_Willow_Hole_trail_(49794320853).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/019.jpg: [Rock formations along Willow Hole trail (49794332708).jpg](https://commons.wikimedia.org/wiki/File:Rock_formations_along_Willow_Hole_trail_(49794332708).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/020.jpg: [Rock formations along Willow Hole trail (49794886581).jpg](https://commons.wikimedia.org/wiki/File:Rock_formations_along_Willow_Hole_trail_(49794886581).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/021.jpg: [Breadloaf Rock (16650805280).jpg](https://commons.wikimedia.org/wiki/File:Breadloaf_Rock_(16650805280).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/022.jpg: [Face Rock (16218221953).jpg](https://commons.wikimedia.org/wiki/File:Face_Rock_(16218221953).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/023.jpg: [Face Rock (16837100661).jpg](https://commons.wikimedia.org/wiki/File:Face_Rock_(16837100661).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/024.jpg: [Moonlit rock formation in Jumbo Rocks Campground (32146132150).jpg](https://commons.wikimedia.org/wiki/File:Moonlit_rock_formation_in_Jumbo_Rocks_Campground_(32146132150).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/025.jpg: [Hidden Valley Campground and Intersection Rock (37480740411).jpg](https://commons.wikimedia.org/wiki/File:Hidden_Valley_Campground_and_Intersection_Rock_(37480740411).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/026.jpg: [Sunset near Cap Rock (17097129239).jpg](https://commons.wikimedia.org/wiki/File:Sunset_near_Cap_Rock_(17097129239).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/027.jpg: [Arch Rock Trail (25391701461).jpg](https://commons.wikimedia.org/wiki/File:Arch_Rock_Trail_(25391701461).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/028.jpg: [Arch Rock Trail (25391712221).jpg](https://commons.wikimedia.org/wiki/File:Arch_Rock_Trail_(25391712221).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/029.jpg: [Balanced Rock (28212290916).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_(28212290916).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/030.jpg: [Balanced Rock (38519171154).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_(38519171154).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/031.jpg: [Balanced Rock (8618800593).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_(8618800593).jpg) by Arches National Park, Public domain
+- volcanoes/032.jpg: [Visitor at Arch Rock (24666757071).jpg](https://commons.wikimedia.org/wiki/File:Visitor_at_Arch_Rock_(24666757071).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/033.jpg: [A snow-covered juniper with Balanced Rock (39198738892).jpg](https://commons.wikimedia.org/wiki/File:A_snow-covered_juniper_with_Balanced_Rock_(39198738892).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/034.jpg: [Balanced Rock, dusted with snow. (8420687259).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock,_dusted_with_snow._(8420687259).jpg) by Arches National Park, Public domain
+- volcanoes/035.jpg: [Balanced Rock, dusted with snow. (8421515404).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock,_dusted_with_snow._(8421515404).jpg) by Arches National Park, Public domain
+- volcanoes/036.jpg: [Colorful rock formations along the shore of Yellowstone Lake (53148955916).jpg](https://commons.wikimedia.org/wiki/File:Colorful_rock_formations_along_the_shore_of_Yellowstone_Lake_(53148955916).jpg) by Yellowstone National Park, Public domain
+- volcanoes/037.jpg: [Visitor scrambling up Arch Rock (16620242906).jpg](https://commons.wikimedia.org/wiki/File:Visitor_scrambling_up_Arch_Rock_(16620242906).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/038.jpg: [Heartbreak Rock at Dawn (38165713371).jpg](https://commons.wikimedia.org/wiki/File:Heartbreak_Rock_at_Dawn_(38165713371).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/039.jpg: [Balanced Rock, obscured by fog. (8421525582).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock,_obscured_by_fog._(8421525582).jpg) by Arches National Park, Public domain
+- volcanoes/040.jpg: [Arch Rock in the snow (49544981322).jpg](https://commons.wikimedia.org/wiki/File:Arch_Rock_in_the_snow_(49544981322).jpg) by Joshua Tree National Park, Public domain
+- volcanoes/041.jpg: [Sunset over lava-fields (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_over_lava-fields_(Unsplash).jpg) by Matt Palmer visualworld, CC0
+- volcanoes/042.jpg: [Lava flow cutting the Mauna Loa Observatory Road.jpg](https://commons.wikimedia.org/wiki/File:Lava_flow_cutting_the_Mauna_Loa_Observatory_Road.jpg) by L. Gallant/USGS, Public domain
+- volcanoes/043.jpg: [Balanced Rock at sunset (35509229652).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_at_sunset_(35509229652).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/044.jpg: [Juniper on Rock (35290440220).jpg](https://commons.wikimedia.org/wiki/File:Juniper_on_Rock_(35290440220).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/045.jpg: [Red Rock Crack (35547947641).jpg](https://commons.wikimedia.org/wiki/File:Red_Rock_Crack_(35547947641).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/046.jpg: [Rock Sky (35547700261).jpg](https://commons.wikimedia.org/wiki/File:Rock_Sky_(35547700261).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/047.jpg: [Rock Wren (35290092190).jpg](https://commons.wikimedia.org/wiki/File:Rock_Wren_(35290092190).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/048.jpg: [Rock Wren in Rain (34867986213).jpg](https://commons.wikimedia.org/wiki/File:Rock_Wren_in_Rain_(34867986213).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/049.jpg: [Panoramic view of the lava in Leilani.jpg](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_lava_in_Leilani.jpg) by USGS, Public domain
+- volcanoes/050.jpg: [Balanced Rock 1.jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_1.jpg) by Dschwen, Public domain
+- volcanoes/051.jpg: [Winter at Balanced Rock (8406457380).jpg](https://commons.wikimedia.org/wiki/File:Winter_at_Balanced_Rock_(8406457380).jpg) by Arches National Park, Public domain
+- volcanoes/052.jpg: [Split Rock, Joshua Tree National Park.JPG](https://commons.wikimedia.org/wiki/File:Split_Rock,_Joshua_Tree_National_Park.JPG) by Wmpearl, CC0
+- volcanoes/053.jpg: [Balanced Rock (38819139645).jpg](https://commons.wikimedia.org/wiki/File:Balanced_Rock_(38819139645).jpg) by Arches National Park from Moab, Utah, Public domain
+- volcanoes/054.jpg: [Mud Volcano (27615639741).jpg](https://commons.wikimedia.org/wiki/File:Mud_Volcano_(27615639741).jpg) by Yellowstone National Park from Yellowstone NP, USA, Public domain
+- volcanoes/055.jpg: [Lassen National Park View.jpg](https://commons.wikimedia.org/wiki/File:Lassen_National_Park_View.jpg) by Miscellaneous contributor, CC0
+- volcanoes/056.jpg: [Lassen National Park View (2).jpg](https://commons.wikimedia.org/wiki/File:Lassen_National_Park_View_(2).jpg) by Miscellaneous contributor, CC0
+- volcanoes/057.jpg: [Lassen National Park View (3).jpg](https://commons.wikimedia.org/wiki/File:Lassen_National_Park_View_(3).jpg) by Miscellaneous contributor, CC0
+- volcanoes/058.jpg: [Badlands Landscape (11410958826).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11410958826).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- volcanoes/059.jpg: [Badlands Landscape (11410985306).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11410985306).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+
