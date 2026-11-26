@@ -1,0 +1,40 @@
+name: Update photo pool
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Photos per category"
+        default: "60"
+  schedule:
+    - cron: "17 3 * * *"   # daily: applies blocklist.txt and tops up categories that are short
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pool
+  cancel-in-progress: false
+
+jobs:
+  pool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Build pool (CC0 / public domain only)
+        env:
+          VISTA_TARGET: ${{ github.event.inputs.target || '60' }}
+        run: python3 tools/build_pool.py
+      - name: Commit
+        run: |
+          git config user.name "vista-pool-bot"
+          git config user.email "vista-pool-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Update photo pool"
+          git push

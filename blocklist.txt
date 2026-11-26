@@ -1,0 +1,2 @@
+# One Wikimedia Commons file title per line, e.g.
+# File:Some lake with people.jpg
