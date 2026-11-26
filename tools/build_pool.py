@@ -48,10 +48,14 @@ CATEGORIES = [
     ("snow", "Snow", ["snow landscape", "winter landscape", "snowy mountains", "snow trees", "glacier"]),
     ("desert", "Desert", ["desert", "sand dunes", "desert landscape", "canyon desert", "badlands"]),
     ("night", "Night sky", ["milky way", "night sky stars", "aurora borealis", "starry night", "night sky national park"]),
-    ("greece", "Greek islands", ["Greece island", "Santorini", "Crete", "Cyclades", "Greek beach", "Greece coast",
-                                 "Greece landscape", "Zakynthos", "Mykonos", "Corfu", "Rhodes", "Naxos", "Milos"]),
-    ("autumn", "Autumn", ["autumn", "autumn forest", "fall foliage", "autumn landscape", "fall colors"]),
-    ("rivers", "Rivers", ["river", "river valley", "river landscape", "stream", "creek"]),
+    ("greece", "Greek islands", ["Santorini caldera", "Santorini sea", "Greece beach", "Greek island coast",
+                                 "Greece sea", "Zakynthos beach", "Navagio", "Mykonos coast", "Milos beach",
+                                 "Crete beach", "Balos", "Elafonisi", "Corfu coast", "Kefalonia beach",
+                                 "Naxos beach", "Rhodes coast", "Cyclades sea", "Aegean sea coast"]),
+    ("autumn", "Autumn", ["autumn forest colors", "fall foliage trees", "autumn landscape lake", "autumn mountains",
+                          "fall colors forest", "autumn trees landscape", "autumn valley"]),
+    ("rivers", "Rivers", ["river landscape", "river valley", "river canyon", "mountain river", "river bend",
+                          "stream forest", "creek mountains"]),
     ("volcanoes", "Volcanoes & rocks", ["volcano", "volcanic landscape", "rock formation", "lava", "arch rock"]),
 ]
 CAT_KEYS = [c[0] for c in CATEGORIES]
@@ -69,8 +73,15 @@ BAD = re.compile(
     r"flower|close-up|macro|crowd|festival|concert|protest|interior|aerial view of the|screenshot|text|"
     r"school|gannet|kingfisher|heron|\bgulls?\b|\bduck|\bgeese|\bgoose|\bdeer\b|\bbears?\b|\belk\b|moose|bison|"
     r"\bfish|\bfox\b|\bwolf|eagle|\bowl\b|animal|\bmatpc\b|\bloc\b|library of congress|\bhorse|\bcows?\b|sheep|"
-    r"kayak|canoe|swimmer|surfer|hiker|climber|tent|camp(ing|site)|bench|boardwalk|pier|dock)",
+    r"kayak|canoe|swimmer|surfer|hiker|hiking|climber|tent|camp(ing|site)|bench|boardwalk|pier|dock|"
+    r"manuscript|folio|codex|score|sheet music|\bpage\b|document|letter|\bbook|\bcoin|vase|\bicon\b|fresco|"
+    r"mosaic|sculpture|statue|relief|inscription|louvre|cemetery|grave|wreath|tower|observatory|ceiling|"
+    r"balloon|buggy|jeep|vehicle|\bbridge|\broad\b|railway|lodge|cabin|cottage|village|\btown\b|\bcity\b|"
+    r"harbou?r|\bboats?\b|yacht|dories|\bhut\b|ruins?\b|castle|\bfort\b|monument|fire\b|firefight|wildfire|"
+    r"smoke|volunteer|trail work|expedition|stargazing|silhouette|footprint|wildlife|robin|sightseeing|"
+    r"exploring|looking off|observing)",
     re.I)
+MAX_PER_AUTHOR = 5     # variety: no long series from one photographer / agency in a category
 YEAR = re.compile(r"(1[89]\d\d|20\d\d)")
 NIGHT_BAD = re.compile(r"(galaxy cluster|telescope image|eso\d|hst|webb|jwst)", re.I)
 GOOD_SOURCE = re.compile(r"(national park|\bnps\b|usfws|usgs|\bblm\b|forest service|noaa)", re.I)
@@ -177,9 +188,22 @@ def candidate(page, cat):
     }
 
 
-def render(raw, path):
+def looks_ok(img, cat):
+    """Reject grey archive scans, sepia drawings and almost-black frames."""
+    small = img.resize((64, 64)).convert("HSV")
+    px = list(small.getdata())
+    sat = sum(p[1] for p in px) / len(px) / 255.0
+    val = sum(p[2] for p in px) / len(px) / 255.0
+    if cat == "night":
+        return sat >= 0.08 and val >= 0.06
+    return sat >= 0.15 and val >= 0.12
+
+
+def render(raw, path, cat=None):
     img = Image.open(io.BytesIO(raw))
     img = ImageOps.exif_transpose(img).convert("RGB")
+    if cat is not None and not looks_ok(img, cat):
+        raise ValueError("no colour / too dark")
     img = ImageOps.fit(img, (SIZE, SIZE), Image.LANCZOS, centering=(0.5, 0.55))
     # Slightly darker so white digits stay readable (playbook: dark backgrounds, readable text).
     img = ImageEnhance.Brightness(img).enhance(0.88)
@@ -232,8 +256,22 @@ def main():
     pool = load_pool()
     block = load_block()
 
-    # 1. Drop blocklisted photos; renumber that category (files are re-rendered below).
+    # 0. reset.txt: categories to rebuild from scratch (used once, then emptied).
     dirty = set()
+    reset_path = os.path.join(ROOT, "reset.txt")
+    if os.path.exists(reset_path):
+        for line in open(reset_path):
+            k = line.strip()
+            if k in pool and not k.startswith("#"):
+                print(f"[{k}] reset")
+                pool[k] = []
+                d = os.path.join(DOCS, k)
+                if os.path.isdir(d):
+                    for f in os.listdir(d):
+                        os.remove(os.path.join(d, f))
+        open(reset_path, "w").write("# category keys to rebuild from scratch, one per line (emptied after a run)\n")
+
+    # 1. Drop blocklisted photos; renumber that category (files are re-rendered below).
     for k in CAT_KEYS:
         keep = [e for e in pool[k] if e["title"] not in block]
         if len(keep) != len(pool[k]):
@@ -261,20 +299,26 @@ def main():
         ranked = sorted(found.values(), key=lambda c: -c["score"])
         print(f"[{key}] {len(ranked)} candidates")
         added = 0
+        per_author = {}
+        for e in pool[key]:
+            per_author[e["author"]] = per_author.get(e["author"], 0) + 1
         for c in ranked:
             if added >= need:
                 break
+            if per_author.get(c["author"], 0) >= MAX_PER_AUTHOR:
+                continue
             raw = fetch(c["thumb"])
             if not raw:
                 continue
             idx = len(pool[key])
             try:
-                render(raw, os.path.join(DOCS, key, f"{idx:03d}.jpg"))
+                render(raw, os.path.join(DOCS, key, f"{idx:03d}.jpg"), key)
             except Exception as e:  # noqa: BLE001
                 print("  skip", c["title"], e)
                 continue
             pool[key].append({k: c[k] for k in ("title", "thumb", "page", "author", "licence")})
             used.add(c["title"])
+            per_author[c["author"]] = per_author.get(c["author"], 0) + 1
             added += 1
             time.sleep(0.3)
         print(f"[{key}] added {added}, now {len(pool[key])}")

@@ -1,2 +1,61 @@
 # One Wikimedia Commons file title per line, e.g.
 # File:Some lake with people.jpg
+# 2026-11-26 review: people, animals, buildings, fire, vehicles
+File:Scunthorpe Lake reflections (Unsplash 5jWsC7xrD-Q).jpg
+File:Cataloochee Valley (Unsplash).jpg
+File:Ana Gabriel 2015-02-24 (Unsplash).jpg
+File:Sea Cliff Bridge, Clifton, Australia (Unsplash c5okldhIlQU).jpg
+File:Bodega Bay ocean (Unsplash).jpg
+File:White cliffs (Unsplash).jpg
+File:Sightseeing On The Beach (Unsplash).jpg
+File:Saginaw Bay shoreline muck. Bay City Park (4076018562).jpg
+File:Colorful dories line the beach at Crashboat, Puerto Rico.jpg
+File:Redwoods, Rotorua, New Zealand (Unsplash).jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 15.jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 13.jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 14.jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 16.jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 17.jpg
+File:Hughes Fire burning on 22 January 2025 and firefighters with United States Forest Service (USFS) - 19.jpg
+File:Hiking Timberline trail, Mt Hood National Forest (36169867492).jpg
+File:232 Trail work Skyline trail Rock Crusher, Mt Hood Nat'l Forest 1968 (36042442682).jpg
+File:2016. Jeff Mai (left) and Mark Zweifler, both with the Forest Health Technology Enterprise Team, discussing Digital Mobile Scetchmapping System (DMSM) challenges. Western states fly-in. Sand Point, Idaho. (36524638446).jpg
+File:Volunteer Clean Up Group on Trail, Mt Baker Snoqualmie National Forest (31989526581).jpg
+File:Murchison falls National Park.2.jpg
+File:Columbia River Gorge NSA- Multnomah Falls Lodge - 3.jpg
+File:Columbia River Gorge NSA- Multnomah Falls Lodge - 4.jpg
+File:Columbia River Gorge NSA- Multnomah Falls Lodge - 7.jpg
+File:Columbia River Gorge National Scenic Area Multnomah Falls - 7.jpg
+File:Columbia River Gorge National Scenic Area, Multnomah Falls Lodge - 8.jpg
+File:Columbia River Gorge National Scenic Area Multnomah Falls - 5.jpg
+File:Hiking on a snowy mountain (Unsplash).jpg
+File:Storm hike (Unsplash).jpg
+File:Robin on pine tree and snow (Unsplash).jpg
+File:Old bridge in the mountains (Unsplash).jpg
+File:Looking off into the mountains (Unsplash).jpg
+File:PNW or B U S T (Unsplash).jpg
+File:Unsplash expedition Sand Dunes (Unsplash).jpg
+File:Desert Stargazing (Unsplash).jpg
+File:Shahdad desert (Unsplash).jpg
+File:Wildlife in the Desert (Unsplash).jpg
+File:Exploring Desert Caves (Unsplash).jpg
+File:Hot Air Balloon Ride (Unsplash).jpg
+File:Grand Canyon Desert View Watchtower Ceiling 0240.jpg
+File:Silhouettes on a sand dune (Unsplash).jpg
+File:Black jeep Nevada desert (Unsplash).jpg
+File:Dune footprints at Great Sand Dunes National Park.jpg
+File:Grand Canyon National Park, Desert View Watchtower 0165 - Flickr - Grand Canyon NPS.jpg
+File:Grand Canyon Desert View Watchtower Ceiling 0082.jpg
+File:Imperial Sand Dunes Recreation Area - 28482147862.jpg
+File:Observing space (Unsplash).jpg
+File:Iceland lake Northern Lights (Unsplash).jpg
+File:The skirt of goddness (Unsplash).jpg
+File:Adrian Pelletier 2015 (Unsplash).jpg
+File:Stars in the sky (Unsplash).jpg
+File:Kôprovský štít milky way (Unsplash).jpg
+File:Peak Roof Sardagna Night (Unsplash).jpg
+File:Psyché ranimée par le baiser de l'Amour, Louvre.jpg
+File:Arch Rock Trail (25391701461).jpg
+File:Arch Rock Trail (25391712221).jpg
+File:Panoramic view of the lava in Leilani.jpg
+File:Split Rock, Joshua Tree National Park.JPG
