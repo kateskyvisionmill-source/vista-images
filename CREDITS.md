@@ -185,12 +185,12 @@ Photos are cropped to a square, resized and slightly darkened.
 - sea/051.jpg: [Spring - Sand Beach.jpg](https://commons.wikimedia.org/wiki/File:Spring_-_Sand_Beach.jpg) by NPS, Public domain
 - sea/052.jpg: [North Solana Beach, Looking South.jpg](https://commons.wikimedia.org/wiki/File:North_Solana_Beach,_Looking_South.jpg) by Z3lvs, CC0
 - sea/053.jpg: [Praia de Jaconé viewed across the rocky coast of Ponta Negra, Maricá, Brazil.jpg](https://commons.wikimedia.org/wiki/File:Praia_de_Jacon%C3%A9_viewed_across_the_rocky_coast_of_Ponta_Negra,_Maric%C3%A1,_Brazil.jpg) by Wilfredor, CC0
-- sea/054.jpg: [USCGC Earl Cunningham arriving at Coast Guard Base Kodiak.jpg](https://commons.wikimedia.org/wiki/File:USCGC_Earl_Cunningham_arriving_at_Coast_Guard_Base_Kodiak.jpg) by U.S. Coast Guard photo by Petty Officer 1st Class Shannon Kearney, Public domain
-- sea/055.jpg: [Gruta Azul beneath cactus-covered cliffs on Ilha do Cabo Frio, Brazil.jpg](https://commons.wikimedia.org/wiki/File:Gruta_Azul_beneath_cactus-covered_cliffs_on_Ilha_do_Cabo_Frio,_Brazil.jpg) by Wilfredor, CC0
-- sea/056.jpg: [Atlas Van der Hagen-KW1049B11 007-VERTREK VAN S.K.H. NA ENGELAND, den 11. Nov. 1688. AENKOMST VAN S.K.H.D.P. VAN ORANGIE IN ENGELAND, den 15. en 16. Nov. 1688.jpeg](https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_007-VERTREK_VAN_S.K.H._NA_ENGELAND,_den_11._Nov._1688._AENKOMST_VAN_S.K.H.D.P._VAN_ORANGIE_IN_ENGELAND,_den_15._en_16._Nov._1688.jpeg) by Romeyn de Hooghe, Public domain
-- sea/057.jpg: [Atlas Van der Hagen-KW1049B13 084 1-AFBEELDINGH der heete rescontre te Water en te Lant op het EYLANDT TABAGO.jpeg](https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_084_1-AFBEELDINGH_der_heete_rescontre_te_Water_en_te_Lant_op_het_EYLANDT_TABAGO.jpeg) by Romeyn de Hooghe, Public domain
-- sea/058.jpg: [Chilling at the beach (25143862412).jpg](https://commons.wikimedia.org/wiki/File:Chilling_at_the_beach_(25143862412).jpg) by Benjamin Balázs from Hungary, CC0
-- sea/059.jpg: [Brahminy kite Currumbin Creek Estuary Palm Beach Gold Coast April 1984 IMG 0052.jpg](https://commons.wikimedia.org/wiki/File:Brahminy_kite_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_April_1984_IMG_0052.jpg) by John Robert McPherson, CC0
+- sea/054.jpg: [Gruta Azul beneath cactus-covered cliffs on Ilha do Cabo Frio, Brazil.jpg](https://commons.wikimedia.org/wiki/File:Gruta_Azul_beneath_cactus-covered_cliffs_on_Ilha_do_Cabo_Frio,_Brazil.jpg) by Wilfredor, CC0
+- sea/055.jpg: [Chilling at the beach (25143862412).jpg](https://commons.wikimedia.org/wiki/File:Chilling_at_the_beach_(25143862412).jpg) by Benjamin Balázs from Hungary, CC0
+- sea/056.jpg: [Brahminy kite Currumbin Creek Estuary Palm Beach Gold Coast April 1984 IMG 0052.jpg](https://commons.wikimedia.org/wiki/File:Brahminy_kite_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_April_1984_IMG_0052.jpg) by John Robert McPherson, CC0
+- sea/057.jpg: [Brahminy kite Currumbin Creek Estuary Palm Beach Gold Coast April 1984 IMG 0120.jpg](https://commons.wikimedia.org/wiki/File:Brahminy_kite_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_April_1984_IMG_0120.jpg) by John Robert McPherson, CC0
+- sea/058.jpg: [Brahminy kite Currumbin Creek Estuary Palm Beach Gold Coast April 1984 IMG 0018.jpg](https://commons.wikimedia.org/wiki/File:Brahminy_kite_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_April_1984_IMG_0018.jpg) by John Robert McPherson, CC0
+- sea/059.jpg: [Brahminy kite Currumbin Creek Estuary Palm Beach Gold Coast April 1984 IMG 0053.jpg](https://commons.wikimedia.org/wiki/File:Brahminy_kite_Currumbin_Creek_Estuary_Palm_Beach_Gold_Coast_April_1984_IMG_0053.jpg) by John Robert McPherson, CC0
 
 ## Forests (forests)
 
@@ -386,63 +386,63 @@ Photos are cropped to a square, resized and slightly darkened.
 - desert/000.jpg: [Badlands National Park, United States (Unsplash JtfyFoJDh-U).jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park,_United_States_(Unsplash_JtfyFoJDh-U).jpg) by Jordan Whitt jwwhitt, CC0
 - desert/001.jpg: [Sunset in Death Valley (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_in_Death_Valley_(Unsplash).jpg) by Denys Nevozhai dnevozhai, CC0
 - desert/002.jpg: [Desert Skies (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Skies_(Unsplash).jpg) by Jared Evans chromogenic, CC0
-- desert/003.jpg: [Giovanni Bellini - Saint Francis in the Desert - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg) by Giovanni Bellini, Public domain
-- desert/004.jpg: [Contrasting Landscapes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Contrasting_Landscapes_(Unsplash).jpg) by Benny Jackson themightymerlin, CC0
-- desert/005.jpg: [Standing on top of a sand dune (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Standing_on_top_of_a_sand_dune_(Unsplash).jpg) by Jonatan Pie r3dmax, CC0
-- desert/006.jpg: [Desert Sunrise (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Sunrise_(Unsplash).jpg) by Red Morley Hewitt redvers, CC0
-- desert/007.jpg: [Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_(Unsplash).jpg) by Piotr Chrobot chrumo, CC0
-- desert/008.jpg: [Desert Mountain Ridge (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Mountain_Ridge_(Unsplash).jpg) by Lauren Kay lakael, CC0
-- desert/009.jpg: [White sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_sand_dunes_(Unsplash).jpg) by Victor Beckmann victorbeckmann, CC0
-- desert/010.jpg: [Sand Dunes Trail, Salida, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dunes_Trail,_Salida,_United_States_(Unsplash).jpg) by Jared Evans chromogenic, CC0
-- desert/011.jpg: [Sand Dune Expedition (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dune_Expedition_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
-- desert/012.jpg: [Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Formations_(Unsplash).jpg) by Kyle Cesmat kylecesmat, CC0
-- desert/013.jpg: [Rippled sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rippled_sand_dunes_(Unsplash).jpg) by milosz ebert milosz, CC0
-- desert/014.jpg: [Sandy Desert Mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandy_Desert_Mountains_(Unsplash).jpg) by Hailey Kean keaneyefoto, CC0
-- desert/015.jpg: [Antelope canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Antelope_canyon_(Unsplash).jpg) by Martina Misar-Tummeltshammer tiniiiii, CC0
-- desert/016.jpg: [Exploring From Above (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Exploring_From_Above_(Unsplash).jpg) by Sebastien Gabriel sgabriel, CC0
-- desert/017.jpg: [Cloudy sunset over the sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cloudy_sunset_over_the_sand_dunes_(Unsplash).jpg) by Petr Vyšohlíd pvysohlid, CC0
-- desert/018.jpg: [Namib Desert, Namibia (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Namib_Desert,_Namibia_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
-- desert/019.jpg: [Hiking Through Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Through_Sand_Dunes_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
-- desert/020.jpg: [Misty Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_Desert_Formations_(Unsplash).jpg) by Jeremy Gallman jeremyfilm, CC0
-- desert/021.jpg: [Sunset Over The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_Over_The_Desert_(Unsplash).jpg) by Arto Marttinen wandervisions, CC0
-- desert/022.jpg: [Hiking in the Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_in_the_Canyon_(Unsplash).jpg) by Dyaa Eldin Moustafa dyaa, CC0
-- desert/023.jpg: [Cactus Plants In The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cactus_Plants_In_The_Desert_(Unsplash).jpg) by Ashim D’Silva randomlies, CC0
-- desert/024.jpg: [Dunes at sunset along the southern edge of the dune field in Great Sand Dunes National Park. NPS-Debra Miller (18659276586).jpg](https://commons.wikimedia.org/wiki/File:Dunes_at_sunset_along_the_southern_edge_of_the_dune_field_in_Great_Sand_Dunes_National_Park._NPS-Debra_Miller_(18659276586).jpg) by NPS Natural Resources, Public domain
-- desert/025.jpg: [Night sky over desert landscape (49623765522).jpg](https://commons.wikimedia.org/wiki/File:Night_sky_over_desert_landscape_(49623765522).jpg) by Joshua Tree National Park, Public domain
-- desert/026.jpg: [Foggy Grand Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Foggy_Grand_Canyon_(Unsplash).jpg) by Caleb Jones gcalebjones, CC0
-- desert/027.jpg: [Artsy Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Artsy_Sand_Dunes_(Unsplash).jpg) by Lee Miller _lostadventurer, CC0
-- desert/028.jpg: [Stockton Sand Dunes, Salt Ash, Australia (Unsplash Hyp37Eif3II).jpg](https://commons.wikimedia.org/wiki/File:Stockton_Sand_Dunes,_Salt_Ash,_Australia_(Unsplash_Hyp37Eif3II).jpg) by Cherry Laithang laicho, CC0
-- desert/029.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740433891).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740433891).jpg) by Joshua Tree National Park, Public domain
-- desert/030.jpg: [Dried grass and vegetation can carry wildfire quickly through the desert landscape (34730335052).jpg](https://commons.wikimedia.org/wiki/File:Dried_grass_and_vegetation_can_carry_wildfire_quickly_through_the_desert_landscape_(34730335052).jpg) by Joshua Tree National Park, Public domain
-- desert/031.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740323071).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740323071).jpg) by Joshua Tree National Park, Public domain
-- desert/032.jpg: [Evening Light on Dunes, Early Summer (52135598349).jpg](https://commons.wikimedia.org/wiki/File:Evening_Light_on_Dunes,_Early_Summer_(52135598349).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/033.jpg: [Gold Cottonwoods Below Dunes (52479384412).jpg](https://commons.wikimedia.org/wiki/File:Gold_Cottonwoods_Below_Dunes_(52479384412).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/034.jpg: [Clearing Storm, Star Dune and Crestone Peaks (47682303581).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm,_Star_Dune_and_Crestone_Peaks_(47682303581).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/035.jpg: [Clearing Storm over Dunes (52390197290).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm_over_Dunes_(52390197290).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/036.jpg: [Curving Dune above Gold Cottonwoods (51582247207).jpg](https://commons.wikimedia.org/wiki/File:Curving_Dune_above_Gold_Cottonwoods_(51582247207).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/037.jpg: [Morning Light on Dunes (50365974052).jpg](https://commons.wikimedia.org/wiki/File:Morning_Light_on_Dunes_(50365974052).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/038.jpg: [Dune Ridges over Medano Creek (52258673487).jpg](https://commons.wikimedia.org/wiki/File:Dune_Ridges_over_Medano_Creek_(52258673487).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/039.jpg: [Star Dune and Crestone Peaks in Black and White (51940692315).jpg](https://commons.wikimedia.org/wiki/File:Star_Dune_and_Crestone_Peaks_in_Black_and_White_(51940692315).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/040.jpg: [Oregon Badlands Wilderness (27629738854).jpg](https://commons.wikimedia.org/wiki/File:Oregon_Badlands_Wilderness_(27629738854).jpg) by Bureau of Land Management Oregon and Washington from Portland, America, Public domain
-- desert/041.jpg: [Grasslands, Star Dune, and Crestone Peaks (50994036138).jpg](https://commons.wikimedia.org/wiki/File:Grasslands,_Star_Dune,_and_Crestone_Peaks_(50994036138).jpg) by Great Sand Dunes National Park and Preserve, Public domain
-- desert/042.jpg: [Sonoran Desert National Monument (26094043304).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094043304).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
-- desert/043.jpg: [Sonoran Desert National Monument (26094048774).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094048774).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
-- desert/044.jpg: [Sonoran Desert National Monument (26095759323).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26095759323).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
-- desert/045.jpg: [Sonoran Desert National Monument (26606896862).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26606896862).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
-- desert/046.jpg: [Sonoran Desert National Monument (26673156416).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26673156416).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
-- desert/047.jpg: [Great Sand Dunes Sunset.jpg](https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_Sunset.jpg) by 420 Photography, CC0
-- desert/048.jpg: [Colorado Great Sand Dunes National Park.jpg](https://commons.wikimedia.org/wiki/File:Colorado_Great_Sand_Dunes_National_Park.jpg) by Mshuang2, CC0
-- desert/049.jpg: [Colorado Great Sand Dunes National Park Mountains.jpg](https://commons.wikimedia.org/wiki/File:Colorado_Great_Sand_Dunes_National_Park_Mountains.jpg) by Mshuang2, CC0
-- desert/050.jpg: [Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park,_Colorado,_United_States.jpg) by NPS/Patrick Myers, Public domain
-- desert/051.jpg: [Grand Canyon 2013 Inversion - Desert View Drive IV - Flickr - Grand Canyon NPS.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_2013_Inversion_-_Desert_View_Drive_IV_-_Flickr_-_Grand_Canyon_NPS.jpg) by Grand Canyon National Park, Public domain
-- desert/052.jpg: [Grand Canyon 2013 Inversion - Desert View Drive I - Flickr - Grand Canyon NPS.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_2013_Inversion_-_Desert_View_Drive_I_-_Flickr_-_Grand_Canyon_NPS.jpg) by Grand Canyon National Park, Public domain
-- desert/053.jpg: [Badlands National Park - End of Door Trail at dusk.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_End_of_Door_Trail_at_dusk.jpg) by Eekim, CC0
-- desert/054.jpg: [Badlands National Park - Foreboding spires.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Foreboding_spires.jpg) by Eekim, CC0
-- desert/055.jpg: [Badlands National Park - Prairie Wind Overlook.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Prairie_Wind_Overlook.jpg) by Eekim, CC0
-- desert/056.jpg: [Badlands National Park - Sage Creek Basin.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Sage_Creek_Basin.jpg) by Eekim, CC0
-- desert/057.jpg: [Badlands National Park - Sage Creek Basin cactus and rocks.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Sage_Creek_Basin_cactus_and_rocks.jpg) by Eekim, CC0
-- desert/058.jpg: [Badlands Landscape (11411017934).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11411017934).jpg) by Bureau of Land Management Oregon and Washington, Public domain
-- desert/059.jpg: [Badlands Landscape (11411058874).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11411058874).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- desert/003.jpg: [Contrasting Landscapes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Contrasting_Landscapes_(Unsplash).jpg) by Benny Jackson themightymerlin, CC0
+- desert/004.jpg: [Standing on top of a sand dune (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Standing_on_top_of_a_sand_dune_(Unsplash).jpg) by Jonatan Pie r3dmax, CC0
+- desert/005.jpg: [Desert Sunrise (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Sunrise_(Unsplash).jpg) by Red Morley Hewitt redvers, CC0
+- desert/006.jpg: [Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_(Unsplash).jpg) by Piotr Chrobot chrumo, CC0
+- desert/007.jpg: [Desert Mountain Ridge (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Mountain_Ridge_(Unsplash).jpg) by Lauren Kay lakael, CC0
+- desert/008.jpg: [White sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_sand_dunes_(Unsplash).jpg) by Victor Beckmann victorbeckmann, CC0
+- desert/009.jpg: [Sand Dunes Trail, Salida, United States (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dunes_Trail,_Salida,_United_States_(Unsplash).jpg) by Jared Evans chromogenic, CC0
+- desert/010.jpg: [Sand Dune Expedition (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sand_Dune_Expedition_(Unsplash).jpg) by Jeremy Bishop tidesinourveins, CC0
+- desert/011.jpg: [Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desert_Formations_(Unsplash).jpg) by Kyle Cesmat kylecesmat, CC0
+- desert/012.jpg: [Rippled sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Rippled_sand_dunes_(Unsplash).jpg) by milosz ebert milosz, CC0
+- desert/013.jpg: [Sandy Desert Mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sandy_Desert_Mountains_(Unsplash).jpg) by Hailey Kean keaneyefoto, CC0
+- desert/014.jpg: [Antelope canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Antelope_canyon_(Unsplash).jpg) by Martina Misar-Tummeltshammer tiniiiii, CC0
+- desert/015.jpg: [Exploring From Above (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Exploring_From_Above_(Unsplash).jpg) by Sebastien Gabriel sgabriel, CC0
+- desert/016.jpg: [Cloudy sunset over the sand dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cloudy_sunset_over_the_sand_dunes_(Unsplash).jpg) by Petr Vyšohlíd pvysohlid, CC0
+- desert/017.jpg: [Namib Desert, Namibia (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Namib_Desert,_Namibia_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
+- desert/018.jpg: [Hiking Through Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_Through_Sand_Dunes_(Unsplash).jpg) by Keith Hardy keithhardy2001, CC0
+- desert/019.jpg: [Misty Desert Formations (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_Desert_Formations_(Unsplash).jpg) by Jeremy Gallman jeremyfilm, CC0
+- desert/020.jpg: [Sunset Over The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunset_Over_The_Desert_(Unsplash).jpg) by Arto Marttinen wandervisions, CC0
+- desert/021.jpg: [Hiking in the Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Hiking_in_the_Canyon_(Unsplash).jpg) by Dyaa Eldin Moustafa dyaa, CC0
+- desert/022.jpg: [Cactus Plants In The Desert (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Cactus_Plants_In_The_Desert_(Unsplash).jpg) by Ashim D’Silva randomlies, CC0
+- desert/023.jpg: [Dunes at sunset along the southern edge of the dune field in Great Sand Dunes National Park. NPS-Debra Miller (18659276586).jpg](https://commons.wikimedia.org/wiki/File:Dunes_at_sunset_along_the_southern_edge_of_the_dune_field_in_Great_Sand_Dunes_National_Park._NPS-Debra_Miller_(18659276586).jpg) by NPS Natural Resources, Public domain
+- desert/024.jpg: [Night sky over desert landscape (49623765522).jpg](https://commons.wikimedia.org/wiki/File:Night_sky_over_desert_landscape_(49623765522).jpg) by Joshua Tree National Park, Public domain
+- desert/025.jpg: [Foggy Grand Canyon (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Foggy_Grand_Canyon_(Unsplash).jpg) by Caleb Jones gcalebjones, CC0
+- desert/026.jpg: [Artsy Sand Dunes (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Artsy_Sand_Dunes_(Unsplash).jpg) by Lee Miller _lostadventurer, CC0
+- desert/027.jpg: [Stockton Sand Dunes, Salt Ash, Australia (Unsplash Hyp37Eif3II).jpg](https://commons.wikimedia.org/wiki/File:Stockton_Sand_Dunes,_Salt_Ash,_Australia_(Unsplash_Hyp37Eif3II).jpg) by Cherry Laithang laicho, CC0
+- desert/028.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740433891).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740433891).jpg) by Joshua Tree National Park, Public domain
+- desert/029.jpg: [Dried grass and vegetation can carry wildfire quickly through the desert landscape (34730335052).jpg](https://commons.wikimedia.org/wiki/File:Dried_grass_and_vegetation_can_carry_wildfire_quickly_through_the_desert_landscape_(34730335052).jpg) by Joshua Tree National Park, Public domain
+- desert/030.jpg: [Chia, desert dandelion, and brittlebush blooming in Cottonwood Canyon; 3 24 17 (34740323071).jpg](https://commons.wikimedia.org/wiki/File:Chia,_desert_dandelion,_and_brittlebush_blooming_in_Cottonwood_Canyon;_3_24_17_(34740323071).jpg) by Joshua Tree National Park, Public domain
+- desert/031.jpg: [Evening Light on Dunes, Early Summer (52135598349).jpg](https://commons.wikimedia.org/wiki/File:Evening_Light_on_Dunes,_Early_Summer_(52135598349).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/032.jpg: [Gold Cottonwoods Below Dunes (52479384412).jpg](https://commons.wikimedia.org/wiki/File:Gold_Cottonwoods_Below_Dunes_(52479384412).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/033.jpg: [Clearing Storm, Star Dune and Crestone Peaks (47682303581).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm,_Star_Dune_and_Crestone_Peaks_(47682303581).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/034.jpg: [Clearing Storm over Dunes (52390197290).jpg](https://commons.wikimedia.org/wiki/File:Clearing_Storm_over_Dunes_(52390197290).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/035.jpg: [Curving Dune above Gold Cottonwoods (51582247207).jpg](https://commons.wikimedia.org/wiki/File:Curving_Dune_above_Gold_Cottonwoods_(51582247207).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/036.jpg: [Morning Light on Dunes (50365974052).jpg](https://commons.wikimedia.org/wiki/File:Morning_Light_on_Dunes_(50365974052).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/037.jpg: [Dune Ridges over Medano Creek (52258673487).jpg](https://commons.wikimedia.org/wiki/File:Dune_Ridges_over_Medano_Creek_(52258673487).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/038.jpg: [Star Dune and Crestone Peaks in Black and White (51940692315).jpg](https://commons.wikimedia.org/wiki/File:Star_Dune_and_Crestone_Peaks_in_Black_and_White_(51940692315).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/039.jpg: [Oregon Badlands Wilderness (27629738854).jpg](https://commons.wikimedia.org/wiki/File:Oregon_Badlands_Wilderness_(27629738854).jpg) by Bureau of Land Management Oregon and Washington from Portland, America, Public domain
+- desert/040.jpg: [Grasslands, Star Dune, and Crestone Peaks (50994036138).jpg](https://commons.wikimedia.org/wiki/File:Grasslands,_Star_Dune,_and_Crestone_Peaks_(50994036138).jpg) by Great Sand Dunes National Park and Preserve, Public domain
+- desert/041.jpg: [Sonoran Desert National Monument (26094043304).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094043304).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/042.jpg: [Sonoran Desert National Monument (26094048774).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26094048774).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/043.jpg: [Sonoran Desert National Monument (26095759323).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26095759323).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/044.jpg: [Sonoran Desert National Monument (26606896862).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26606896862).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/045.jpg: [Sonoran Desert National Monument (26673156416).jpg](https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26673156416).jpg) by Bureau of Land Management (BLM) Arizona, Public domain
+- desert/046.jpg: [Great Sand Dunes Sunset.jpg](https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_Sunset.jpg) by 420 Photography, CC0
+- desert/047.jpg: [Colorado Great Sand Dunes National Park.jpg](https://commons.wikimedia.org/wiki/File:Colorado_Great_Sand_Dunes_National_Park.jpg) by Mshuang2, CC0
+- desert/048.jpg: [Colorado Great Sand Dunes National Park Mountains.jpg](https://commons.wikimedia.org/wiki/File:Colorado_Great_Sand_Dunes_National_Park_Mountains.jpg) by Mshuang2, CC0
+- desert/049.jpg: [Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg](https://commons.wikimedia.org/wiki/File:Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park,_Colorado,_United_States.jpg) by NPS/Patrick Myers, Public domain
+- desert/050.jpg: [Grand Canyon 2013 Inversion - Desert View Drive IV - Flickr - Grand Canyon NPS.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_2013_Inversion_-_Desert_View_Drive_IV_-_Flickr_-_Grand_Canyon_NPS.jpg) by Grand Canyon National Park, Public domain
+- desert/051.jpg: [Grand Canyon 2013 Inversion - Desert View Drive I - Flickr - Grand Canyon NPS.jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_2013_Inversion_-_Desert_View_Drive_I_-_Flickr_-_Grand_Canyon_NPS.jpg) by Grand Canyon National Park, Public domain
+- desert/052.jpg: [Badlands National Park - End of Door Trail at dusk.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_End_of_Door_Trail_at_dusk.jpg) by Eekim, CC0
+- desert/053.jpg: [Badlands National Park - Foreboding spires.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Foreboding_spires.jpg) by Eekim, CC0
+- desert/054.jpg: [Badlands National Park - Prairie Wind Overlook.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Prairie_Wind_Overlook.jpg) by Eekim, CC0
+- desert/055.jpg: [Badlands National Park - Sage Creek Basin.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Sage_Creek_Basin.jpg) by Eekim, CC0
+- desert/056.jpg: [Badlands National Park - Sage Creek Basin cactus and rocks.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park_-_Sage_Creek_Basin_cactus_and_rocks.jpg) by Eekim, CC0
+- desert/057.jpg: [Badlands Landscape (11411017934).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11411017934).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- desert/058.jpg: [Badlands Landscape (11411058874).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Landscape_(11411058874).jpg) by Bureau of Land Management Oregon and Washington, Public domain
+- desert/059.jpg: [Badlands Moon (11411562716).jpg](https://commons.wikimedia.org/wiki/File:Badlands_Moon_(11411562716).jpg) by Bureau of Land Management Oregon and Washington, Public domain
 
 ## Night sky (night)
 
@@ -539,36 +539,36 @@ Photos are cropped to a square, resized and slightly darkened.
 - greece/027.jpg: [Backplate – Umhlanga Sunrise (Greg Zaal via Poly Haven) DSC08461.jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Umhlanga_Sunrise_(Greg_Zaal_via_Poly_Haven)_DSC08461.jpg) by Greg Zaal, CC0
 - greece/028.jpg: [Backplate – Umhlanga Sunrise (Greg Zaal via Poly Haven) DSC08466.jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Umhlanga_Sunrise_(Greg_Zaal_via_Poly_Haven)_DSC08466.jpg) by Greg Zaal, CC0
 - greece/029.jpg: [Backplate – Umhlanga Sunrise (Greg Zaal via Poly Haven) DSC08467 (edited).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Umhlanga_Sunrise_(Greg_Zaal_via_Poly_Haven)_DSC08467_(edited).jpg) by Greg Zaal, CC0
-- greece/030.jpg: [Atlas Van der Hagen-KW1049B11 075 15-Fonteyn en colise van groente = Fontaine et colise de Verdure.jpeg](https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_075_15-Fonteyn_en_colise_van_groente_%3D_Fontaine_et_colise_de_Verdure.jpeg) by Romeyn de Hooghe / Nicolaes Visscher II, Public domain
-- greece/031.jpg: [Elow'n Kiff no beat 17.jpg](https://commons.wikimedia.org/wiki/File:Elow%27n_Kiff_no_beat_17.jpg) by Aman ADO, CC0
-- greece/032.jpg: [YEMI ALADE IN FEMUA 08.jpg](https://commons.wikimedia.org/wiki/File:YEMI_ALADE_IN_FEMUA_08.jpg) by Aman ADO, CC0
-- greece/033.jpg: [Nyckelviken, Nacka. Shipwreck 1.jpg](https://commons.wikimedia.org/wiki/File:Nyckelviken,_Nacka._Shipwreck_1.jpg) by Gotogo, CC0
-- greece/034.jpg: [Nyckelviken, Nacka. Shipwreck 2.jpg](https://commons.wikimedia.org/wiki/File:Nyckelviken,_Nacka._Shipwreck_2.jpg) by Gotogo, CC0
-- greece/035.jpg: [Danzantes de payaso en Coatepec.jpg](https://commons.wikimedia.org/wiki/File:Danzantes_de_payaso_en_Coatepec.jpg) by Koffermejia, CC0
-- greece/036.jpg: [Traditional dance in pairs.jpg](https://commons.wikimedia.org/wiki/File:Traditional_dance_in_pairs.jpg) by JaneHf, CC0
-- greece/037.jpg: [Greece Karystos Rochers mer.jpg](https://commons.wikimedia.org/wiki/File:Greece_Karystos_Rochers_mer.jpg) by Jebulon, CC0
-- greece/038.jpg: [Greece Karystos Rochers mer 2.jpg](https://commons.wikimedia.org/wiki/File:Greece_Karystos_Rochers_mer_2.jpg) by Jebulon, CC0
-- greece/039.jpg: [Grèce Eubée Kymi 26 octobre 2016.jpg](https://commons.wikimedia.org/wiki/File:Gr%C3%A8ce_Eub%C3%A9e_Kymi_26_octobre_2016.jpg) by Jebulon, CC0
-- greece/040.jpg: [Beach Griheza, Giannitsi, Euboea, Greece.jpg](https://commons.wikimedia.org/wiki/File:Beach_Griheza,_Giannitsi,_Euboea,_Greece.jpg) by Jebulon, CC0
-- greece/041.jpg: [Lakka rock beach DSC06155.jpg](https://commons.wikimedia.org/wiki/File:Lakka_rock_beach_DSC06155.jpg) by Jess Stubenbord, CC0
-- greece/042.jpg: [Lakka rocky coast DSC06120.jpg](https://commons.wikimedia.org/wiki/File:Lakka_rocky_coast_DSC06120.jpg) by Jess Stubenbord, CC0
-- greece/043.jpg: [VIPs aboard the USCGC Robert Goldman, in Piraeus - 210428-G-HP828-034.jpg](https://commons.wikimedia.org/wiki/File:VIPs_aboard_the_USCGC_Robert_Goldman,_in_Piraeus_-_210428-G-HP828-034.jpg) by Sydney Niemi, Public domain
-- greece/044.jpg: [VIPs aboard the USCGC Robert Goldman, in Piraeus - 210428-G-HP828-599.jpg](https://commons.wikimedia.org/wiki/File:VIPs_aboard_the_USCGC_Robert_Goldman,_in_Piraeus_-_210428-G-HP828-599.jpg) by Sydney Niemi, Public domain
-- greece/045.jpg: [Psaromoura beach, Heraklion, Crete, Greece.jpg](https://commons.wikimedia.org/wiki/File:Psaromoura_beach,_Heraklion,_Crete,_Greece.jpg) by MARKELLOS, CC0
-- greece/046.jpg: [Psaromoura beach, Heraklion, Crete, Greece 2.jpg](https://commons.wikimedia.org/wiki/File:Psaromoura_beach,_Heraklion,_Crete,_Greece_2.jpg) by MARKELLOS, CC0
-- greece/047.jpg: [Red Beach canteen, Heraklion, Crete, Greece.jpg](https://commons.wikimedia.org/wiki/File:Red_Beach_canteen,_Heraklion,_Crete,_Greece.jpg) by MARKELLOS, CC0
-- greece/048.jpg: [Backplate – Secluded Beach IMG 0513 (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0513_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
-- greece/049.jpg: [Backplate – Secluded Beach IMG 0500 (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0500_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
-- greece/050.jpg: [Backplate – Secluded Beach IMG 0503 (edited) (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0503_(edited)_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
-- greece/051.jpg: [Backplate – Secluded Beach IMG 0512 (edited) (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0512_(edited)_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
-- greece/052.jpg: [Purple tights at the barre.jpg](https://commons.wikimedia.org/wiki/File:Purple_tights_at_the_barre.jpg) by DentonCameron, CC0
-- greece/053.jpg: [Dance practice in the woods.jpg](https://commons.wikimedia.org/wiki/File:Dance_practice_in_the_woods.jpg) by DentonCameron, CC0
-- greece/054.jpg: [Korfu Régi Erődje.jpg](https://commons.wikimedia.org/wiki/File:Korfu_R%C3%A9gi_Er%C5%91dje.jpg) by Aa194545, CC0
-- greece/055.jpg: [Arcade avec vue sur la caldera (49098713406).jpg](https://commons.wikimedia.org/wiki/File:Arcade_avec_vue_sur_la_caldera_(49098713406).jpg) by Angelo Brathot from Sologne-France, Public domain
-- greece/056.jpg: [Paros Beach.jpg](https://commons.wikimedia.org/wiki/File:Paros_Beach.jpg) by Hypick, CC0
-- greece/057.jpg: [Attic Red-figured Kylix by Sosias Painter, depicting Achilles & Patroklos from Iliad, from Vulci, late Archaic Period, c. 500 BC (28737546835).jpg](https://commons.wikimedia.org/wiki/File:Attic_Red-figured_Kylix_by_Sosias_Painter,_depicting_Achilles_%26_Patroklos_from_Iliad,_from_Vulci,_late_Archaic_Period,_c._500_BC_(28737546835).jpg) by Gary Todd from Xinzheng, China, CC0
-- greece/058.jpg: [Apulian Red-figure Ceramic Plate Athena leads Heracles to Olympus (apotheosis of Heracles). At the edge Nereids with sea creatures; by the Underworld painter, c. 340 BC (28120766784).jpg](https://commons.wikimedia.org/wiki/File:Apulian_Red-figure_Ceramic_Plate_Athena_leads_Heracles_to_Olympus_(apotheosis_of_Heracles)._At_the_edge_Nereids_with_sea_creatures;_by_the_Underworld_painter,_c._340_BC_(28120766784).jpg) by Gary Todd from Xinzheng, China, CC0
-- greece/059.jpg: [Attic Red-figure Ceramic Kylix Theseus throws the highwayman Skiron into the sea; painted by Douris, 1st quarter of 5th C. BC; found in Vulci, Etruria (28633403802).jpg](https://commons.wikimedia.org/wiki/File:Attic_Red-figure_Ceramic_Kylix_Theseus_throws_the_highwayman_Skiron_into_the_sea;_painted_by_Douris,_1st_quarter_of_5th_C._BC;_found_in_Vulci,_Etruria_(28633403802).jpg) by Gary Todd from Xinzheng, China, CC0
+- greece/030.jpg: [Elow'n Kiff no beat 17.jpg](https://commons.wikimedia.org/wiki/File:Elow%27n_Kiff_no_beat_17.jpg) by Aman ADO, CC0
+- greece/031.jpg: [YEMI ALADE IN FEMUA 08.jpg](https://commons.wikimedia.org/wiki/File:YEMI_ALADE_IN_FEMUA_08.jpg) by Aman ADO, CC0
+- greece/032.jpg: [Nyckelviken, Nacka. Shipwreck 1.jpg](https://commons.wikimedia.org/wiki/File:Nyckelviken,_Nacka._Shipwreck_1.jpg) by Gotogo, CC0
+- greece/033.jpg: [Nyckelviken, Nacka. Shipwreck 2.jpg](https://commons.wikimedia.org/wiki/File:Nyckelviken,_Nacka._Shipwreck_2.jpg) by Gotogo, CC0
+- greece/034.jpg: [Danzantes de payaso en Coatepec.jpg](https://commons.wikimedia.org/wiki/File:Danzantes_de_payaso_en_Coatepec.jpg) by Koffermejia, CC0
+- greece/035.jpg: [Traditional dance in pairs.jpg](https://commons.wikimedia.org/wiki/File:Traditional_dance_in_pairs.jpg) by JaneHf, CC0
+- greece/036.jpg: [Greece Karystos Rochers mer.jpg](https://commons.wikimedia.org/wiki/File:Greece_Karystos_Rochers_mer.jpg) by Jebulon, CC0
+- greece/037.jpg: [Greece Karystos Rochers mer 2.jpg](https://commons.wikimedia.org/wiki/File:Greece_Karystos_Rochers_mer_2.jpg) by Jebulon, CC0
+- greece/038.jpg: [Grèce Eubée Kymi 26 octobre 2016.jpg](https://commons.wikimedia.org/wiki/File:Gr%C3%A8ce_Eub%C3%A9e_Kymi_26_octobre_2016.jpg) by Jebulon, CC0
+- greece/039.jpg: [Beach Griheza, Giannitsi, Euboea, Greece.jpg](https://commons.wikimedia.org/wiki/File:Beach_Griheza,_Giannitsi,_Euboea,_Greece.jpg) by Jebulon, CC0
+- greece/040.jpg: [Lakka rock beach DSC06155.jpg](https://commons.wikimedia.org/wiki/File:Lakka_rock_beach_DSC06155.jpg) by Jess Stubenbord, CC0
+- greece/041.jpg: [Lakka rocky coast DSC06120.jpg](https://commons.wikimedia.org/wiki/File:Lakka_rocky_coast_DSC06120.jpg) by Jess Stubenbord, CC0
+- greece/042.jpg: [Psaromoura beach, Heraklion, Crete, Greece.jpg](https://commons.wikimedia.org/wiki/File:Psaromoura_beach,_Heraklion,_Crete,_Greece.jpg) by MARKELLOS, CC0
+- greece/043.jpg: [Psaromoura beach, Heraklion, Crete, Greece 2.jpg](https://commons.wikimedia.org/wiki/File:Psaromoura_beach,_Heraklion,_Crete,_Greece_2.jpg) by MARKELLOS, CC0
+- greece/044.jpg: [Red Beach canteen, Heraklion, Crete, Greece.jpg](https://commons.wikimedia.org/wiki/File:Red_Beach_canteen,_Heraklion,_Crete,_Greece.jpg) by MARKELLOS, CC0
+- greece/045.jpg: [Backplate – Secluded Beach IMG 0513 (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0513_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
+- greece/046.jpg: [Backplate – Secluded Beach IMG 0500 (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0500_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
+- greece/047.jpg: [Backplate – Secluded Beach IMG 0503 (edited) (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0503_(edited)_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
+- greece/048.jpg: [Backplate – Secluded Beach IMG 0512 (edited) (Greg Zaal and Rico Cilliers via Poly Haven).jpg](https://commons.wikimedia.org/wiki/File:Backplate_%E2%80%93_Secluded_Beach_IMG_0512_(edited)_(Greg_Zaal_and_Rico_Cilliers_via_Poly_Haven).jpg) by Greg Zaal (Panorama) Rico Cilliers (Backplates), CC0
+- greece/049.jpg: [Purple tights at the barre.jpg](https://commons.wikimedia.org/wiki/File:Purple_tights_at_the_barre.jpg) by DentonCameron, CC0
+- greece/050.jpg: [Dance practice in the woods.jpg](https://commons.wikimedia.org/wiki/File:Dance_practice_in_the_woods.jpg) by DentonCameron, CC0
+- greece/051.jpg: [Korfu Régi Erődje.jpg](https://commons.wikimedia.org/wiki/File:Korfu_R%C3%A9gi_Er%C5%91dje.jpg) by Aa194545, CC0
+- greece/052.jpg: [Paros Beach.jpg](https://commons.wikimedia.org/wiki/File:Paros_Beach.jpg) by Hypick, CC0
+- greece/053.jpg: [Attic Red-figured Kylix by Sosias Painter, depicting Achilles & Patroklos from Iliad, from Vulci, late Archaic Period, c. 500 BC (28737546835).jpg](https://commons.wikimedia.org/wiki/File:Attic_Red-figured_Kylix_by_Sosias_Painter,_depicting_Achilles_%26_Patroklos_from_Iliad,_from_Vulci,_late_Archaic_Period,_c._500_BC_(28737546835).jpg) by Gary Todd from Xinzheng, China, CC0
+- greece/054.jpg: [Apulian Red-figure Ceramic Plate Athena leads Heracles to Olympus (apotheosis of Heracles). At the edge Nereids with sea creatures; by the Underworld painter, c. 340 BC (28120766784).jpg](https://commons.wikimedia.org/wiki/File:Apulian_Red-figure_Ceramic_Plate_Athena_leads_Heracles_to_Olympus_(apotheosis_of_Heracles)._At_the_edge_Nereids_with_sea_creatures;_by_the_Underworld_painter,_c._340_BC_(28120766784).jpg) by Gary Todd from Xinzheng, China, CC0
+- greece/055.jpg: [Attic Red-figure Ceramic Kylix Theseus throws the highwayman Skiron into the sea; painted by Douris, 1st quarter of 5th C. BC; found in Vulci, Etruria (28633403802).jpg](https://commons.wikimedia.org/wiki/File:Attic_Red-figure_Ceramic_Kylix_Theseus_throws_the_highwayman_Skiron_into_the_sea;_painted_by_Douris,_1st_quarter_of_5th_C._BC;_found_in_Vulci,_Etruria_(28633403802).jpg) by Gary Todd from Xinzheng, China, CC0
+- greece/056.jpg: [Greenpeace Tanz auf Hausfassade 10.jpg](https://commons.wikimedia.org/wiki/File:Greenpeace_Tanz_auf_Hausfassade_10.jpg) by Hadi, CC0
+- greece/057.jpg: [Bailarina de saya afrobolivia.jpg](https://commons.wikimedia.org/wiki/File:Bailarina_de_saya_afrobolivia.jpg) by Amapola420, CC0
+- greece/058.jpg: [Saya Afroboliviana 08 2025.jpg](https://commons.wikimedia.org/wiki/File:Saya_Afroboliviana_08_2025.jpg) by Amapola420, CC0
+- greece/059.jpg: [Cornelis Cort, The Shipwreck, probably 1553, NGA 47671.jpg](https://commons.wikimedia.org/wiki/File:Cornelis_Cort,_The_Shipwreck,_probably_1553,_NGA_47671.jpg) by Cornelis Cort, CC0
 
 ## Autumn (autumn)
 
