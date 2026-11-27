@@ -36,6 +36,8 @@ DOCS = os.path.join(ROOT, "docs")
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "VistaWatchFacePool/1.0 (https://github.com/kateskyvisionmill-source/vista-images; Garmin watch face, CC0/PD only)"
 SIZE = 454
+REPO = "https://github.com/kateskyvisionmill-source/vista-images"
+PAGES = "https://kateskyvisionmill-source.github.io/vista-images/"
 TARGET = int(os.environ.get("VISTA_TARGET", "60"))
 MAX_NEW_PER_RUN = int(os.environ.get("VISTA_MAX_NEW", "100"))  # per category per run
 
@@ -61,7 +63,9 @@ CATEGORIES = [
 ]
 CAT_KEYS = [c[0] for c in CATEGORIES]
 
-LICENCE_FILTERS = ["haswbstatement:P275=Q6938433", "haswbstatement:P6216=Q19652"]
+LICENCE_FILTERS = ["haswbstatement:P275=Q6938433"]
+if os.environ.get("VISTA_LICENCE", "cc0").lower() == "all":
+    LICENCE_FILTERS.append("haswbstatement:P6216=Q19652")
 
 # Titles/categories with these words are not landscape photos (or contain people, text, etc.)
 BAD = re.compile(
@@ -151,7 +155,8 @@ PD_WEAK = re.compile(r"(PD[ -]old|PD[ -]Art|PD France|missing SDC copyright stat
 # Commons categories that mean the file's licence is being questioned.
 DISPUTED = re.compile(r"(deletion request|copyright violation|speedy delet|disputed|unknown copyright|"
                       r"no permission|no source|license review needed|possible copyright|insufficient)", re.I)
-CC0_ONLY = os.environ.get("VISTA_LICENCE", "").lower() == "cc0"
+# Default: CC0 only (Peter's choice, 2026-11-27). VISTA_LICENCE=all also allows US federal works.
+CC0_ONLY = os.environ.get("VISTA_LICENCE", "cc0").lower() != "all"
 
 
 def cat_list(meta):
@@ -269,6 +274,49 @@ def render(raw, path, cat=None):
     img.save(path, "JPEG", quality=80, optimize=True, progressive=False)
 
 
+def photo_name(title):
+    """'File:Mountains reflected in a lake (Unsplash).jpg' -> 'Mountains reflected in a lake'"""
+    n = re.sub(r"^File:", "", title)
+    n = re.sub(r"\.(jpe?g|png|tiff?)$", "", n, flags=re.I)
+    n = re.sub(r"\s*\((Unsplash[^)]*|\d{6,})\)", "", n)
+    return n.strip() or title
+
+
+def entry_bytes(e):
+    """Source bytes of a pool entry: our own photo from the repo, or the Commons thumbnail."""
+    if e.get("own"):
+        try:
+            return open(os.path.join(ROOT, e["file"]), "rb").read()
+        except OSError as err:
+            print("  own photo missing:", e["file"], err)
+            return None
+    return fetch(e["thumb"])
+
+
+def load_own():
+    """own.json: {"lakes": [{"file": "own/lakes/x.jpg", "title": "...", "author": "Kate"}], ...}
+    Written by tools/add_own.py. These photos always stay, first in their category."""
+    p = os.path.join(ROOT, "own.json")
+    data = json.load(open(p)) if os.path.exists(p) else {}
+    out = {}
+    for k in CAT_KEYS:
+        out[k] = []
+        for o in data.get(k, []):
+            out[k].append({"title": "Own:" + o["file"], "own": True, "file": o["file"],
+                           "name": o.get("title") or os.path.splitext(os.path.basename(o["file"]))[0],
+                           "author": o.get("author", "Kate"), "licence": "own", "thumb": None, "page": ""})
+    return out
+
+
+def licence_label(e):
+    lic = (e.get("licence") or "").lower()
+    if e.get("own"):
+        return f"Own photo by {e.get('author', 'Kate')} (all rights reserved, used with permission)"
+    if "cc0" in lic:
+        return "CC0 1.0 (public domain dedication)"
+    return "Public domain (work of the US government)"
+
+
 def load_pool():
     p = os.path.join(ROOT, "pool.json")
     pool = json.load(open(p)) if os.path.exists(p) else {}
@@ -289,20 +337,49 @@ def write_outputs(pool):
     json.dump(manifest, open(os.path.join(DOCS, "manifest.json"), "w"), separators=(",", ":"))
 
     cr = ["# Vista photo credits", "",
-          "Every photo is CC0 or public domain, checked against its Wikimedia Commons licence metadata.",
+          "Photos are either our own (owner named, used with permission) or CC0 photos from Wikimedia Commons,",
+          "checked against their Commons licence metadata on every run.",
           "Photos are cropped to a square, resized and slightly darkened.", ""]
+    esc = htmlmod.escape
+    page = ["<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>",
+            "<title>Vista photo credits</title>",
+            "<style>body{background:#111;color:#ddd;font:15px/1.4 sans-serif;max-width:760px;margin:auto;padding:12px}"
+            "a{color:#8cf}.p{display:flex;gap:12px;align-items:center;padding:8px;border-bottom:1px solid #333}"
+            ".p img{width:96px;height:96px;border-radius:50%;flex:none}.p:target{background:#234}"
+            "small{color:#999}</style>",
+            "<h1>Vista photo credits</h1>",
+            "<p>Photos on the Vista watch face are either <b>our own</b> (the owner is named; all rights reserved) or "
+            "<b>CC0</b> photos from Wikimedia Commons (the photographer gave up all rights). We always name the "
+            "photographer, and each Commons photo links to its source page.</p>",
+            f"<p>Want a photo removed? <a href='{REPO}/issues'>Open an issue</a> with its code (e.g. lakes-012).</p>"]
     html = ["<!doctype html><meta charset=utf-8><title>Vista pool</title>",
             "<style>body{background:#111;color:#ddd;font:12px sans-serif}img{width:120px;height:120px;border-radius:50%}"
             "figure{display:inline-block;margin:4px;width:124px;vertical-align:top}figcaption{word-break:break-all}</style>"]
     for key, name, _ in CATEGORIES:
         cr.append(f"## {name} ({key})\n")
         html.append(f"<h2>{name} ({len(pool[key])})</h2>")
+        page.append(f"<h2>{esc(name)}</h2>")
         for i, e in enumerate(pool[key]):
-            cr.append(f"- {key}/{i:03d}.jpg: [{e['title'][5:]}]({e['page']}) by {e['author']}, {e['licence']}")
+            code = f"{key}-{i:03d}"
+            own_ = bool(e.get("own"))
+            name_ = e["name"] if own_ else photo_name(e["title"])
+            lic = licence_label(e)
+            credit_url = f"{PAGES}credits.html#{code}"
+            src = credit_url if own_ else e["page"]
+            cr.append(f"- {key}/{i:03d}.jpg: {name_ if own_ else f'[{name_}]({src})'} by {e['author']}, {lic}")
             html.append(f"<figure><img loading=lazy src='{key}/{i:03d}.jpg'><figcaption>{i:03d} "
-                        f"{htmlmod.escape(e['title'][5:45])}</figcaption></figure>")
+                        f"{'★ ' if own_ else ''}{esc(name_[:40])}</figcaption></figure>")
+            link = "" if own_ else f"<a href='{esc(src)}'>Source on Wikimedia Commons</a> "
+            page.append(f"<div class=p id='{code}'><img loading=lazy src='{key}/{i:03d}.jpg' alt=''><div>"
+                        f"<b>{esc(name_)}</b><br>by {esc(e['author'])}<br>{esc(lic)}<br>"
+                        f"{link}<small>{code}</small></div></div>")
+            # Small info file the watch downloads next to the photo (shown in the settings).
+            info = {"t": name_[:60], "a": e["author"][:40], "l": lic, "u": src, "c": credit_url}
+            json.dump(info, open(os.path.join(DOCS, key, f"{i:03d}.json"), "w"), ensure_ascii=False,
+                      separators=(",", ":"))
         cr.append("")
     open(os.path.join(ROOT, "CREDITS.md"), "w").write("\n".join(cr) + "\n")
+    open(os.path.join(DOCS, "credits.html"), "w").write("\n".join(page) + "\n")
     open(os.path.join(DOCS, "index.html"), "w").write("\n".join(html) + "\n")
     json.dump(pool, open(os.path.join(ROOT, "pool.json"), "w"), indent=1, ensure_ascii=False)
     print("manifest", manifest)
@@ -328,18 +405,53 @@ def main():
                         os.remove(os.path.join(d, f))
         open(reset_path, "w").write("# category keys to rebuild from scratch, one per line (emptied after a run)\n")
 
-    # 1. Drop blocklisted photos and photos whose licence no longer passes on Commons;
-    #    renumber that category (files are re-rendered below).
-    block = block | verify_pool(pool)
+    # 1. Our own photos (own.json, added with tools/add_own.py) always come first and are never
+    #    removed by the blocklist, the licence re-check or a reset.
+    own = load_own()
     for k in CAT_KEYS:
-        keep = [e for e in pool[k] if e["title"] not in block]
+        commons = [e for e in pool[k] if not e.get("own")]
+        new = own[k] + commons
+        if [e["title"] for e in new] != [e["title"] for e in pool[k]]:
+            dirty.add(k)
+        pool[k] = new
+
+    # 2. Drop blocklisted Commons photos and those whose licence no longer passes on Commons;
+    #    renumber that category (files are re-rendered below).
+    commons_only = {k: [e for e in pool[k] if not e.get("own")] for k in CAT_KEYS}
+    block = block | verify_pool(commons_only)
+    for k in CAT_KEYS:
+        keep = [e for e in pool[k] if e.get("own") or e["title"] not in block]
         if len(keep) != len(pool[k]):
             pool[k] = keep
             dirty.add(k)
 
+    # 3. Own photos count towards the target: drop surplus Commons photos from the end.
+    for k in CAT_KEYS:
+        if len(pool[k]) > TARGET:
+            n_own = len(own[k])
+            keep_commons = max(0, TARGET - n_own)
+            trimmed = own[k] + [e for e in pool[k] if not e.get("own")][:keep_commons]
+            if len(trimmed) != len(pool[k]):
+                print(f"[{k}] trimmed to {len(trimmed)} ({n_own} own)")
+                pool[k] = trimmed
+                dirty.add(k)
+
     used = {e["title"] for k in CAT_KEYS for e in pool[k]}
 
-    # 2. Top up each category.
+    # Categories that will be re-rendered anyway: render them first, so new photos land on the right numbers.
+    for k in sorted(dirty):
+        d = os.path.join(DOCS, k)
+        if os.path.isdir(d):
+            for f in os.listdir(d):
+                os.remove(os.path.join(d, f))
+        for i, e in enumerate(pool[k]):
+            raw = entry_bytes(e)
+            if raw:
+                render(raw, os.path.join(d, f"{i:03d}.jpg"))
+            time.sleep(0 if e.get("own") else 0.3)
+    rendered = set(dirty)
+
+    # 4. Top up each category from Commons with only as many photos as are missing.
     for key, _, keywords in CATEGORIES:
         need = min(TARGET - len(pool[key]), MAX_NEW_PER_RUN)
         if need <= 0:
@@ -360,7 +472,8 @@ def main():
         added = 0
         per_author = {}
         for e in pool[key]:
-            per_author[e["author"]] = per_author.get(e["author"], 0) + 1
+            if not e.get("own"):
+                per_author[e["author"]] = per_author.get(e["author"], 0) + 1
         for c in ranked:
             if added >= need:
                 break
@@ -382,19 +495,19 @@ def main():
             time.sleep(0.3)
         print(f"[{key}] added {added}, now {len(pool[key])}")
 
-    # 3. Re-render categories that were renumbered (or everything with --rebuild).
+    # 5. --rebuild: re-render every category that was not re-rendered above.
     for k in CAT_KEYS:
-        if not (rebuild or k in dirty):
+        if not rebuild or k in rendered:
             continue
         d = os.path.join(DOCS, k)
         if os.path.isdir(d):
             for f in os.listdir(d):
                 os.remove(os.path.join(d, f))
         for i, e in enumerate(pool[k]):
-            raw = fetch(e["thumb"])
+            raw = entry_bytes(e)
             if raw:
                 render(raw, os.path.join(d, f"{i:03d}.jpg"))
-            time.sleep(0.3)
+            time.sleep(0 if e.get("own") else 0.3)
 
     os.makedirs(DOCS, exist_ok=True)
     write_outputs(pool)
