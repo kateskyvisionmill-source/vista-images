@@ -28,7 +28,7 @@ import time
 import urllib.parse
 import urllib.request
 
-from PIL import Image, ImageEnhance, ImageOps
+from PIL import Image, ImageEnhance, ImageOps, ImageStat
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
@@ -132,9 +132,9 @@ def search(query, limit=250):
             "iiextmetadatafilter": "License|LicenseShortName|LicenseUrl|DateTimeOriginal|Restrictions|Categories|Artist|Credit|Copyrighted",
         })
         out.extend((data.get("query") or {}).get("pages", {}).values())
-        cont = data.get("continue")
-        if not cont:
-            break
+        cont = data.get("continue") or {}
+        if "gsroffset" not in cont:
+            break   # no more search pages (Commons may send "continue" without an offset)
         offset = cont["gsroffset"]
         time.sleep(0.3)
     return out
@@ -190,10 +190,9 @@ def candidate(page, cat):
 
 def looks_ok(img, cat):
     """Reject grey archive scans, sepia drawings and almost-black frames."""
-    small = img.resize((64, 64)).convert("HSV")
-    px = list(small.getdata())
-    sat = sum(p[1] for p in px) / len(px) / 255.0
-    val = sum(p[2] for p in px) / len(px) / 255.0
+    mean = ImageStat.Stat(img.resize((64, 64)).convert("HSV")).mean
+    sat = mean[1] / 255.0
+    val = mean[2] / 255.0
     if cat == "night":
         return sat >= 0.08 and val >= 0.06
     return sat >= 0.15 and val >= 0.12
