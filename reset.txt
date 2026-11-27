@@ -1,4 +1,1 @@
 # category keys to rebuild from scratch, one per line (emptied after a run)
-greece
-autumn
-rivers
