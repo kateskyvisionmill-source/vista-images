@@ -18,6 +18,7 @@ Output: docs/<cat>/<NNN>.jpg   454x454 JPEG (largest watch screen; the phone res
         docs/index.html        contact sheet for review
         CREDITS.md             title, author, licence, source link of every photo
 """
+import html as htmlmod
 import io
 import json
 import math
@@ -129,7 +130,7 @@ def search(query, limit=250):
             "action": "query", "generator": "search", "gsrnamespace": 6, "gsrlimit": 50,
             "gsroffset": offset, "gsrsearch": query + " filetype:bitmap",
             "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1280,
-            "iiextmetadatafilter": "License|LicenseShortName|LicenseUrl|DateTimeOriginal|Restrictions|Categories|Artist|Credit|Copyrighted",
+            "iiextmetadatafilter": "License|LicenseShortName|LicenseUrl|DateTimeOriginal|Restrictions|Categories|Artist|Credit|Copyrighted|AttributionRequired",
         })
         out.extend((data.get("query") or {}).get("pages", {}).values())
         cont = data.get("continue") or {}
@@ -140,13 +141,70 @@ def search(query, limit=250):
     return out
 
 
-def licence_ok(meta):
+# Public domain is accepted ONLY for works of US federal agencies (17 U.S.C. 105). Every other kind
+# of "public domain" (expired copyright of old works, photos of artworks, Flickr's Public Domain Mark,
+# un-reviewed claims) is rejected: those claims are weaker than a CC0 dedication or a federal work.
+PD_FEDERAL = re.compile(r"^(PD[ -]US[ -]?(NPS|USDA|BLM|NOAA|USGS|FWS|USFWS|Government|Army|Navy|Air Force|"
+                        r"NASA|DOI|Interior|Forest Service)|PD[ -]USGS|PD[ -]USDA|PD[ -]USGov)", re.I)
+PD_WEAK = re.compile(r"(PD[ -]old|PD[ -]Art|PD France|missing SDC copyright status|FlickrPDM|Public Domain Mark|PD[ -]ineligible|"
+                     r"PD[ -]textlogo|PD[ -]shape|PD[ -]simple)", re.I)
+# Commons categories that mean the file's licence is being questioned.
+DISPUTED = re.compile(r"(deletion request|copyright violation|speedy delet|disputed|unknown copyright|"
+                      r"no permission|no source|license review needed|possible copyright|insufficient)", re.I)
+CC0_ONLY = os.environ.get("VISTA_LICENCE", "").lower() == "cc0"
+
+
+def cat_list(meta):
+    return [c.strip() for c in (meta.get("Categories", {}).get("value") or "").split("|") if c.strip()]
+
+
+def licence_ok(meta, cats=None):
     lic = (meta.get("License", {}).get("value") or "").lower().strip()
-    if lic not in ("cc0", "pd"):
-        return False
     if strip_html(meta.get("Restrictions", {}).get("value")):
         return False
-    return True
+    if (meta.get("AttributionRequired", {}).get("value") or "").lower() == "true":
+        return False
+    cats = cat_list(meta) if cats is None else cats
+    if any(DISPUTED.search(c) for c in cats):
+        return False
+    if lic == "cc0":
+        return True
+    if lic == "pd" and not CC0_ONLY:
+        return any(PD_FEDERAL.search(c) for c in cats) and not any(PD_WEAK.search(c) for c in cats)
+    return False
+
+
+def verify_pool(pool):
+    """Re-check every photo already in the pool against Commons. Returns titles that must go."""
+    titles = [e["title"] for k in CAT_KEYS for e in pool[k]]
+    bad = set()
+    for s in range(0, len(titles), 50):
+        batch = titles[s:s + 50]
+        # Categories come from each file's own metadata: prop=categories is cut off across 50 files.
+        data = api({
+            "action": "query", "titles": "|".join(batch), "redirects": 1,
+            "prop": "imageinfo", "iiprop": "extmetadata",
+            "iiextmetadatafilter": "License|LicenseShortName|Restrictions|AttributionRequired|Categories",
+        })
+        q = data.get("query") or {}
+        back = {}
+        for n in q.get("normalized", []) + q.get("redirects", []):
+            back[n["to"]] = back.get(n["from"], n["from"])
+        seen = set()
+        for page in (q.get("pages") or {}).values():
+            t = back.get(page["title"], page["title"])
+            seen.add(t)
+            info = (page.get("imageinfo") or [None])[0]
+            if "missing" in page or not info:
+                bad.add(t)
+                continue
+            if not licence_ok(info.get("extmetadata") or {}):
+                bad.add(t)
+        bad.update(t for t in batch if t not in seen)
+        time.sleep(0.3)
+    for t in sorted(bad):
+        print("  licence re-check failed, removing:", t)
+    return bad
 
 
 def candidate(page, cat):
@@ -242,7 +300,7 @@ def write_outputs(pool):
         for i, e in enumerate(pool[key]):
             cr.append(f"- {key}/{i:03d}.jpg: [{e['title'][5:]}]({e['page']}) by {e['author']}, {e['licence']}")
             html.append(f"<figure><img loading=lazy src='{key}/{i:03d}.jpg'><figcaption>{i:03d} "
-                        f"{e['title'][5:45]}</figcaption></figure>")
+                        f"{htmlmod.escape(e['title'][5:45])}</figcaption></figure>")
         cr.append("")
     open(os.path.join(ROOT, "CREDITS.md"), "w").write("\n".join(cr) + "\n")
     open(os.path.join(DOCS, "index.html"), "w").write("\n".join(html) + "\n")
@@ -270,7 +328,9 @@ def main():
                         os.remove(os.path.join(d, f))
         open(reset_path, "w").write("# category keys to rebuild from scratch, one per line (emptied after a run)\n")
 
-    # 1. Drop blocklisted photos; renumber that category (files are re-rendered below).
+    # 1. Drop blocklisted photos and photos whose licence no longer passes on Commons;
+    #    renumber that category (files are re-rendered below).
+    block = block | verify_pool(pool)
     for k in CAT_KEYS:
         keep = [e for e in pool[k] if e["title"] not in block]
         if len(keep) != len(pool[k]):
